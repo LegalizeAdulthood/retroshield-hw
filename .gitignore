@@ -1,0 +1,17 @@
+# KDE Files
+.directory
+
+# tilde files
+*~
+
+# vim folders
+.backup/
+.swp/
+.undo/
+tmp/
+*.swp
+
+# Personal Folders
+hardware/k65c02/archive/
+hardware/k65c02/gerbers/
+
