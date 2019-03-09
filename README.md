@@ -45,7 +45,8 @@ To run Apple I, you need:
 My wish list.  Let me know if you like to see others:
 
 * RCA 1802 CDP
-* Motorola 68008 (?)
+* Motorola 68008
+* Memory expansion board that plugs into probe headers.
 
 
 ### License Information
