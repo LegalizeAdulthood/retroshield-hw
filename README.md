@@ -8,11 +8,11 @@ I'm excited to announce a very cool project for retromaniacs:
 * It enables Arduino to emulate peripherals and run programs using a
 real 8-bit microprocessor such as 6502, 6809E or Z80! 
 * You can try assembly programming or run some of the old programs 
-without building complicated circuits. 
+without building complicated circuits (i.e. legacy code).
 * Currently there are three RetroShield's available: 6502, 6809E and Z80. 
 * Arduino Mega gives you 4~6KB of RAM and >200KB ROM (in flash area).
-* You can use existing Arduino shields to extend the capabilities. 
-* All hardware and software files are provided for you to study and play. 
+* Microprocessor runs at about 95~100kHz.
+* Existing Arduino shields can be used to extend the capabilities. 
 * An *Apple I demo* is included, in honor of the pioneers of that time frame. 
 * PCB's available at http://www.8bitforce.com/
 
@@ -39,6 +39,13 @@ To run Apple I, you need:
 8) You should see prompt `\` in serial monitor now.
 9) type `e000.e100` + enter to see memory dump from 0xE000 to 0xE100.
 10) Optional: type `E000R` to run the Apple I Basic ROM :)
+
+### Next Steps
+
+My wish list.  Let me know if you like to see others:
+
+* RCA 1802 CDP
+* Motorola 68008 (?)
 
 
 ### License Information
