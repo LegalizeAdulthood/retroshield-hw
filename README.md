@@ -15,7 +15,7 @@ I'm excited to announce a very cool project for retromaniacs:
     * Peripherals: UART (thru Arduino)
 * Existing Arduino shields can be used to extend the capabilities, i.e. SDCard.
 * You can learn how microprocessors work, or try assembly programming or run some of the old operating systems/programs without building complicated circuits.
-* An *Apple I demo* for 6502, in honor of the pioneers of that time frame. 
+* An **Apple I demo** for 6502, in honor of the pioneers of that time frame. 
 * PCB's for sale at http://www.8bitforce.com/
 
 ### Software
