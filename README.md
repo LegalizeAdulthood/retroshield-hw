@@ -23,11 +23,11 @@ I'm excited to announce a very cool project for retromaniacs:
 Sample Arduino Code for each microprocessor is available:
 
 * 6502/65C02/W65C02S
-    * [Apple I](https://gitlab.com/8bitforce/retroshield6502)
+    * [Apple I](https://gitlab.com/8bitforce/retroshield6502), Monitor + BASIC roms
 * 6809/6309
-    * [Simon6809](https://gitlab.com/8bitforce/retroshield6809)
+    * [Simon6809](https://gitlab.com/8bitforce/retroshield6809), educational monitor w/ assembler/disassembler
 * Z80
-    * [UART test](https://gitlab.com/8bitforce/retroshieldz80)
+    * [UART test](https://gitlab.com/8bitforce/retroshieldz80), work in progress, simple echo test with 8251.
 
 ### Next Steps
 
@@ -75,3 +75,10 @@ To run Apple I, you need:
 * Distributed as-is; no warranty is given.
 * See LICENSE.md for details.
 * All text above must be included in any redistribution.
+
+
+![65C02](./docs/images/the_force_65c02.jpg)
+
+![6809E](./docs/images/the_force_6809e.jpg)
+
+![Z80](./docs/images/the_force_z80.jpg)
