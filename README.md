@@ -4,17 +4,41 @@
 
 I'm excited to announce a very cool project for retromaniacs:
 
-* RetroShield is a hardware shield for Arduino Mega. 
-* It enables Arduino to emulate peripherals and run programs using a
-real 8-bit microprocessor such as 6502, 6809E or Z80! 
-* You can try assembly programming or run some of the old programs 
-without building complicated circuits (i.e. legacy code).
-* Currently there are three RetroShield's available: 6502, 6809E and Z80. 
-* Arduino Mega gives you 4~6KB of RAM and >200KB ROM (in flash area).
-* Microprocessor runs at about 95~100kHz.
-* Existing Arduino shields can be used to extend the capabilities. 
-* An *Apple I demo* is included, in honor of the pioneers of that time frame. 
-* PCB's available at http://www.8bitforce.com/
+* RetroShield is an 8-bit microprocessor daughtercard for Arduino Mega.
+* A real 8-bit microprocessor executes programs while Arduino Mega emulates RAM, ROM, and basic peripherals.
+* No need to build complex circuits, or burn EEPROMs :)
+* Currently supported microprocessors: **[6502](https://en.wikipedia.org/wiki/MOS_Technology_6502)**, **[6809](https://en.wikipedia.org/wiki/Motorola_6809)**, and **[Z80](https://en.wikipedia.org/wiki/Zilog_Z80)**.
+* Hardware Specs:
+    * Microprocessor runs at about 95~100kHz.
+    * RAM : 4~6 KB (available in Arduino Mega)
+    * ROM : >200 KB (available in Arduino Mega)
+    * Peripherals: UART (thru Arduino)
+* Existing Arduino shields can be used to extend the capabilities, i.e. SDCard.
+* You can learn how microprocessors work, or try assembly programming or run some of the old operating systems/programs without building complicated circuits.
+* An *Apple I demo* for 6502, in honor of the pioneers of that time frame. 
+* PCB's for sale at http://www.8bitforce.com/
+
+### Software
+
+Sample Arduino Code for each microprocessor is available:
+
+* 6502/65C02/W65C02S
+    * [Apple I](https://gitlab.com/8bitforce/retroshield6502)
+* 6809/6309
+    * [Simon6809](https://gitlab.com/8bitforce/retroshield6809)
+* Z80
+    * [UART test](https://gitlab.com/8bitforce/retroshieldz80)
+
+### Next Steps
+
+My wish list.
+
+* RCA 1802 CDP
+* Motorola 68008
+* Memory expansion board that plugs into probe headers.
+
+Let me know if you like to see others.
+
 
 ### Apple I Demo
 
@@ -40,13 +64,7 @@ To run Apple I, you need:
 9) type `e000.e100` + enter to see memory dump from 0xE000 to 0xE100.
 10) Optional: type `E000R` to run the Apple I Basic ROM :)
 
-### Next Steps
 
-My wish list.  Let me know if you like to see others:
-
-* RCA 1802 CDP
-* Motorola 68008
-* Memory expansion board that plugs into probe headers.
 
 
 ### License Information
