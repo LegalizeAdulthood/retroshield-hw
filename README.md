@@ -18,9 +18,9 @@ I'm excited to announce a very cool project for retromaniacs:
 * An **Apple I demo** for 6502, in honor of the pioneers of that time frame. 
 * PCB's for sale at http://www.8bitforce.com/
 
-### Software
+### Arduino Code
 
-Sample Arduino Code for each microprocessor is available:
+Arduino Code for each microprocessor is available:
 
 * 6502/65C02/W65C02S
     * [Apple I](https://gitlab.com/8bitforce/retroshield6502), Monitor + BASIC roms
@@ -33,9 +33,10 @@ Sample Arduino Code for each microprocessor is available:
 
 My wish list.
 
+* Memory expansion board
 * RCA 1802 CDP
 * Motorola 68008
-* Memory expansion board that plugs into probe headers.
+* Intel 4004 (?)
 
 Let me know if you like to see others.
 
