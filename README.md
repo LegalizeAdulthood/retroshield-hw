@@ -31,12 +31,21 @@ Arduino Code for each microprocessor is available:
 
 ### Next Steps
 
-My wish list.
+In no particular order (and without feasibility investigation):
 
-* Memory expansion board
-* RCA 1802 CDP
-* Motorola 68008
-* Intel 4004 (?)
+* Hardware:
+  * Memory expansion
+  * 3.3V<->5.0V Level Shifter for Arduino Due (more memory, faster cpu) 
+* CPU Support
+  * RCA 1802
+  * Motorola 68008
+  * Intel 8085
+  * Intel 8031
+  * Intel 8080
+  * Zilog Z8
+  * Intel 4004 (chips on ebay)
+* Software
+  * KIM-1
 
 Let me know if you like to see others.
 
@@ -53,17 +62,17 @@ To run Apple I, you need:
 * Arduino Mega
 * LCD Display Shield for Arduino
 
-0) Disconnect RetroShield from Arduino Mega.
-1) Program Arduino Mega with Apple I code (software/k6502_apple1/).
-2) Disconnect Arduino Mega from computer and plug RetroShield 6502.
-3) Connect Arduino Mega to computer.
-4) Open `Serial Monitor` from Arduino IDE `Tools` menu.
-5) Select `115200` for Baud and `Carriage Return` for line endings.
-6) Press DOWN buttons to assert CPU RESET.
-7) Press UP button to release CPU RESET.
-8) You should see prompt `\` in serial monitor now.
-9) type `e000.e100` + enter to see memory dump from 0xE000 to 0xE100.
-10) Optional: type `E000R` to run the Apple I Basic ROM :)
+1) Disconnect RetroShield from Arduino Mega.
+2) Program Arduino Mega with Apple I code (software/k6502_apple1/).
+3) Disconnect Arduino Mega from computer and plug RetroShield 6502.
+4) Connect Arduino Mega to computer.
+5) Open `Serial Monitor` from Arduino IDE `Tools` menu.
+6) Select `115200` for Baud and `Carriage Return` for line endings.
+7) Press DOWN buttons to assert CPU RESET.
+8) Press UP button to release CPU RESET.
+9) You should see prompt `\` in serial monitor now.
+10) type `e000.e100` + enter to see memory dump from 0xE000 to 0xE100.
+11) Optional: type `E000R` to run the Apple I Basic ROM :)
 
 
 
