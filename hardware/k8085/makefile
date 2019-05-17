@@ -1,4 +1,4 @@
-TARGET = k8085a
+TARGET = k8085
 PCBAPP = pcb
 RENAMEPCB = ../../bin/renamepcb
 MYDATE = $(shell date +'%Y_%m%d_%H%M%S')
