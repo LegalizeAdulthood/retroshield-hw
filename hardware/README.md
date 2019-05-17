@@ -5,6 +5,7 @@
 * `k65c02`: RetroShield for 6502 microprocessor
 * `k6809e`: RetroShield for 6809E microprocessor
 * `kz80`: RetroShield for Z80 microprocessor
+* `k1802`: RetroShield for 1802 microprocessor
 
 ### Tools
 
