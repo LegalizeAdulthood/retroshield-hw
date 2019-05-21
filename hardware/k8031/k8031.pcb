@@ -986,57 +986,6 @@ Element["found" "0805" "R1" "33" 300.00mil 49.7949mm -96.07mil 8.07mil 0 77 ""]
 
 	)
 
-Element["" "DIP40" "U1" "unknown" 1200.00mil 100.00mil 275.00mil -75.00mil 0 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "X1" "1" "square,thermal(0X)"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "X2" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET_OUT" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SOD" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SID" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "TRAP" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RST7.5" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RST6.5" "8" ""]
-	Pin[0.0000 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RST5.5" "9" ""]
-	Pin[0.0000 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "INTR" "10" ""]
-	Pin[0.0000 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_INTA_" "11" ""]
-	Pin[0.0000 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD0" "12" ""]
-	Pin[0.0000 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD1" "13" ""]
-	Pin[0.0000 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD2" "14" ""]
-	Pin[0.0000 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD3" "15" ""]
-	Pin[0.0000 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD4" "16" ""]
-	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD5" "17" ""]
-	Pin[0.0000 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD6" "18" ""]
-	Pin[0.0000 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "AD7" "19" ""]
-	Pin[0.0000 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "20" "thermal(1X)"]
-	Pin[600.00mil 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A8" "21" ""]
-	Pin[600.00mil 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A9" "22" ""]
-	Pin[600.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A10" "23" ""]
-	Pin[600.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A11" "24" ""]
-	Pin[600.00mil 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A12" "25" ""]
-	Pin[600.00mil 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A13" "26" ""]
-	Pin[600.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A14" "27" ""]
-	Pin[600.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A15" "28" ""]
-	Pin[600.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "S0" "29" ""]
-	Pin[600.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "ALE" "30" ""]
-	Pin[600.00mil 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_WR_" "31" ""]
-	Pin[600.00mil 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_RD_" "32" ""]
-	Pin[600.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "S1" "33" ""]
-	Pin[600.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "IO/_M_" "34" ""]
-	Pin[600.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "READY" "35" ""]
-	Pin[600.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_RESET_IN_" "36" ""]
-	Pin[600.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CLK_OUT" "37" ""]
-	Pin[600.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "HLDA" "38" ""]
-	Pin[600.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "HOLD" "39" ""]
-	Pin[600.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "40" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 1950.00mil 10.00mil]
-	ElementLine [-50.00mil 1950.00mil 650.00mil 1950.00mil 10.00mil]
-	ElementLine [650.00mil 1950.00mil 650.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 250.00mil -50.00mil 10.00mil]
-	ElementLine [350.00mil -50.00mil 650.00mil -50.00mil 10.00mil]
-	ElementArc [300.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
 Element["" "HEADER2_1" "GPIO" "unknown" 575.00mil 1975.00mil -150.00mil -125.00mil 0 100 ""]
 (
 	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square,edge2"]
@@ -1050,12 +999,90 @@ Element["" "HEADER2_1" "GPIO" "unknown" 575.00mil 1975.00mil -150.00mil -125.00m
 
 	)
 
-Element["" "0805" "R2" "680" 1900.00mil 425.00mil -31.50mil 146.07mil 1 100 ""]
+Element["" "0805" "R2" "33" 1900.00mil 425.00mil -31.50mil 146.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
 	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
 	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "R3" "100K" 42.2801mm 150.00mil -6.50mil 18.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R4" "680" 1400.00mil 175.00mil -41.93mil -81.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C4" "22PF" 1675.00mil 325.00mil -31.50mil -81.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "DIP40" "U1" "unknown" 1200.00mil 100.00mil 275.00mil -75.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "P1.0" "1" "square,thermal(0X)"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.1" "2" ""]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.2" "3" ""]
+	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.3" "4" ""]
+	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.4" "5" ""]
+	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.5" "6" ""]
+	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.6" "7" ""]
+	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P1.7" "8" ""]
+	Pin[0.0000 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET" "9" ""]
+	Pin[0.0000 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RXD/P3.0" "10" ""]
+	Pin[0.0000 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "TXD/P3.1" "11" ""]
+	Pin[0.0000 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_INT0_/P3.2" "12" ""]
+	Pin[0.0000 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_INT1_/P3.3" "13" ""]
+	Pin[0.0000 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "T0/P3.4" "14" ""]
+	Pin[0.0000 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "T1/P3.5" "15" ""]
+	Pin[0.0000 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P3.6/_WR_" "16" ""]
+	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P3.7/_RD_" "17" ""]
+	Pin[0.0000 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "X2" "18" ""]
+	Pin[0.0000 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "X1" "19" ""]
+	Pin[0.0000 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "20" "thermal(1X)"]
+	Pin[600.00mil 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.0/A8" "21" ""]
+	Pin[600.00mil 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.1/A9" "22" ""]
+	Pin[600.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.2/A10" "23" ""]
+	Pin[600.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.3/A11" "24" ""]
+	Pin[600.00mil 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.4/A12" "25" ""]
+	Pin[600.00mil 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.5/A13" "26" ""]
+	Pin[600.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.6/A14" "27" ""]
+	Pin[600.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P2.7/A15" "28" ""]
+	Pin[600.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_PSEN_" "29" ""]
+	Pin[600.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "ALE" "30" ""]
+	Pin[600.00mil 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_EA_" "31" ""]
+	Pin[600.00mil 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.7/AD7" "32" ""]
+	Pin[600.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.6/AD6" "33" ""]
+	Pin[600.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.5/AD5" "34" ""]
+	Pin[600.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.4/AD4" "35" ""]
+	Pin[600.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.3/AD3" "36" ""]
+	Pin[600.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.2/AD2" "37" ""]
+	Pin[600.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.1/AD1" "38" ""]
+	Pin[600.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0.0/AD0" "39" ""]
+	Pin[600.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "40" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 1950.00mil 10.00mil]
+	ElementLine [-50.00mil 1950.00mil 650.00mil 1950.00mil 10.00mil]
+	ElementLine [650.00mil 1950.00mil 650.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 250.00mil -50.00mil 10.00mil]
+	ElementLine [350.00mil -50.00mil 650.00mil -50.00mil 10.00mil]
+	ElementArc [300.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
 
 	)
 Layer(1 "top" "copper")
@@ -1507,7 +1534,7 @@ Layer(5 "top silk" "silk")
 	Text[825.00mil 575.00mil 0 78 "TRAP" "clearline"]
 	Text[850.00mil 475.00mil 0 78 "SID" "clearline"]
 	Text[790.00mil 275.00mil 0 78 "RSTOUT" "clearline"]
-	Text[1400.00mil 375.00mil 0 121 "8085A" "clearline"]
+	Text[1400.00mil 375.00mil 0 121 "8031" "clearline"]
 	Text[865.00mil 175.00mil 0 78 "X2" "clearline"]
 	Text[7.6960mm 11.1626mm 0 142 "RETROSHIELD" "clearline"]
 	Text[864.57mil 75.00mil 0 78 "X1" "clearline"]
@@ -1516,7 +1543,7 @@ Layer(5 "top silk" "silk")
 	Text[1475.00mil 1675.00mil 0 100 "vs" "clearline"]
 	Text[1350.00mil 1750.00mil 0 100 "Small Brain" "clearline"]
 	Text[1385.00mil 1595.00mil 0 100 "Big Brain" "clearline"]
-	Text[310.00mil 540.00mil 0 140 "8085A" "clearline"]
+	Text[310.00mil 540.00mil 0 140 "8031" "clearline"]
 	Text[575.00mil 265.00mil 0 100 "SC1" "clearline"]
 	Text[310.00mil 820.00mil 0 100 "Designed by" "clearline"]
 	Text[385.00mil 1550.00mil 0 100 "CC BY-SA 4.0" "clearline"]
@@ -1576,27 +1603,43 @@ NetList()
 		Connect("C2-2")
 		Connect("J1-1")
 		Connect("J1-36")
-		Connect("U1-35")
+		Connect("R3-1")
 		Connect("U1-40")
 	)
-	Net("\\_INTA\\_" "(unknown)")
+	Net("8031_RXD" "(unknown)")
 	(
-		Connect("J1-16")
+		Connect("J1-2")
+		Connect("U1-10")
+	)
+	Net("8031_TXD" "(unknown)")
+	(
+		Connect("J1-35")
 		Connect("U1-11")
+	)
+	Net("\\_INT0\\_" "(unknown)")
+	(
+		Connect("J1-3")
+		Connect("U1-12")
+	)
+	Net("\\_INT1\\_" "(unknown)")
+	(
+		Connect("J1-34")
+		Connect("U1-13")
+	)
+	Net("\\_PSEN\\_" "(unknown)")
+	(
+		Connect("J1-11")
+		Connect("U1-29")
 	)
 	Net("\\_RD\\_" "(unknown)")
 	(
 		Connect("J1-27")
-		Connect("U1-32")
-	)
-	Net("\\_RESET_IN\\_" "(unknown)")
-	(
-		Connect("U1-36")
+		Connect("U1-17")
 	)
 	Net("\\_WR\\_" "(unknown)")
 	(
 		Connect("J1-26")
-		Connect("U1-31")
+		Connect("U1-16")
 	)
 	Net("A8" "(unknown)")
 	(
@@ -1641,134 +1684,142 @@ NetList()
 	Net("AD0" "(unknown)")
 	(
 		Connect("J1-22")
-		Connect("U1-12")
+		Connect("U1-39")
 	)
 	Net("AD1" "(unknown)")
 	(
 		Connect("J1-15")
-		Connect("U1-13")
+		Connect("U1-38")
 	)
 	Net("AD2" "(unknown)")
 	(
 		Connect("J1-23")
-		Connect("U1-14")
+		Connect("U1-37")
 	)
 	Net("AD3" "(unknown)")
 	(
 		Connect("J1-14")
-		Connect("U1-15")
+		Connect("U1-36")
 	)
 	Net("AD4" "(unknown)")
 	(
 		Connect("J1-24")
-		Connect("U1-16")
+		Connect("U1-35")
 	)
 	Net("AD5" "(unknown)")
 	(
 		Connect("J1-13")
-		Connect("U1-17")
+		Connect("U1-34")
 	)
 	Net("AD6" "(unknown)")
 	(
 		Connect("J1-25")
-		Connect("U1-18")
+		Connect("U1-33")
 	)
 	Net("AD7" "(unknown)")
 	(
 		Connect("J1-12")
-		Connect("U1-19")
+		Connect("U1-32")
 	)
 	Net("ALE" "(unknown)")
 	(
 		Connect("J1-10")
+		Connect("R4-1")
 		Connect("U1-30")
 	)
-	Net("CLK" "(unknown)")
+	Net("CLK_X1" "(unknown)")
 	(
 		Connect("C3-1")
 		Connect("R1-1")
-		Connect("U1-1")
+		Connect("U1-19")
 	)
-	Net("CLK_R" "(unknown)")
+	Net("CLK_X1_R" "(unknown)")
 	(
 		Connect("J1-17")
 		Connect("R1-2")
+	)
+	Net("CLK_X2" "(unknown)")
+	(
+		Connect("C4-1")
+		Connect("R2-2")
+		Connect("U1-18")
+	)
+	Net("CLK_X2_R" "(unknown)")
+	(
+		Connect("J1-20")
+		Connect("R2-1")
 	)
 	Net("GND" "(unknown)")
 	(
 		Connect("C1-1")
 		Connect("C2-1")
 		Connect("C3-2")
+		Connect("C4-2")
 		Connect("GPIO-2")
 		Connect("J1-18")
 		Connect("J1-19")
 		Connect("LED1-2")
 		Connect("U1-20")
-		Connect("U1-39")
+		Connect("U1-31")
 	)
 	Net("GPIO1" "(unknown)")
 	(
 		Connect("GPIO-1")
-		Connect("J1-35")
-	)
-	Net("INTR" "(unknown)")
-	(
-		Connect("J1-11")
-		Connect("U1-10")
-	)
-	Net("IO/\\_M\\_" "(unknown)")
-	(
-		Connect("J1-34")
-		Connect("U1-34")
-	)
-	Net("RST5.5" "(unknown)")
-	(
 		Connect("J1-5")
-		Connect("U1-9")
 	)
-	Net("RST6.5" "(unknown)")
+	Net("P1.0" "(unknown)")
 	(
-		Connect("J1-4")
-		Connect("U1-8")
+		Connect("J1-16")
+		Connect("U1-1")
 	)
-	Net("RST7.5" "(unknown)")
-	(
-		Connect("J1-3")
-		Connect("U1-7")
-	)
-	Net("S0" "(unknown)")
-	(
-		Connect("J1-33")
-		Connect("U1-29")
-	)
-	Net("S1" "(unknown)")
-	(
-		Connect("J1-32")
-		Connect("U1-33")
-	)
-	Net("SID" "(unknown)")
-	(
-		Connect("J1-20")
-		Connect("U1-5")
-	)
-	Net("SOD" "(unknown)")
+	Net("P1.1" "(unknown)")
 	(
 		Connect("J1-21")
+		Connect("U1-2")
+	)
+	Net("P1.2" "(unknown)")
+	(
+		Connect("U1-3")
+	)
+	Net("P1.3" "(unknown)")
+	(
 		Connect("U1-4")
 	)
-	Net("SYNC_LED" "(unknown)")
+	Net("P1.4" "(unknown)")
+	(
+		Connect("U1-5")
+	)
+	Net("P1.5" "(unknown)")
+	(
+		Connect("U1-6")
+	)
+	Net("P1.6" "(unknown)")
+	(
+		Connect("U1-7")
+	)
+	Net("P1.7" "(unknown)")
+	(
+		Connect("U1-8")
+	)
+	Net("RESET" "(unknown)")
+	(
+		Connect("J1-32")
+		Connect("R3-2")
+		Connect("U1-9")
+	)
+	Net("T0" "(unknown)")
+	(
+		Connect("J1-4")
+		Connect("U1-14")
+	)
+	Net("T1" "(unknown)")
+	(
+		Connect("J1-33")
+		Connect("U1-15")
+	)
+	Net("unnamed_net1" "(unknown)")
 	(
 		Connect("LED1-1")
-		Connect("R2-1")
-	)
-	Net("SYNC_R" "(unknown)")
-	(
-		Connect("R2-2")
-		Connect("U1-37")
-	)
-	Net("TRAP" "(unknown)")
-	(
-		Connect("J1-2")
-		Connect("U1-6")
+		Connect("R4-2")
 	)
 )
