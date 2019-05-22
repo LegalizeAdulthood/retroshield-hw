@@ -1007,7 +1007,7 @@ Element["" "HEADER2_1" "GPIO" "unknown" 450.00mil 2000.00mil -125.00mil -125.00m
 
 	)
 
-Element["selected" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
+Element["" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1016,7 +1016,7 @@ Element["selected" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 
 
 	)
 
-Element["selected" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
+Element["" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
 (
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1025,7 +1025,7 @@ Element["selected" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 1
 
 	)
 
-Element["selected" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 73.93mil 3 100 ""]
+Element["" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 78.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1034,7 +1034,7 @@ Element["selected" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 73.93mil 3 10
 
 	)
 
-Element["selected" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
+Element["" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
 (
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1043,7 +1043,7 @@ Element["selected" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 
 
 	)
 
-Element["selected" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
+Element["" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
 (
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1052,7 +1052,7 @@ Element["selected" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 
 
 	)
 
-Element["selected" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
+Element["" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1061,7 +1061,7 @@ Element["selected" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 
 
 	)
 
-Element["selected" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 96.07mil 1 100 ""]
+Element["" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 146.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1070,7 +1070,7 @@ Element["selected" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 96.07mil 1 10
 
 	)
 
-Element["selected" "0805" "C4" "22PF" 28.0452mm 45.6148mm -31.50mil -122.64mil 1 100 ""]
+Element["" "0805" "C4" "22PF" 28.0452mm 45.6148mm -31.50mil -122.64mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1596,7 +1596,7 @@ Layer(5 "top silk" "silk")
 	Text[1350.00mil 1750.00mil 0 100 "Small Brain" "clearline"]
 	Text[1385.00mil 1595.00mil 0 100 "Big Brain" "clearline"]
 	Text[310.00mil 540.00mil 0 140 "8031" "clearline"]
-	Text[575.00mil 265.00mil 0 100 "SC1" "clearline"]
+	Text[575.00mil 265.00mil 0 100 "ALE" "clearline"]
 	Text[310.00mil 820.00mil 0 100 "Designed by" "clearline"]
 	Text[385.00mil 1550.00mil 0 100 "CC BY-SA 4.0" "clearline"]
 	Text[440.00mil 1420.00mil 0 100 "hardware" "clearline"]
