@@ -804,7 +804,7 @@ Via[2000.00mil 600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
 Via[2000.00mil 700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "7" ""]
 Via[2000.00mil 800.00mil 60.00mil 30.00mil 66.00mil 38.00mil "8" ""]
 Via[2000.00mil 900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "9" ""]
-Via[2000.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "10" ""]
+Via[2000.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "10" "thermal(1X)"]
 Via[2000.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "11" ""]
 Via[2000.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "12" ""]
 Via[2000.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "13" ""]
@@ -837,14 +837,12 @@ Via[1000.00mil 2000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "20" "thermal(1X)"
 Via[1000.00mil 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
 Via[1900.00mil 200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
 Via[825.00mil 1000.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[800.00mil 700.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[900.00mil 900.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1375.00mil 850.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1375.00mil 750.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1275.00mil 1150.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1275.00mil 1250.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1275.00mil 1350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[1275.00mil 1450.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1300.00mil 1050.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1400.00mil 950.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1100.00mil 2025.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
@@ -853,19 +851,17 @@ Via[1625.00mil 1100.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[475.00mil 350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[525.00mil 300.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[675.00mil 250.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[750.00mil 200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[800.00mil 150.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[750.00mil 200.00mil 46.00mil 26.00mil 0.0000 20.00mil "" ""]
+Via[800.00mil 150.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
 Via[1675.00mil 1200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1400.00mil 1050.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[850.00mil 600.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[875.00mil 600.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[800.00mil 900.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[875.00mil 800.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[725.00mil 850.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[275.00mil 200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[525.00mil 400.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[550.00mil 550.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[450.00mil 650.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[500.00mil 600.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[550.00mil 550.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
+Via[450.00mil 650.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
+Via[500.00mil 600.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
 Via[400.00mil 475.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[450.00mil 425.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[600.00mil 400.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
@@ -874,19 +870,20 @@ Via[600.00mil 275.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[325.00mil 1300.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[850.00mil 1650.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[400.00mil 1425.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[325.00mil 1450.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[325.00mil 1450.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
 Via[275.00mil 1350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[875.00mil 1550.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[750.00mil 1650.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[900.00mil 400.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1300.00mil 400.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[275.00mil 1500.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[275.00mil 1500.00mil 46.00mil 22.00mil 0.0000 20.00mil "" ""]
 Via[900.00mil 100.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1300.00mil 100.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[475.00mil 1150.00mil 36.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[475.00mil 1250.00mil 36.00mil 20.00mil 0.0000 20.00mil "" ""]
-Via[575.00mil 1200.00mil 36.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[475.00mil 1150.00mil 46.00mil 24.00mil 0.0000 20.00mil "" ""]
+Via[475.00mil 1250.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[575.00mil 1200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[1625.00mil 950.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[900.00mil 775.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 
 Element["" "LED3" "LED1" "unknown" 625.00mil 100.00mil -50.00mil 100.00mil 0 100 ""]
 (
@@ -943,42 +940,6 @@ Element["" "HEADER36_1" "J1" "unknown" 100.00mil 100.00mil -50.00mil 1775.00mil 
 	ElementLine [150.00mil -50.00mil -50.00mil -50.00mil 10.00mil]
 	ElementLine [-50.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
 	ElementLine [50.00mil 50.00mil 50.00mil -50.00mil 10.00mil]
-
-	)
-
-Element["found" "0805" "C1" "100NF" 1900.00mil 125.00mil -31.50mil 171.07mil 1 100 ""]
-(
-	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
-	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
-
-	)
-
-Element["found" "0805" "C2" "100NF" 385.43mil 100.00mil -37.79mil 43.50mil 0 100 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-
-	)
-
-Element["found" "0805" "C3" "22PF" 1100.00mil 1950.00mil 31.50mil 73.93mil 3 100 ""]
-(
-	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
-	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
-
-	)
-
-Element["found" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
 
 	)
 
@@ -1046,16 +1007,25 @@ Element["" "HEADER2_1" "GPIO" "unknown" 450.00mil 2000.00mil -125.00mil -125.00m
 
 	)
 
-Element["" "0805" "R2" "33" 445.86mil 43.9202mm -146.07mil -31.50mil 0 100 ""]
+Element["selected" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
 (
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
 
 	)
 
-Element["" "0805" "R3" "100K" 1900.00mil 925.00mil 31.50mil -141.93mil 3 100 ""]
+Element["selected" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 73.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1064,7 +1034,34 @@ Element["" "0805" "R3" "100K" 1900.00mil 925.00mil 31.50mil -141.93mil 3 100 ""]
 
 	)
 
-Element["" "0805" "R4" "680" 1900.00mil 1070.00mil -31.50mil 96.07mil 1 100 ""]
+Element["selected" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
+(
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 96.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1073,7 +1070,7 @@ Element["" "0805" "R4" "680" 1900.00mil 1070.00mil -31.50mil 96.07mil 1 100 ""]
 
 	)
 
-Element["" "0805" "C4" "22PF" 1100.00mil 1800.00mil -31.50mil -122.64mil 1 100 ""]
+Element["selected" "0805" "C4" "22PF" 28.0452mm 45.6148mm -31.50mil -122.64mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1081,10 +1078,8 @@ Element["" "0805" "C4" "22PF" 1100.00mil 1800.00mil -31.50mil -122.64mil 1 100 "
 	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
 
 	)
-Rat[1800.00mil 1000.00mil 1 -10.00mil 53.0751mm 1  "via"]
 Layer(1 "top" "copper")
 (
-	Line[150.00mil 150.00mil 100.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 250.00mil 100.00mil 300.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 350.00mil 100.00mil 400.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 450.00mil 100.00mil 500.00mil 10.00mil 20.00mil "clearline"]
@@ -1115,7 +1110,7 @@ Layer(1 "top" "copper")
 	Line[200.00mil 1700.00mil 300.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 1100.00mil 650.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
 	Line[650.00mil 1100.00mil 925.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
-	Line[950.00mil 1450.00mil 1275.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[950.00mil 1450.00mil 1250.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1050.00mil 650.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
 	Line[650.00mil 1050.00mil 950.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
 	Line[950.00mil 1350.00mil 1275.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
@@ -1162,14 +1157,11 @@ Layer(1 "top" "copper")
 	Line[1700.00mil 1400.00mil 1550.00mil 1250.00mil 10.00mil 20.00mil "clearline"]
 	Line[1575.00mil 850.00mil 1575.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
 	Line[1650.00mil 1300.00mil 1575.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
-	Line[1800.00mil 1000.00mil 1825.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 600.00mil 1200.00mil 600.00mil 10.00mil 20.00mil "clearline"]
 	Line[1200.00mil 300.00mil 1000.00mil 300.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 200.00mil 1200.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 	Line[2000.00mil 200.00mil 1950.00mil 250.00mil 10.00mil 20.00mil "clearline"]
 	Line[1850.00mil 250.00mil 1800.00mil 200.00mil 10.00mil 20.00mil "clearline"]
-	Line[200.00mil 200.00mil 275.00mil 200.00mil 10.00mil 20.00mil "clearline"]
-	Line[150.00mil 150.00mil 275.00mil 150.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 500.00mil 1200.00mil 500.00mil 10.00mil 20.00mil "clearline"]
 	Line[1240.00mil 1050.00mil 1325.00mil 1135.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 100.00mil 200.00mil 100.00mil 25.00mil 20.00mil "clearline"]
@@ -1243,11 +1235,9 @@ Layer(1 "top" "copper")
 	Line[1000.00mil 800.00mil 1200.00mil 800.00mil 10.00mil 20.00mil "clearline"]
 	Line[790.00mil 650.00mil 850.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[850.00mil 650.00mil 950.00mil 750.00mil 10.00mil 20.00mil "clearline"]
-	Line[900.00mil 750.00mil 925.00mil 775.00mil 10.00mil 20.00mil "clearline"]
-	Line[925.00mil 775.00mil 925.00mil 805.00mil 10.00mil 20.00mil "clearline"]
-	Line[925.00mil 805.00mil 970.00mil 850.00mil 10.00mil 20.00mil "clearline"]
-	Line[1275.00mil 900.00mil 975.00mil 900.00mil 10.00mil 20.00mil "clearline"]
-	Line[975.00mil 900.00mil 875.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 750.00mil 900.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 850.00mil 970.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 900.00mil 1000.00mil 900.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 450.00mil 300.00mil 450.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 400.00mil 300.00mil 400.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 350.00mil 300.00mil 350.00mil 10.00mil 20.00mil "clearline"]
@@ -1279,13 +1269,11 @@ Layer(1 "top" "copper")
 	Line[250.00mil 700.00mil 375.00mil 825.00mil 10.00mil 20.00mil "clearline"]
 	Line[375.00mil 825.00mil 575.00mil 825.00mil 10.00mil 20.00mil "clearline"]
 	Line[575.00mil 825.00mil 650.00mil 750.00mil 10.00mil 20.00mil "clearline"]
-	Line[900.00mil 750.00mil 650.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[250.00mil 700.00mil 200.00mil 700.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 650.00mil 250.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[250.00mil 650.00mil 400.00mil 800.00mil 10.00mil 20.00mil "clearline"]
 	Line[400.00mil 800.00mil 550.00mil 800.00mil 10.00mil 20.00mil "clearline"]
 	Line[550.00mil 800.00mil 650.00mil 700.00mil 10.00mil 20.00mil "clearline"]
-	Line[650.00mil 700.00mil 800.00mil 700.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 600.00mil 250.00mil 600.00mil 10.00mil 20.00mil "clearline"]
 	Line[250.00mil 600.00mil 425.00mil 775.00mil 10.00mil 20.00mil "clearline"]
 	Line[425.00mil 775.00mil 525.00mil 775.00mil 10.00mil 20.00mil "clearline"]
@@ -1295,7 +1283,7 @@ Layer(1 "top" "copper")
 	Line[250.00mil 550.00mil 450.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[450.00mil 750.00mil 500.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[500.00mil 750.00mil 650.00mil 600.00mil 10.00mil 20.00mil "clearline"]
-	Line[650.00mil 600.00mil 850.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[650.00mil 600.00mil 875.00mil 600.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 500.00mil 300.00mil 500.00mil 10.00mil 20.00mil "clearline"]
 	Line[675.00mil 250.00mil 650.00mil 225.00mil 10.00mil 20.00mil "clearline"]
 	Line[650.00mil 225.00mil 425.00mil 225.00mil 10.00mil 20.00mil "clearline"]
@@ -1387,6 +1375,15 @@ Layer(1 "top" "copper")
 	Line[2050.00mil 100.00mil 2000.00mil 100.00mil 10.00mil 20.00mil "clearline"]
 	Line[2050.00mil 850.00mil 49.2651mm 850.00mil 10.00mil 20.00mil "clearline"]
 	Line[49.2651mm 850.00mil 1900.00mil 889.57mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 750.00mil 650.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 775.00mil 825.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[650.00mil 700.00mil 825.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[450.00mil 2000.00mil 675.00mil 2000.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 2000.00mil 750.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[750.00mil 2075.00mil 1225.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1225.00mil 2075.00mil 1275.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 2025.00mil 1275.00mil 1475.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 1475.00mil 1250.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
 )
 Layer(2 "bottom" "copper")
 (
@@ -1399,20 +1396,19 @@ Layer(2 "bottom" "copper")
 	Line[1300.00mil 1050.00mil 1300.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
 	Line[950.00mil 950.00mil 1300.00mil 950.00mil 10.00mil 20.00mil "clearline"]
 	Line[1300.00mil 950.00mil 1400.00mil 950.00mil 10.00mil 20.00mil "clearline"]
-	Line[950.00mil 850.00mil 1300.00mil 850.00mil 10.00mil 20.00mil "clearline"]
 	Line[1300.00mil 850.00mil 1375.00mil 850.00mil 10.00mil 20.00mil "clearline"]
 	Line[950.00mil 750.00mil 1300.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[1300.00mil 750.00mil 1375.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 1000.00mil 900.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 1100.00mil 850.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
 	Line[850.00mil 1100.00mil 675.00mil 925.00mil 10.00mil 20.00mil "clearline"]
-	Line[675.00mil 925.00mil 675.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 925.00mil 675.00mil 685.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 1200.00mil 875.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
 	Line[875.00mil 1200.00mil 650.00mil 975.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 1300.00mil 900.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
 	Line[600.00mil 1075.00mil 600.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[1000.00mil 1500.00mil 950.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
-	Line[575.00mil 1125.00mil 575.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[575.00mil 1125.00mil 575.00mil 640.00mil 10.00mil 20.00mil "clearline"]
 	Line[1675.00mil 1200.00mil 1550.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
 	Line[1550.00mil 1200.00mil 1400.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
 	Line[1400.00mil 1350.00mil 1275.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
@@ -1422,7 +1418,7 @@ Layer(2 "bottom" "copper")
 	Line[1275.00mil 1150.00mil 1350.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
 	Line[1350.00mil 1150.00mil 1400.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
 	Line[1400.00mil 1100.00mil 1400.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
-	Line[850.00mil 650.00mil 950.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 675.00mil 950.00mil 750.00mil 10.00mil 20.00mil "clearline"]
 	Line[900.00mil 900.00mil 950.00mil 950.00mil 10.00mil 20.00mil "clearline"]
 	Line[875.00mil 1050.00mil 925.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
 	Line[800.00mil 900.00mil 900.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
@@ -1430,40 +1426,32 @@ Layer(2 "bottom" "copper")
 	Line[600.00mil 1075.00mil 925.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
 	Line[925.00mil 1400.00mil 1000.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
 	Line[575.00mil 1125.00mil 950.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 700.00mil 850.00mil 700.00mil 10.00mil 20.00mil "clearline"]
-	Line[850.00mil 700.00mil 925.00mil 775.00mil 10.00mil 20.00mil "clearline"]
-	Line[925.00mil 775.00mil 925.00mil 825.00mil 10.00mil 20.00mil "clearline"]
-	Line[925.00mil 825.00mil 950.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 775.00mil 900.00mil 825.00mil 10.00mil 20.00mil "clearline"]
 	Line[800.00mil 75.00mil 800.00mil 25.00mil 10.00mil 20.00mil "clearline"]
-	Line[875.00mil 800.00mil 800.00mil 800.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 800.00mil 750.00mil 750.00mil 10.00mil 20.00mil "clearline"]
-	Line[750.00mil 750.00mil 750.00mil 650.00mil 10.00mil 20.00mil "clearline"]
-	Line[725.00mil 625.00mil 725.00mil 850.00mil 10.00mil 20.00mil "clearline"]
-	Line[650.00mil 975.00mil 650.00mil 650.00mil 10.00mil 20.00mil "clearline"]
-	Line[625.00mil 1025.00mil 625.00mil 650.00mil 10.00mil 20.00mil "clearline"]
-	Line[850.00mil 650.00mil 850.00mil 600.00mil 10.00mil 20.00mil "clearline"]
-	Line[725.00mil 625.00mil 750.00mil 600.00mil 10.00mil 20.00mil "clearline"]
-	Line[750.00mil 600.00mil 850.00mil 500.00mil 10.00mil 20.00mil "clearline"]
-	Line[850.00mil 500.00mil 850.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 670.00mil 725.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[650.00mil 975.00mil 650.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[625.00mil 1025.00mil 625.00mil 665.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 670.00mil 850.00mil 545.00mil 10.00mil 20.00mil "clearline"]
+	Line[850.00mil 545.00mil 850.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 	Line[850.00mil 200.00mil 800.00mil 150.00mil 10.00mil 20.00mil "clearline"]
 	Line[750.00mil 200.00mil 800.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 	Line[800.00mil 200.00mil 825.00mil 225.00mil 10.00mil 20.00mil "clearline"]
-	Line[825.00mil 225.00mil 825.00mil 500.00mil 10.00mil 20.00mil "clearline"]
-	Line[825.00mil 500.00mil 675.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[825.00mil 225.00mil 825.00mil 535.00mil 10.00mil 20.00mil "clearline"]
+	Line[825.00mil 535.00mil 675.00mil 685.00mil 10.00mil 20.00mil "clearline"]
 	Line[675.00mil 250.00mil 775.00mil 250.00mil 10.00mil 20.00mil "clearline"]
 	Line[775.00mil 250.00mil 800.00mil 275.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 275.00mil 800.00mil 500.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 500.00mil 650.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 275.00mil 800.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 525.00mil 650.00mil 675.00mil 10.00mil 20.00mil "clearline"]
 	Line[750.00mil 300.00mil 775.00mil 325.00mil 10.00mil 20.00mil "clearline"]
-	Line[775.00mil 325.00mil 775.00mil 500.00mil 10.00mil 20.00mil "clearline"]
-	Line[775.00mil 500.00mil 625.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[775.00mil 325.00mil 775.00mil 515.00mil 10.00mil 20.00mil "clearline"]
+	Line[775.00mil 515.00mil 625.00mil 665.00mil 10.00mil 20.00mil "clearline"]
 	Line[725.00mil 325.00mil 750.00mil 350.00mil 10.00mil 20.00mil "clearline"]
 	Line[750.00mil 350.00mil 750.00mil 500.00mil 10.00mil 20.00mil "clearline"]
 	Line[750.00mil 500.00mil 600.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[475.00mil 350.00mil 700.00mil 350.00mil 10.00mil 20.00mil "clearline"]
 	Line[700.00mil 350.00mil 725.00mil 375.00mil 10.00mil 20.00mil "clearline"]
-	Line[725.00mil 375.00mil 725.00mil 475.00mil 10.00mil 20.00mil "clearline"]
-	Line[725.00mil 475.00mil 575.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 375.00mil 725.00mil 490.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 490.00mil 575.00mil 640.00mil 10.00mil 20.00mil "clearline"]
 	Line[525.00mil 300.00mil 550.00mil 325.00mil 10.00mil 20.00mil "clearline"]
 	Line[725.00mil 325.00mil 550.00mil 325.00mil 10.00mil 20.00mil "clearline"]
 	Line[600.00mil 275.00mil 625.00mil 300.00mil 10.00mil 20.00mil "clearline"]
@@ -1475,22 +1463,18 @@ Layer(2 "bottom" "copper")
 	Line[325.00mil 500.00mil 350.00mil 475.00mil 10.00mil 20.00mil "clearline"]
 	Line[350.00mil 475.00mil 400.00mil 475.00mil 10.00mil 20.00mil "clearline"]
 	Line[375.00mil 1125.00mil 350.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
-	Line[350.00mil 1100.00mil 350.00mil 550.00mil 10.00mil 20.00mil "clearline"]
-	Line[350.00mil 550.00mil 375.00mil 525.00mil 10.00mil 20.00mil "clearline"]
-	Line[375.00mil 525.00mil 425.00mil 525.00mil 10.00mil 20.00mil "clearline"]
-	Line[425.00mil 525.00mil 525.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 1100.00mil 350.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 600.00mil 525.00mil 425.00mil 10.00mil 20.00mil "clearline"]
 	Line[525.00mil 425.00mil 525.00mil 400.00mil 10.00mil 20.00mil "clearline"]
 	Line[600.00mil 400.00mil 550.00mil 450.00mil 10.00mil 20.00mil "clearline"]
-	Line[550.00mil 450.00mil 525.00mil 450.00mil 10.00mil 20.00mil "clearline"]
-	Line[525.00mil 450.00mil 425.00mil 550.00mil 10.00mil 20.00mil "clearline"]
-	Line[425.00mil 550.00mil 400.00mil 550.00mil 10.00mil 20.00mil "clearline"]
-	Line[400.00mil 550.00mil 375.00mil 575.00mil 10.00mil 20.00mil "clearline"]
-	Line[375.00mil 575.00mil 375.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[550.00mil 450.00mil 397.50mil 602.50mil 10.00mil 20.00mil "clearline"]
+	Line[400.00mil 600.00mil 375.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[375.00mil 625.00mil 375.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
 	Line[375.00mil 1075.00mil 400.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
 	Line[425.00mil 1075.00mil 400.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
-	Line[400.00mil 1050.00mil 400.00mil 600.00mil 10.00mil 20.00mil "clearline"]
-	Line[400.00mil 600.00mil 525.00mil 475.00mil 10.00mil 20.00mil "clearline"]
-	Line[525.00mil 475.00mil 600.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[400.00mil 1050.00mil 400.00mil 630.00mil 10.00mil 20.00mil "clearline"]
+	Line[400.00mil 630.00mil 555.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[555.00mil 475.00mil 600.00mil 475.00mil 10.00mil 20.00mil "clearline"]
 	Line[600.00mil 475.00mil 675.00mil 400.00mil 10.00mil 20.00mil "clearline"]
 	Line[450.00mil 650.00mil 450.00mil 1025.00mil 10.00mil 20.00mil "clearline"]
 	Line[525.00mil 675.00mil 500.00mil 650.00mil 10.00mil 20.00mil "clearline"]
@@ -1519,13 +1503,18 @@ Layer(2 "bottom" "copper")
 	Line[550.00mil 650.00mil 550.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
 	Line[1400.00mil 1050.00mil 1500.00mil 950.00mil 10.00mil 20.00mil "clearline"]
 	Line[1500.00mil 950.00mil 1625.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 675.00mil 875.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 825.00mil 925.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1300.00mil 850.00mil 925.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1800.00mil 900.00mil 2000.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[1800.00mil 1000.00mil 2000.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
 	Polygon("clearpoly")
 	(
 		[2125.00mil 2050.00mil] [1725.00mil 2050.00mil] [1725.00mil 1850.00mil] [2125.00mil 1850.00mil] 
 	)
 	Polygon("clearpoly")
 	(
-		[-10.00mil 53.0751mm] [2170.00mil 53.0751mm] [2170.00mil 9.57mil] [-10.00mil 9.57mil] 
+		[0.0000 2100.00mil] [2200.00mil 2100.00mil] [2200.00mil 0.0000] [0.0000 0.0000] 
 	)
 )
 Layer(3 "outline" "outline")
@@ -1825,9 +1814,10 @@ NetList()
 		Connect("U1-20")
 		Connect("U1-31")
 	)
-	Net("GPIO1" "(unknown)")
+	Net("GPIO" "(unknown)")
 	(
 		Connect("GPIO-1")
+		Connect("J1-26")
 	)
 	Net("P1.0" "(unknown)")
 	(
@@ -1881,17 +1871,5 @@ NetList()
 	(
 		Connect("LED1-1")
 		Connect("R4-2")
-	)
-	Net("XXX" "(unknown)")
-	(
-		Connect("J1-26")
-	)
-	Net("YYY" "(unknown)")
-	(
-		Connect("J1-35")
-	)
-	Net("ZZZ" "(unknown)")
-	(
-		Connect("J1-2")
 	)
 )
