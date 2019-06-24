@@ -9,7 +9,7 @@ Grid[25.00mil 0.0000 0.0000 0]
 PolyArea[200000000.000000]
 Thermal[0.500000]
 DRC[8.00mil 10.00mil 8.00mil 10.00mil 10.00mil 10.00mil]
-Flags("nameonpcb,clearnew,snappin")
+Flags("nameonpcb,clearnew,snappin,showmask")
 Groups("1,c:2,s:3")
 Styles["Signal,10.00mil,36.00mil,20.00mil,10.00mil:Power,25.00mil,60.00mil,35.00mil,10.00mil:Fat,40.00mil,60.00mil,35.00mil,10.00mil:Skinny,6.00mil,24.02mil,11.81mil,6.00mil"]
 
@@ -1007,7 +1007,7 @@ Element["" "HEADER2_1" "GPIO" "unknown" 450.00mil 2000.00mil -125.00mil -125.00m
 
 	)
 
-Element["" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
+Element["found,selected" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1016,7 +1016,7 @@ Element["" "0805" "C1" "100NF" 48.3652mm 3.0698mm -31.50mil 171.07mil 1 100 ""]
 
 	)
 
-Element["" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
+Element["found,selected" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
 (
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1025,7 +1025,7 @@ Element["" "0805" "C2" "100NF" 389.57mil 2.4348mm -37.79mil 43.50mil 0 100 ""]
 
 	)
 
-Element["" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 78.93mil 3 100 ""]
+Element["found,selected" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 78.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1034,7 +1034,7 @@ Element["" "0805" "C3" "22PF" 28.0452mm 49.4248mm 31.50mil 78.93mil 3 100 ""]
 
 	)
 
-Element["" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
+Element["found,selected" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
 (
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1043,7 +1043,7 @@ Element["" "0805" "R1" "33" 450.00mil 1800.00mil -146.07mil -31.93mil 0 99 ""]
 
 	)
 
-Element["" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
+Element["found,selected" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
 (
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1052,7 +1052,7 @@ Element["" "0805" "R2" "33" 450.00mil 1725.00mil -146.07mil -31.50mil 0 100 ""]
 
 	)
 
-Element["" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
+Element["found,selected" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1061,7 +1061,7 @@ Element["" "0805" "R3" "100K" 48.3652mm 23.3898mm 31.50mil -141.93mil 3 100 ""]
 
 	)
 
-Element["" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 146.07mil 1 100 ""]
+Element["found,selected" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 146.07mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1070,7 +1070,7 @@ Element["" "0805" "R4" "680" 48.3652mm 27.0728mm -31.50mil 146.07mil 1 100 ""]
 
 	)
 
-Element["" "0805" "C4" "22PF" 28.0452mm 45.6148mm -31.50mil -122.64mil 1 100 ""]
+Element["found,selected" "0805" "C4" "22PF" 28.0452mm 45.6148mm -31.50mil -122.64mil 1 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1175,7 +1175,7 @@ Layer(1 "top" "copper")
 	Line[650.00mil 1900.00mil 1200.00mil 1900.00mil 10.00mil 20.00mil "clearline"]
 	Line[481.29mil 43.9202mm 579.14mil 43.9202mm 10.00mil 20.00mil "clearline"]
 	Line[579.14mil 43.9202mm 650.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
-	Line[1100.00mil 2025.00mil 1100.00mil 50.4299mm 25.00mil 20.00mil "clearline"]
+	Line[1100.00mil 2025.00mil 1100.00mil 50.4299mm 35.00mil 20.00mil "clearline"]
 	Line[1100.00mil 1700.00mil 1100.00mil 44.1851mm 40.00mil 20.00mil "clearline"]
 	Line[1200.00mil 1800.00mil 1175.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
 	Line[1175.00mil 1800.00mil 1150.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
@@ -1427,7 +1427,6 @@ Layer(2 "bottom" "copper")
 	Line[925.00mil 1400.00mil 1000.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
 	Line[575.00mil 1125.00mil 950.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
 	Line[900.00mil 775.00mil 900.00mil 825.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 75.00mil 800.00mil 25.00mil 10.00mil 20.00mil "clearline"]
 	Line[725.00mil 670.00mil 725.00mil 850.00mil 10.00mil 20.00mil "clearline"]
 	Line[650.00mil 975.00mil 650.00mil 675.00mil 10.00mil 20.00mil "clearline"]
 	Line[625.00mil 1025.00mil 625.00mil 665.00mil 10.00mil 20.00mil "clearline"]
