@@ -1,0 +1,3 @@
+schematics kexpansion.sch
+output-name kexpansion
+elements-dir symbols

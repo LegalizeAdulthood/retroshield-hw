@@ -1,0 +1,1 @@
+- make LED silkcreen bigger so flat line is easier to see for correct orientation.

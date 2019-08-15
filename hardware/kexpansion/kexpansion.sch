@@ -1,0 +1,57 @@
+v 20130925 2
+C 40000 40000 0 0 0 title-B.sym
+C 47400 40800 1 90 0 capacitor-1.sym
+{
+T 46700 41000 5 10 0 0 90 0 1
+device=CAPACITOR
+T 47500 41400 5 10 1 1 0 0 1
+refdes=C1
+T 46500 41000 5 10 0 0 90 0 1
+symversion=0.1
+T 47500 41200 5 10 1 1 0 0 1
+value=100NF
+T 47500 41000 5 10 1 1 0 0 1
+footprint=0805
+}
+C 48500 40800 1 90 0 capacitor-1.sym
+{
+T 47800 41000 5 10 0 0 90 0 1
+device=CAPACITOR
+T 48600 41400 5 10 1 1 0 0 1
+refdes=C2
+T 47600 41000 5 10 0 0 90 0 1
+symversion=0.1
+T 48600 41200 5 10 1 1 0 0 1
+value=100NF
+T 48600 41000 5 10 1 1 0 0 1
+footprint=0805
+}
+C 47000 41900 1 0 0 5V-plus-1.sym
+C 47100 40300 1 0 0 gnd-1.sym
+C 48200 40300 1 0 0 gnd-1.sym
+N 47200 40800 47200 40600 4
+N 48300 40800 48300 40600 4
+N 47200 41900 47200 41700 4
+N 48300 41700 48300 41800 4
+N 48300 41800 47200 41800 4
+T 50100 40700 9 16 1 0 0 0 1
+65C02 RETRO SHIELD FOR ARDUINO MEGA
+T 49500 41000 9 10 1 0 0 0 2
+Released under the Creative Commons Attribution Share-Alike 4.0 License
+https://creativecommons.org/licenses/by-sa/4.0/
+T 54000 40100 9 10 1 0 0 0 1
+ERTURK KOCALAR
+T 54000 40400 9 10 1 0 0 0 1
+REV A - 2019/01/27
+T 50900 40100 9 10 1 0 0 0 1
+1
+T 51600 40100 9 10 1 0 0 0 1
+1
+T 50800 40400 9 10 1 0 0 0 1
+K65C02.SCH
+T 40500 40800 9 10 1 0 0 0 3
+WDC65C02 support:
+- Install R2 [pin36.NC becomes BE and needs pull-up]
+- Remove R4 [pin1.VPB is output instead of GND]
+G 45500 40853 900 947 0 0 0
+./symbols/osha-logo.svg
