@@ -80,6 +80,28 @@ Links to Arduino Code for each microprocessor:
     * **MON85 Version 1.2** by Dave Dunfield and modified by Roman Borik.
 
 
+### Chips at hand:
+
+I secured the following chips and will get to them done next:
+
+- Intel 4004
+- Intel 4040
+- Intel 8008
+- Intel 8088
+- National INS 8060
+- Natioanl SC/MP II
+- Signetics N8X300
+- AMI S9900 (TMS 9900)
+- Commodore SID
+
+Working on obtaining:
+
+- Motorola 6800
+- Fairchild F8 or Mostek MK3850
+- Harris HD6120 / Intersil 6100 / Harris HM-6100 (PDP-8)
+
+Let me know if you want anything else to be added to the list.
+
 ### License Information
 
 * Copyright 2019 Erturk Kocalar, 8Bitforce.com
