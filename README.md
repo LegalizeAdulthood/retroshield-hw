@@ -52,9 +52,10 @@ Summary of where we are:
 | 8031           | 8031 + UART         | PAULMON2 (Paul Stoffregen) |
 | 8085           | 8085A + 8251        | MON85 (David Dunfield) |
 | 1802           | 1802 + UART         | MCSMP (Charles J, Yakym)<br>Tiny BASIC (Tom Pittman)<br>RCA BASIC3 (Ron Cenker) |
-| Signetics 2650 | upcoming | |
-| Intel 8080     | upcoming | |
-| Motorola 68008 | upcoming | |
+| Signetics 2650 | next | |
+| Intel 8080     | next | |
+| Motorola 6801 / 6803 | next | |
+| Motorola 68008 | next | |
 
 ### Arduino Code
 
