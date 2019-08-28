@@ -6,6 +6,7 @@ I'm excited to announce a very cool project for retromaniacs:
 
 * RetroShield is an 8-bit microprocessor daughtercard for Arduino Mega.
   * A real 8-bit microprocessor executes programs while Arduino Mega emulates RAM, ROM, and basic peripherals.
+  * Support for Teensy3.5 is in the works.
 * Hardware/Arduino Software for 6 microprocessors released: 
   * **MOS**: **[6502](https://en.wikipedia.org/wiki/MOS_Technology_6502)**
   * **Motorola**: **[6809](https://en.wikipedia.org/wiki/Motorola_6809)**
@@ -36,11 +37,12 @@ I'm excited to announce a very cool project for retromaniacs:
 
 ### Status
 
-2019/08/12: Released updated PCB's for 1802 and 8031.
+2019/08/27: C64 and Teensy.
 
-* For 1802, connected Q directly to Arduino to decode uart (rev A design required a jumper cable from Q to Arduino).
-* For 8031, 8031 couldn't drive an LED directly, so I rerouted the LED to the available Arduino GPIO.
-* Bit the bullet and ordered PCB Assembly service to solder SMT parts on PCB's to make it easier to build this thing.
+* Michael Steil and I brought up Commodore 64 BASIC running on RetroShield6502. Blue screen and full cursor keys supported.
+* I brought up RetroShield6502 on Teensy 3.5 boards (cpu runs at full speed 1.0+Mhz, 256K RAM, SDCard, 5V tolerant). Requires an interface board, which is my next high priority project. 
+* At VCFWest, we got Monster6502 running on RetroShield6502, www.monster6502.com.
+* Started wiring 2650 but got side-tracked by Teensy3.5.
 
 Summary of where we are:
 
