@@ -1176,7 +1176,7 @@ Element["" "TYCO_fsm2j.fp" "SW1" "unknown" 3128.50mil 502.00mil 150.00mil -95.00
 
 	)
 
-Element["" "0805" "C1" "100NF" 3500.00mil 125.00mil 53.93mil -81.50mil 0 100 ""]
+Element["selected" "0805" "C1" "100NF" 3500.00mil 125.00mil 53.93mil -81.50mil 0 100 ""]
 (
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1185,7 +1185,7 @@ Element["" "0805" "C1" "100NF" 3500.00mil 125.00mil 53.93mil -81.50mil 0 100 ""]
 
 	)
 
-Element["" "0805" "R1" "680" 150.00mil 1500.00mil 83.93mil -26.93mil 0 99 ""]
+Element["selected" "0805" "R1" "680" 150.00mil 1500.00mil 83.93mil -26.93mil 0 99 ""]
 (
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1194,7 +1194,43 @@ Element["" "0805" "R1" "680" 150.00mil 1500.00mil 83.93mil -26.93mil 0 99 ""]
 
 	)
 
-Element["" "0805" "R2" "4.7k" 950.00mil 600.00mil 77.64mil -31.50mil 0 100 ""]
+Element["selected" "0805" "R3" "4.7k" 775.00mil 600.00mil -136.50mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "C2" "100NF" 139.57mil 600.00mil 137.21mil -31.50mil 0 99 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R5" "0" 43.5501mm 575.00mil -35.64mil -106.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R4" "0" 1975.00mil 1475.00mil 93.50mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["selected" "0805" "R6" "4.7k" 3400.00mil 650.00mil -31.50mil -106.50mil 0 100 ""]
 (
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1203,43 +1239,7 @@ Element["" "0805" "R2" "4.7k" 950.00mil 600.00mil 77.64mil -31.50mil 0 100 ""]
 
 	)
 
-Element["" "0805" "R3" "4.7k" 775.00mil 600.00mil -136.50mil -31.50mil 0 100 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "C2" "100NF" 139.57mil 600.00mil 137.21mil -31.50mil 0 99 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "R5" "0" 43.5501mm 575.00mil -35.64mil -106.50mil 0 100 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "R4" "0" 1975.00mil 1475.00mil 93.50mil -31.50mil 0 100 ""]
-(
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "R6" "4.7k" 3400.00mil 650.00mil -31.50mil -106.50mil 0 100 ""]
+Element["selected" "0805" "R7" "4.7k" 3375.00mil 1450.00mil -21.07mil -106.50mil 0 100 ""]
 (
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1248,12 +1248,127 @@ Element["" "0805" "R6" "4.7k" 3400.00mil 650.00mil -31.50mil -106.50mil 0 100 ""
 
 	)
 
-Element["" "0805" "R7" "4.7k" 3375.00mil 1450.00mil -21.07mil -106.50mil 0 100 ""]
+Element["" "TSSOP20" "U5" "unknown" 2250.00mil 950.00mil -20.00mil -60.00mil 0 100 ""]
 (
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	Pad[-139.17mil -115.15mil -93.11mil -115.15mil 12.99mil 10.00mil 22.99mil "A1" "1" "square"]
+	Pad[-139.17mil -89.56mil -93.11mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCA" "2" "square"]
+	Pad[-139.17mil -63.97mil -93.11mil -63.97mil 12.99mil 10.00mil 22.99mil "A2" "3" "square"]
+	Pad[-139.17mil -38.38mil -93.11mil -38.38mil 12.99mil 10.00mil 22.99mil "A3" "4" "square"]
+	Pad[-139.17mil -12.79mil -93.11mil -12.79mil 12.99mil 10.00mil 22.99mil "A4" "5" "square"]
+	Pad[-139.17mil 12.79mil -93.11mil 12.79mil 12.99mil 10.00mil 22.99mil "A5" "6" "square"]
+	Pad[-139.17mil 38.38mil -93.11mil 38.38mil 12.99mil 10.00mil 22.99mil "A6" "7" "square"]
+	Pad[-139.17mil 63.97mil -93.11mil 63.97mil 12.99mil 10.00mil 22.99mil "A7" "8" "square"]
+	Pad[-139.17mil 89.56mil -93.11mil 89.56mil 12.99mil 10.00mil 22.99mil "A8" "9" "square"]
+	Pad[-139.17mil 115.15mil -93.11mil 115.15mil 12.99mil 10.00mil 22.99mil "OE" "10" "square"]
+	Pad[93.11mil 115.15mil 139.17mil 115.15mil 12.99mil 10.00mil 22.99mil "GND" "11" "square,edge2"]
+	Pad[93.11mil 89.56mil 139.17mil 89.56mil 12.99mil 10.00mil 22.99mil "B8" "12" "square,edge2"]
+	Pad[93.11mil 63.97mil 139.17mil 63.97mil 12.99mil 10.00mil 22.99mil "B7" "13" "square,edge2"]
+	Pad[93.11mil 38.38mil 139.17mil 38.38mil 12.99mil 10.00mil 22.99mil "B6" "14" "square,edge2"]
+	Pad[93.11mil 12.79mil 139.17mil 12.79mil 12.99mil 10.00mil 22.99mil "B5" "15" "square,edge2"]
+	Pad[93.11mil -12.79mil 139.17mil -12.79mil 12.99mil 10.00mil 22.99mil "B4" "16" "square,edge2"]
+	Pad[93.11mil -38.38mil 139.17mil -38.38mil 12.99mil 10.00mil 22.99mil "B3" "17" "square,edge2"]
+	Pad[93.11mil -63.97mil 139.17mil -63.97mil 12.99mil 10.00mil 22.99mil "B2" "18" "square,edge2"]
+	Pad[93.11mil -89.56mil 139.17mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCB" "19" "square,edge2"]
+	Pad[93.11mil -115.15mil 139.17mil -115.15mil 12.99mil 10.00mil 22.99mil "B1" "20" "square,edge2"]
+	ElementLine [-155.66mil -131.65mil -155.66mil 131.65mil 10.00mil]
+	ElementLine [-155.66mil 131.65mil 155.66mil 131.65mil 10.00mil]
+	ElementLine [155.66mil 131.65mil 155.66mil -131.65mil 10.00mil]
+	ElementLine [-155.66mil -131.65mil -25.00mil -131.65mil 10.00mil]
+	ElementLine [155.66mil -131.65mil 25.00mil -131.65mil 10.00mil]
+	ElementArc [0.0000 -131.65mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "TSSOP20" "U4" "unknown" 1700.00mil 1000.00mil -20.00mil -60.00mil 0 100 ""]
+(
+	Pad[-139.17mil -115.15mil -93.11mil -115.15mil 12.99mil 10.00mil 22.99mil "A1" "1" "square"]
+	Pad[-139.17mil -89.56mil -93.11mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCA" "2" "square"]
+	Pad[-139.17mil -63.97mil -93.11mil -63.97mil 12.99mil 10.00mil 22.99mil "A2" "3" "square"]
+	Pad[-139.17mil -38.38mil -93.11mil -38.38mil 12.99mil 10.00mil 22.99mil "A3" "4" "square"]
+	Pad[-139.17mil -12.79mil -93.11mil -12.79mil 12.99mil 10.00mil 22.99mil "A4" "5" "square"]
+	Pad[-139.17mil 12.79mil -93.11mil 12.79mil 12.99mil 10.00mil 22.99mil "A5" "6" "square"]
+	Pad[-139.17mil 38.38mil -93.11mil 38.38mil 12.99mil 10.00mil 22.99mil "A6" "7" "square"]
+	Pad[-139.17mil 63.97mil -93.11mil 63.97mil 12.99mil 10.00mil 22.99mil "A7" "8" "square"]
+	Pad[-139.17mil 89.56mil -93.11mil 89.56mil 12.99mil 10.00mil 22.99mil "A8" "9" "square"]
+	Pad[-139.17mil 115.15mil -93.11mil 115.15mil 12.99mil 10.00mil 22.99mil "OE" "10" "square"]
+	Pad[93.11mil 115.15mil 139.17mil 115.15mil 12.99mil 10.00mil 22.99mil "GND" "11" "square,edge2"]
+	Pad[93.11mil 89.56mil 139.17mil 89.56mil 12.99mil 10.00mil 22.99mil "B8" "12" "square,edge2"]
+	Pad[93.11mil 63.97mil 139.17mil 63.97mil 12.99mil 10.00mil 22.99mil "B7" "13" "square,edge2"]
+	Pad[93.11mil 38.38mil 139.17mil 38.38mil 12.99mil 10.00mil 22.99mil "B6" "14" "square,edge2"]
+	Pad[93.11mil 12.79mil 139.17mil 12.79mil 12.99mil 10.00mil 22.99mil "B5" "15" "square,edge2"]
+	Pad[93.11mil -12.79mil 139.17mil -12.79mil 12.99mil 10.00mil 22.99mil "B4" "16" "square,edge2"]
+	Pad[93.11mil -38.38mil 139.17mil -38.38mil 12.99mil 10.00mil 22.99mil "B3" "17" "square,edge2"]
+	Pad[93.11mil -63.97mil 139.17mil -63.97mil 12.99mil 10.00mil 22.99mil "B2" "18" "square,edge2"]
+	Pad[93.11mil -89.56mil 139.17mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCB" "19" "square,edge2"]
+	Pad[93.11mil -115.15mil 139.17mil -115.15mil 12.99mil 10.00mil 22.99mil "B1" "20" "square,edge2"]
+	ElementLine [-155.66mil -131.65mil -155.66mil 131.65mil 10.00mil]
+	ElementLine [-155.66mil 131.65mil 155.66mil 131.65mil 10.00mil]
+	ElementLine [155.66mil 131.65mil 155.66mil -131.65mil 10.00mil]
+	ElementLine [-155.66mil -131.65mil -25.00mil -131.65mil 10.00mil]
+	ElementLine [155.66mil -131.65mil 25.00mil -131.65mil 10.00mil]
+	ElementArc [0.0000 -131.65mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "TSSOP20" "U3" "unknown" 1700.00mil 1325.00mil -20.00mil -60.00mil 0 100 ""]
+(
+	Pad[-139.17mil -115.15mil -93.11mil -115.15mil 12.99mil 10.00mil 22.99mil "A1" "1" "square"]
+	Pad[-139.17mil -89.56mil -93.11mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCA" "2" "square"]
+	Pad[-139.17mil -63.97mil -93.11mil -63.97mil 12.99mil 10.00mil 22.99mil "A2" "3" "square"]
+	Pad[-139.17mil -38.38mil -93.11mil -38.38mil 12.99mil 10.00mil 22.99mil "A3" "4" "square"]
+	Pad[-139.17mil -12.79mil -93.11mil -12.79mil 12.99mil 10.00mil 22.99mil "A4" "5" "square"]
+	Pad[-139.17mil 12.79mil -93.11mil 12.79mil 12.99mil 10.00mil 22.99mil "A5" "6" "square"]
+	Pad[-139.17mil 38.38mil -93.11mil 38.38mil 12.99mil 10.00mil 22.99mil "A6" "7" "square"]
+	Pad[-139.17mil 63.97mil -93.11mil 63.97mil 12.99mil 10.00mil 22.99mil "A7" "8" "square"]
+	Pad[-139.17mil 89.56mil -93.11mil 89.56mil 12.99mil 10.00mil 22.99mil "A8" "9" "square"]
+	Pad[-139.17mil 115.15mil -93.11mil 115.15mil 12.99mil 10.00mil 22.99mil "OE" "10" "square"]
+	Pad[93.11mil 115.15mil 139.17mil 115.15mil 12.99mil 10.00mil 22.99mil "GND" "11" "square,edge2"]
+	Pad[93.11mil 89.56mil 139.17mil 89.56mil 12.99mil 10.00mil 22.99mil "B8" "12" "square,edge2"]
+	Pad[93.11mil 63.97mil 139.17mil 63.97mil 12.99mil 10.00mil 22.99mil "B7" "13" "square,edge2"]
+	Pad[93.11mil 38.38mil 139.17mil 38.38mil 12.99mil 10.00mil 22.99mil "B6" "14" "square,edge2"]
+	Pad[93.11mil 12.79mil 139.17mil 12.79mil 12.99mil 10.00mil 22.99mil "B5" "15" "square,edge2"]
+	Pad[93.11mil -12.79mil 139.17mil -12.79mil 12.99mil 10.00mil 22.99mil "B4" "16" "square,edge2"]
+	Pad[93.11mil -38.38mil 139.17mil -38.38mil 12.99mil 10.00mil 22.99mil "B3" "17" "square,edge2"]
+	Pad[93.11mil -63.97mil 139.17mil -63.97mil 12.99mil 10.00mil 22.99mil "B2" "18" "square,edge2"]
+	Pad[93.11mil -89.56mil 139.17mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCB" "19" "square,edge2"]
+	Pad[93.11mil -115.15mil 139.17mil -115.15mil 12.99mil 10.00mil 22.99mil "B1" "20" "square,edge2"]
+	ElementLine [-155.66mil -131.65mil -155.66mil 131.65mil 10.00mil]
+	ElementLine [-155.66mil 131.65mil 155.66mil 131.65mil 10.00mil]
+	ElementLine [155.66mil 131.65mil 155.66mil -131.65mil 10.00mil]
+	ElementLine [-155.66mil -131.65mil -25.00mil -131.65mil 10.00mil]
+	ElementLine [155.66mil -131.65mil 25.00mil -131.65mil 10.00mil]
+	ElementArc [0.0000 -131.65mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "TSSOP20" "U2" "unknown" 2300.00mil 1250.00mil -20.00mil -60.00mil 0 100 ""]
+(
+	Pad[-139.17mil -115.15mil -93.11mil -115.15mil 12.99mil 10.00mil 22.99mil "A1" "1" "square"]
+	Pad[-139.17mil -89.56mil -93.11mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCA" "2" "square"]
+	Pad[-139.17mil -63.97mil -93.11mil -63.97mil 12.99mil 10.00mil 22.99mil "A2" "3" "square"]
+	Pad[-139.17mil -38.38mil -93.11mil -38.38mil 12.99mil 10.00mil 22.99mil "A3" "4" "square"]
+	Pad[-139.17mil -12.79mil -93.11mil -12.79mil 12.99mil 10.00mil 22.99mil "A4" "5" "square"]
+	Pad[-139.17mil 12.79mil -93.11mil 12.79mil 12.99mil 10.00mil 22.99mil "A5" "6" "square"]
+	Pad[-139.17mil 38.38mil -93.11mil 38.38mil 12.99mil 10.00mil 22.99mil "A6" "7" "square"]
+	Pad[-139.17mil 63.97mil -93.11mil 63.97mil 12.99mil 10.00mil 22.99mil "A7" "8" "square"]
+	Pad[-139.17mil 89.56mil -93.11mil 89.56mil 12.99mil 10.00mil 22.99mil "A8" "9" "square"]
+	Pad[-139.17mil 115.15mil -93.11mil 115.15mil 12.99mil 10.00mil 22.99mil "OE" "10" "square"]
+	Pad[93.11mil 115.15mil 139.17mil 115.15mil 12.99mil 10.00mil 22.99mil "GND" "11" "square,edge2"]
+	Pad[93.11mil 89.56mil 139.17mil 89.56mil 12.99mil 10.00mil 22.99mil "B8" "12" "square,edge2"]
+	Pad[93.11mil 63.97mil 139.17mil 63.97mil 12.99mil 10.00mil 22.99mil "B7" "13" "square,edge2"]
+	Pad[93.11mil 38.38mil 139.17mil 38.38mil 12.99mil 10.00mil 22.99mil "B6" "14" "square,edge2"]
+	Pad[93.11mil 12.79mil 139.17mil 12.79mil 12.99mil 10.00mil 22.99mil "B5" "15" "square,edge2"]
+	Pad[93.11mil -12.79mil 139.17mil -12.79mil 12.99mil 10.00mil 22.99mil "B4" "16" "square,edge2"]
+	Pad[93.11mil -38.38mil 139.17mil -38.38mil 12.99mil 10.00mil 22.99mil "B3" "17" "square,edge2"]
+	Pad[93.11mil -63.97mil 139.17mil -63.97mil 12.99mil 10.00mil 22.99mil "B2" "18" "square,edge2"]
+	Pad[93.11mil -89.56mil 139.17mil -89.56mil 12.99mil 10.00mil 22.99mil "VCCB" "19" "square,edge2"]
+	Pad[93.11mil -115.15mil 139.17mil -115.15mil 12.99mil 10.00mil 22.99mil "B1" "20" "square,edge2"]
+	ElementLine [-155.66mil -131.65mil -155.66mil 131.65mil 10.00mil]
+	ElementLine [-155.66mil 131.65mil 155.66mil 131.65mil 10.00mil]
+	ElementLine [155.66mil 131.65mil 155.66mil -131.65mil 10.00mil]
+	ElementLine [-155.66mil -131.65mil -25.00mil -131.65mil 10.00mil]
+	ElementLine [155.66mil -131.65mil 25.00mil -131.65mil 10.00mil]
+	ElementArc [0.0000 -131.65mil 25.00mil 25.00mil 0 180 10.00mil]
 
 	)
 Layer(1 "top" "copper")
@@ -1956,11 +2071,11 @@ Layer(5 "top silk" "silk")
 	Text[1910.00mil 1570.00mil 0 100 "Designed by" "clearline"]
 	Text[3325.00mil 925.00mil 0 77 "FAST" "clearline"]
 	Text[3325.00mil 1125.00mil 0 77 "SLOW" "clearline"]
-	Text[510.00mil 1665.00mil 0 140 "ADAPTER" "clearline"]
-	Text[505.00mil 1770.00mil 0 100 "Rev 0.9" "clearline"]
-	Text[12.7760mm 39.7376mm 0 142 "RETROSHIELD -> TEENSY" "clearline"]
 	Text[73.6139mm 11.3580mm 0 210 "P" "clearline"]
 	Text[73.5419mm 39.2260mm 0 210 "C" "clearline"]
+	Text[210.00mil 1040.00mil 0 140 "ADAPTER" "clearline"]
+	Text[205.00mil 1145.00mil 0 100 "Rev 0.9" "clearline"]
+	Text[5.1560mm 23.8626mm 0 142 "RETROSHIELD -> TEENSY" "clearline"]
 	Polygon("pin,via")
 	(
 		[9.2286mm 59.00mil] [362.50mil 1.5067mm] [9.1955mm 1.5260mm] [9.1831mm 1.5867mm] [9.1737mm 1.6431mm] 
@@ -2014,6 +2129,14 @@ NetList()
 		Connect("R7-2")
 		Connect("U1-15")
 		Connect("U1-46")
+		Connect("U2-2")
+		Connect("U2-10")
+		Connect("U3-2")
+		Connect("U3-10")
+		Connect("U4-2")
+		Connect("U4-10")
+		Connect("U5-2")
+		Connect("U5-10")
 	)
 	Net("+5V" "(unknown)")
 	(
@@ -2026,130 +2149,253 @@ NetList()
 		Connect("P2-8")
 		Connect("P5-3")
 		Connect("R1-1")
-		Connect("R2-2")
 		Connect("R3-2")
 		Connect("U1-48")
+		Connect("U2-19")
+		Connect("U3-19")
+		Connect("U4-19")
+		Connect("U5-19")
 	)
 	Net("AD0" "(unknown)")
 	(
-		Connect("J1-2")
 		Connect("U1-37")
+		Connect("U2-1")
+	)
+	Net("AD0_5V" "(unknown)")
+	(
+		Connect("J1-2")
+		Connect("U2-20")
 	)
 	Net("AD1" "(unknown)")
 	(
-		Connect("J1-35")
 		Connect("U1-44")
+		Connect("U2-3")
+	)
+	Net("AD1_5V" "(unknown)")
+	(
+		Connect("J1-35")
+		Connect("U2-18")
 	)
 	Net("AD2" "(unknown)")
 	(
-		Connect("J1-3")
 		Connect("U1-45")
+		Connect("U2-4")
+	)
+	Net("AD2_5V" "(unknown)")
+	(
+		Connect("J1-3")
+		Connect("U2-17")
 	)
 	Net("AD3" "(unknown)")
 	(
-		Connect("J1-34")
 		Connect("U1-11")
+		Connect("U2-5")
+	)
+	Net("AD3_5V" "(unknown)")
+	(
+		Connect("J1-34")
+		Connect("U2-16")
 	)
 	Net("AD4" "(unknown)")
 	(
-		Connect("J1-4")
 		Connect("U1-12")
+		Connect("U2-6")
+	)
+	Net("AD4_5V" "(unknown)")
+	(
+		Connect("J1-4")
+		Connect("U2-15")
 	)
 	Net("AD5" "(unknown)")
 	(
-		Connect("J1-33")
 		Connect("PTA5-3")
 		Connect("PTC5-1")
+		Connect("U2-7")
+	)
+	Net("AD5_5V" "(unknown)")
+	(
+		Connect("J1-33")
+		Connect("U2-14")
 	)
 	Net("AD6" "(unknown)")
 	(
-		Connect("J1-5")
 		Connect("U1-13")
+		Connect("U2-8")
+	)
+	Net("AD6_5V" "(unknown)")
+	(
+		Connect("J1-5")
+		Connect("U2-13")
 	)
 	Net("AD7" "(unknown)")
 	(
-		Connect("J1-32")
 		Connect("U1-14")
+		Connect("U2-9")
+	)
+	Net("AD7_5V" "(unknown)")
+	(
+		Connect("J1-32")
+		Connect("U2-12")
 	)
 	Net("AD8" "(unknown)")
 	(
-		Connect("J1-28")
 		Connect("U1-27")
+		Connect("U3-9")
+	)
+	Net("AD8_5V" "(unknown)")
+	(
+		Connect("J1-28")
+		Connect("U3-12")
 	)
 	Net("AD9" "(unknown)")
 	(
-		Connect("J1-9")
 		Connect("U1-28")
+		Connect("U3-8")
+	)
+	Net("AD9_5V" "(unknown)")
+	(
+		Connect("J1-9")
+		Connect("U3-13")
 	)
 	Net("AD10" "(unknown)")
 	(
-		Connect("J1-29")
 		Connect("U1-29")
+		Connect("U3-7")
+	)
+	Net("AD10_5V" "(unknown)")
+	(
+		Connect("J1-29")
+		Connect("U3-14")
 	)
 	Net("AD11" "(unknown)")
 	(
-		Connect("J1-8")
 		Connect("U1-30")
+		Connect("U3-6")
+	)
+	Net("AD11_5V" "(unknown)")
+	(
+		Connect("J1-8")
+		Connect("U3-15")
 	)
 	Net("AD12" "(unknown)")
 	(
-		Connect("J1-30")
 		Connect("U1-5")
+		Connect("U3-5")
+	)
+	Net("AD12_5V" "(unknown)")
+	(
+		Connect("J1-30")
+		Connect("U3-16")
 	)
 	Net("AD13" "(unknown)")
 	(
-		Connect("J1-7")
 		Connect("U1-6")
+		Connect("U3-4")
+	)
+	Net("AD13_5V" "(unknown)")
+	(
+		Connect("J1-7")
+		Connect("U3-17")
 	)
 	Net("AD14" "(unknown)")
 	(
-		Connect("J1-31")
 		Connect("U1-18")
+		Connect("U3-3")
+	)
+	Net("AD14_5V" "(unknown)")
+	(
+		Connect("J1-31")
+		Connect("U3-18")
 	)
 	Net("AD15" "(unknown)")
 	(
-		Connect("J1-6")
 		Connect("U1-19")
+		Connect("U3-1")
+	)
+	Net("AD15_5V" "(unknown)")
+	(
+		Connect("J1-6")
+		Connect("U3-20")
+	)
+	Net("D0_5V" "(unknown)")
+	(
+		Connect("J1-22")
+		Connect("U4-12")
+	)
+	Net("D1_5V" "(unknown)")
+	(
+		Connect("J1-15")
+		Connect("U4-13")
+	)
+	Net("D2_5V" "(unknown)")
+	(
+		Connect("J1-23")
+		Connect("U4-14")
+	)
+	Net("D3_5V" "(unknown)")
+	(
+		Connect("J1-14")
+		Connect("U4-15")
+	)
+	Net("D4_5V" "(unknown)")
+	(
+		Connect("J1-24")
+		Connect("U4-16")
+	)
+	Net("D5_5V" "(unknown)")
+	(
+		Connect("J1-13")
+		Connect("U4-17")
+	)
+	Net("D6_5V" "(unknown)")
+	(
+		Connect("J1-25")
+		Connect("U4-18")
+	)
+	Net("D7_5V" "(unknown)")
+	(
+		Connect("J1-12")
+		Connect("U4-20")
 	)
 	Net("DATA0" "(unknown)")
 	(
-		Connect("J1-22")
 		Connect("U1-4")
+		Connect("U4-9")
 	)
 	Net("DATA1" "(unknown)")
 	(
-		Connect("J1-15")
 		Connect("U1-36")
+		Connect("U4-8")
 	)
 	Net("DATA2" "(unknown)")
 	(
-		Connect("J1-23")
 		Connect("U1-9")
+		Connect("U4-7")
 	)
 	Net("DATA3" "(unknown)")
 	(
-		Connect("J1-14")
 		Connect("U1-10")
+		Connect("U4-6")
 	)
 	Net("DATA4" "(unknown)")
 	(
-		Connect("J1-24")
 		Connect("U1-8")
+		Connect("U4-5")
 	)
 	Net("DATA5" "(unknown)")
 	(
-		Connect("J1-13")
 		Connect("U1-42")
+		Connect("U4-4")
 	)
 	Net("DATA6" "(unknown)")
 	(
-		Connect("J1-25")
 		Connect("U1-43")
+		Connect("U4-3")
 	)
 	Net("DATA7" "(unknown)")
 	(
-		Connect("J1-12")
 		Connect("U1-7")
+		Connect("U4-1")
 	)
 	Net("GND" "(unknown)")
 	(
@@ -2168,6 +2414,10 @@ NetList()
 		Connect("U1-1")
 		Connect("U1-34")
 		Connect("U1-47")
+		Connect("U2-11")
+		Connect("U3-11")
+		Connect("U4-11")
+		Connect("U5-11")
 	)
 	Net("KBD_DAT" "(unknown)")
 	(
@@ -2193,8 +2443,13 @@ NetList()
 	)
 	Net("PB0" "(unknown)")
 	(
-		Connect("J1-20")
 		Connect("R4-2")
+		Connect("U5-9")
+	)
+	Net("PB0_5V" "(unknown)")
+	(
+		Connect("J1-20")
+		Connect("U5-12")
 	)
 	Net("PB0_R" "(unknown)")
 	(
@@ -2203,8 +2458,13 @@ NetList()
 	)
 	Net("PB1" "(unknown)")
 	(
-		Connect("J1-17")
 		Connect("R5-2")
+		Connect("U5-8")
+	)
+	Net("PB1_5V" "(unknown)")
+	(
+		Connect("J1-17")
+		Connect("U5-13")
 	)
 	Net("PB1_R" "(unknown)")
 	(
@@ -2213,34 +2473,64 @@ NetList()
 	)
 	Net("PB2" "(unknown)")
 	(
-		Connect("J1-21")
 		Connect("U1-21")
+		Connect("U5-7")
+	)
+	Net("PB2_5V" "(unknown)")
+	(
+		Connect("J1-21")
+		Connect("U5-14")
 	)
 	Net("PB3" "(unknown)")
 	(
-		Connect("J1-16")
 		Connect("U1-22")
+		Connect("U5-6")
+	)
+	Net("PB3_5V" "(unknown)")
+	(
+		Connect("J1-16")
+		Connect("U5-15")
 	)
 	Net("PD7" "(unknown)")
 	(
-		Connect("J1-10")
 		Connect("U1-16")
+		Connect("U5-1")
+	)
+	Net("PD7_5V" "(unknown)")
+	(
+		Connect("J1-10")
+		Connect("U5-20")
 	)
 	Net("PG0" "(unknown)")
 	(
-		Connect("J1-26")
 		Connect("PTA5-1")
 		Connect("PTC5-3")
+		Connect("U5-5")
+	)
+	Net("PG0_5V" "(unknown)")
+	(
+		Connect("J1-26")
+		Connect("U5-16")
 	)
 	Net("PG1" "(unknown)")
 	(
-		Connect("J1-11")
 		Connect("U1-38")
+		Connect("U5-4")
+	)
+	Net("PG1_5V" "(unknown)")
+	(
+		Connect("J1-11")
+		Connect("U5-17")
 	)
 	Net("PG2" "(unknown)")
 	(
-		Connect("J1-27")
 		Connect("U1-39")
+		Connect("U5-3")
+	)
+	Net("PG2_5V" "(unknown)")
+	(
+		Connect("J1-27")
+		Connect("U5-18")
 	)
 	Net("PTA5" "(unknown)")
 	(
@@ -2284,7 +2574,6 @@ NetList()
 		Connect("P3-5")
 		Connect("P5-2")
 		Connect("P7-7")
-		Connect("R2-1")
 		Connect("U1-40")
 	)
 	Net("SS" "(unknown)")
