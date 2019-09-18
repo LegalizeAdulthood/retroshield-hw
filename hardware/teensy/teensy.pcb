@@ -867,21 +867,7 @@ Via[925.00mil 975.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[925.00mil 1150.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
 Via[3350.00mil 900.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
 
-Element["" "JUMPER3" "PTA5" "unknown" 2700.00mil 950.00mil 4.4183mm -6.9747mm 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" "3" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 250.00mil 10.00mil]
-	ElementLine [-50.00mil 250.00mil 50.00mil 250.00mil 10.00mil]
-	ElementLine [50.00mil 250.00mil 50.00mil -50.00mil 10.00mil]
-	ElementLine [50.00mil -50.00mil -50.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
-	ElementLine [50.00mil 50.00mil 50.00mil -50.00mil 10.00mil]
-
-	)
-
-Element["" "JUMPER3" "PTC5" "unknown" 2850.00mil 950.00mil -2.5933mm -6.8492mm 3 100 ""]
+Element["" "JUMPER3" "PTA5" "unknown" 2700.00mil 950.00mil 1.2433mm -6.3397mm 3 100 ""]
 (
 	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square"]
 	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" ""]
@@ -1418,6 +1404,20 @@ Element["" "LED3" "PWR" "unknown" 250.00mil 200.00mil -50.00mil 125.00mil 0 100 
 	ElementArc [0.0000 0.0000 59.00mil 59.00mil 135 90 10.00mil]
 	ElementArc [0.0000 0.0000 79.00mil 79.00mil 315 90 10.00mil]
 	ElementArc [0.0000 0.0000 79.00mil 79.00mil 135 90 10.00mil]
+
+	)
+
+Element["" "JUMPER3" "PTC5" "unknown" 2850.00mil 950.00mil 1.2167mm -6.2142mm 3 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" ""]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" "3" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 250.00mil 10.00mil]
+	ElementLine [-50.00mil 250.00mil 50.00mil 250.00mil 10.00mil]
+	ElementLine [50.00mil 250.00mil 50.00mil -50.00mil 10.00mil]
+	ElementLine [50.00mil -50.00mil -50.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil 50.00mil 50.00mil -50.00mil 10.00mil]
 
 	)
 Layer(1 "top" "copper")
@@ -2191,22 +2191,22 @@ Layer(4 "bottom silk" "silk")
 )
 Layer(5 "top silk" "silk")
 (
-	Line[3000.00mil 950.00mil 2925.00mil 950.00mil 10.00mil 20.00mil "clearline"]
-	Line[2925.00mil 1150.00mil 3000.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
-	Line[3075.00mil 1000.00mil 3075.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
-	Line[3200.00mil 1000.00mil 3200.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
-	Line[3000.00mil 900.00mil 3275.00mil 900.00mil 10.00mil 20.00mil "clearline"]
-	Line[3275.00mil 900.00mil 3275.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
-	Line[3275.00mil 1000.00mil 3000.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
-	Line[3000.00mil 1000.00mil 3000.00mil 900.00mil 10.00mil 20.00mil "clearline"]
-	Line[3125.00mil 900.00mil 3125.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
-	Line[3000.00mil 1100.00mil 3000.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
-	Line[3000.00mil 1200.00mil 3275.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
-	Line[3275.00mil 1200.00mil 3275.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
-	Line[3275.00mil 1100.00mil 3000.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
-	Line[3150.00mil 1100.00mil 3150.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
-	Line[2700.00mil 875.00mil 2700.00mil 825.00mil 10.00mil 20.00mil "clearline"]
-	Line[2850.00mil 875.00mil 2850.00mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[2700.00mil 900.00mil 2700.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 900.00mil 2850.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 950.00mil 2900.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[2900.00mil 1150.00mil 2975.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1000.00mil 3050.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 1000.00mil 3175.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 900.00mil 3250.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[3250.00mil 900.00mil 3250.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[3250.00mil 1000.00mil 2975.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 1000.00mil 2975.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[3100.00mil 900.00mil 3100.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 1100.00mil 2975.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 1200.00mil 3250.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[3250.00mil 1200.00mil 3250.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3250.00mil 1100.00mil 2975.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 1100.00mil 3125.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
 	Text[1175.00mil 1900.00mil 1 100 "5V" "clearline"]
 	Text[1375.00mil 1900.00mil 1 100 "3.3V" "clearline"]
 	Text[1475.00mil 1900.00mil 1 100 "5V" "clearline"]
@@ -2263,19 +2263,19 @@ Layer(5 "top silk" "silk")
 	Text[3875.00mil 1575.00mil 0 77 "PB2" "clearline"]
 	Text[3875.00mil 1675.00mil 0 77 "PB0" "clearline"]
 	Text[3875.00mil 1775.00mil 0 77 "GND" "clearline"]
-	Text[3035.00mil 920.00mil 0 100 "A5   PG0" "clearline"]
-	Text[3035.00mil 1120.00mil 0 100 "PG0  A5" "clearline"]
 	Text[3375.00mil 325.00mil 1 100 "SCL0" "clearline"]
 	Text[3275.00mil 325.00mil 1 100 "SDA0" "clearline"]
 	Text[48.7057mm 41.5358mm 0 100 "www.8bitforce.com" "clearline"]
 	Text[1910.00mil 1570.00mil 0 100 "Designed by" "clearline"]
-	Text[3325.00mil 925.00mil 0 77 "FAST" "clearline"]
-	Text[3325.00mil 1125.00mil 0 77 "SLOW" "clearline"]
 	Text[5.6689mm 48.8230mm 0 210 "P" "clearline"]
 	Text[820.35mil 48.7510mm 0 210 "C" "clearline"]
 	Text[2025.00mil 1000.00mil 0 100 "vs" "clearline"]
 	Text[1900.00mil 1075.00mil 0 100 "Small Brain" "clearline"]
 	Text[1935.00mil 920.00mil 0 100 "Big Brain" "clearline"]
+	Text[3010.00mil 920.00mil 0 100 "A5   PG0" "clearline"]
+	Text[3010.00mil 1120.00mil 0 100 "PG0  A5" "clearline"]
+	Text[3300.00mil 925.00mil 0 77 "FAST" "clearline"]
+	Text[3300.00mil 1125.00mil 0 77 "SLOW" "clearline"]
 	Polygon("pin,via")
 	(
 		[35.8986mm 1459.00mil] [1412.50mil 37.0667mm] [35.8655mm 37.0860mm] [35.8531mm 37.1467mm] [35.8437mm 37.2031mm] 
