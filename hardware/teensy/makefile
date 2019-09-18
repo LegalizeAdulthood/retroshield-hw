@@ -18,6 +18,7 @@ clean:
 	rm -f *.net *.cmd
 	rm -rf gerbers
 	rm -f *~ *- *.backup
+	rm -f *.bom
 
 gerber:
 	mkdir -p gerbers
@@ -32,3 +33,6 @@ backup:
 	mkdir -p ./archive/pcb
 	cp $(TARGET).sch ./archive/sch/$(TARGET)_$(MYDATE).sch
 	cp $(TARGET).pcb ./archive/pcb/$(TARGET)_$(MYDATE).pcb
+
+bom:
+	gnetlist -g bom -Oattrib_file=../../bin/attribs -o $(TARGET).bom $(TARGET).sch

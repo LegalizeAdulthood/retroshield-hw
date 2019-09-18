@@ -797,7 +797,7 @@ Attribute("PCB::conf::editor/line_refraction" "2")
 Via[475.00mil 100.00mil 56.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
 Via[2000.00mil 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
 Via[2000.00mil 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
-Via[2000.00mil 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" "found,connected"]
+Via[2000.00mil 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
 Via[2000.00mil 400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
 Via[2000.00mil 500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" "thermal(1X)"]
 Via[2000.00mil 600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
@@ -913,7 +913,7 @@ Element["" "HEADER36_1" "J1" "unknown" 100.00mil 100.00mil -50.00mil 1775.00mil 
 	Pin[0.0000 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL3-46" "14" ""]
 	Pin[0.0000 1400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL1-48" "15" ""]
 	Pin[0.0000 1500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PB3-50" "16" ""]
-	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PB1-52" "17" "found,connected"]
+	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PB1-52" "17" ""]
 	Pin[0.0000 1700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "GND" "18" "thermal(0X,1X)"]
 	Pin[100.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "GND" "19" "thermal(0X,1X)"]
 	Pin[100.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "53-PB0" "20" ""]
@@ -942,7 +942,7 @@ Element["" "HEADER36_1" "J1" "unknown" 100.00mil 100.00mil -50.00mil 1775.00mil 
 
 	)
 
-Element["found,selected" "0805" "C1" "100NF" 1900.00mil 175.00mil 31.50mil -121.07mil 3 100 ""]
+Element["found" "0805" "C1" "100NF" 1900.00mil 175.00mil 31.50mil -121.07mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -951,7 +951,7 @@ Element["found,selected" "0805" "C1" "100NF" 1900.00mil 175.00mil 31.50mil -121.
 
 	)
 
-Element["found,selected" "0805" "C2" "100NF" 385.43mil 100.00mil -37.79mil 43.50mil 0 100 ""]
+Element["found" "0805" "C2" "100NF" 385.43mil 100.00mil -37.79mil 43.50mil 0 100 ""]
 (
 	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -960,19 +960,19 @@ Element["found,selected" "0805" "C2" "100NF" 385.43mil 100.00mil -37.79mil 43.50
 
 	)
 
-Element["found,selected" "0805" "C3" "22PF" 1900.00mil 325.00mil -31.50mil 136.07mil 1 100 ""]
+Element["found" "0805" "C3" "22PF" 1900.00mil 325.00mil -31.50mil 136.07mil 1 100 ""]
 (
-	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "found,square,connected"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
 	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
 	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
 
 	)
 
-Element["found,selected" "0805" "R1" "33" 300.00mil 49.7949mm -96.07mil 8.07mil 0 77 ""]
+Element["found" "0805" "R1" "33" 300.00mil 49.7949mm -96.07mil 8.07mil 0 77 ""]
 (
-	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "found,square,connected"]
-	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "found,square,connected"]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
 	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
 	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
 
@@ -1017,7 +1017,7 @@ Element["" "DIP40" "U1" "unknown" 1200.00mil 100.00mil 275.00mil -75.00mil 0 100
 	Pin[600.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RUN/_WAIT_" "35" ""]
 	Pin[600.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_OPACK_" "36" ""]
 	Pin[600.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_PAUSE_" "37" ""]
-	Pin[600.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CLOCK" "38" "found,connected"]
+	Pin[600.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CLOCK" "38" ""]
 	Pin[600.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "39" ""]
 	Pin[600.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "FLAG" "40" ""]
 	ElementLine [-50.00mil -50.00mil -50.00mil 1950.00mil 10.00mil]
@@ -1029,7 +1029,7 @@ Element["" "DIP40" "U1" "unknown" 1200.00mil 100.00mil 275.00mil -75.00mil 0 100
 
 	)
 
-Element["found,selected" "0805" "R2" "680" 1100.00mil 125.00mil 31.50mil 78.93mil 3 100 ""]
+Element["found" "0805" "R2" "680" 1100.00mil 125.00mil 31.50mil 78.93mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -1047,8 +1047,8 @@ Layer(1 "top" "copper")
 	Line[100.00mil 700.00mil 150.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 750.00mil 100.00mil 800.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 900.00mil 150.00mil 850.00mil 10.00mil 20.00mil "clearline"]
-	Line[100.00mil 1700.00mil 150.00mil 1750.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[150.00mil 1750.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "found,clearline,connected"]
+	Line[100.00mil 1700.00mil 150.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1750.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 1000.00mil 150.00mil 950.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 1100.00mil 150.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1150.00mil 100.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
@@ -1058,16 +1058,16 @@ Layer(1 "top" "copper")
 	Line[275.00mil 1550.00mil 150.00mil 1550.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1550.00mil 100.00mil 1600.00mil 10.00mil 20.00mil "clearline"]
 	Line[350.00mil 100.00mil 200.00mil 100.00mil 40.00mil 20.00mil "clearline"]
-	Line[300.00mil 50.6948mm 300.00mil 2025.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[300.00mil 2025.00mil 350.00mil 2075.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[300.00mil 1925.00mil 300.00mil 1800.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[300.00mil 1800.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "found,clearline,connected"]
+	Line[300.00mil 50.6948mm 300.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 2025.00mil 350.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1925.00mil 300.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1800.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
 	Line[475.00mil 100.00mil 420.86mil 100.00mil 40.00mil 20.00mil "clearline"]
 	Line[150.00mil 350.00mil 425.00mil 350.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 400.00mil 575.00mil 400.00mil 10.00mil 20.00mil "clearline"]
-	Line[350.00mil 2075.00mil 2125.00mil 2075.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[2125.00mil 2075.00mil 2150.00mil 2050.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[2150.00mil 2050.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "found,clearline,connected"]
+	Line[350.00mil 2075.00mil 2125.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[2125.00mil 2075.00mil 2150.00mil 2050.00mil 10.00mil 20.00mil "clearline"]
+	Line[2150.00mil 2050.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 1700.00mil 300.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
 	Line[200.00mil 1100.00mil 350.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1050.00mil 275.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
@@ -1093,11 +1093,11 @@ Layer(1 "top" "copper")
 	Line[1725.00mil 375.00mil 1725.00mil 225.00mil 10.00mil 20.00mil "clearline"]
 	Line[1725.00mil 225.00mil 1750.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 	Line[1750.00mil 200.00mil 1800.00mil 200.00mil 10.00mil 20.00mil "clearline"]
-	Line[1800.00mil 300.00mil 47.9951mm 300.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[47.9951mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[48.5249mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[48.5249mm 300.00mil 2125.00mil 300.00mil 10.00mil 20.00mil "found,clearline,connected"]
-	Line[2125.00mil 300.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "found,clearline,connected"]
+	Line[1800.00mil 300.00mil 47.9951mm 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[47.9951mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "clearline"]
+	Line[48.5249mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "clearline"]
+	Line[48.5249mm 300.00mil 2125.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2125.00mil 300.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "clearline"]
 	Line[1900.00mil 400.00mil 1900.00mil 360.43mil 25.00mil 20.00mil "clearline"]
 	Line[1800.00mil 500.00mil 2000.00mil 500.00mil 10.00mil 20.00mil "clearline"]
 	Line[1800.00mil 600.00mil 2000.00mil 600.00mil 10.00mil 20.00mil "clearline"]
@@ -1304,7 +1304,7 @@ Layer(2 "bottom" "copper")
 	)
 	Polygon("clearpoly")
 	(
-		[10.00mil 2090.00mil] [2190.00mil 2090.00mil] [2190.00mil 10.00mil] [10.00mil 10.00mil] 
+		[0.0000 2100.00mil] [2200.00mil 2100.00mil] [2200.00mil 0.0000] [0.0000 0.0000] 
 	)
 )
 Layer(3 "outline" "outline")
