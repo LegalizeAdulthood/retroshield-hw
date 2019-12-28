@@ -9,10 +9,10 @@ all:
 	gsch2pcb --elements-dir "./symbols" project
 
 sch:
-	gschem $(TARGET).sch
+	gschem $(TARGET).sch &
 
 pcb:
-	$(PCBAPP) $(TARGET).pcb
+	$(PCBAPP) $(TARGET).pcb &
 	
 clean:
 	rm -f *.net *.cmd
