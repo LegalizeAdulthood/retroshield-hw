@@ -1,5 +1,17 @@
 # Pin name action command file
 
+# Start of element R23
+ChangePinName(R23, 1, 1)
+ChangePinName(R23, 2, 2)
+
+# Start of element R22
+ChangePinName(R22, 1, 1)
+ChangePinName(R22, 2, 2)
+
+# Start of element R21
+ChangePinName(R21, 1, 1)
+ChangePinName(R21, 2, 2)
+
 # Start of element U9
 ChangePinName(U9, 3, -Vout)
 ChangePinName(U9, 2, +Vin)
@@ -78,14 +90,6 @@ ChangePinName(U7, 1, VCC)
 # Start of element R10
 ChangePinName(R10, 1, 1)
 ChangePinName(R10, 2, 2)
-
-# Start of element R5
-ChangePinName(R5, 1, 1)
-ChangePinName(R5, 2, 2)
-
-# Start of element R4
-ChangePinName(R4, 1, 1)
-ChangePinName(R4, 2, 2)
 
 # Start of element R9
 ChangePinName(R9, 1, 1)
