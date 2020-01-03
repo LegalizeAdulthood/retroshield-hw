@@ -1,0 +1,2718 @@
+# release: pcb 4.0.2
+
+# To read pcb files, the pcb version (or the git source date) must be >= the file version
+FileVersion[20091103]
+
+PCB["" 6500.00mil 2100.00mil]
+
+Grid[25.00mil 0.0000 0.0000 0]
+PolyArea[200000000.000000]
+Thermal[0.500000]
+DRC[8.00mil 10.00mil 8.00mil 10.00mil 10.00mil 10.00mil]
+Flags("nameonpcb,clearnew,snappin")
+Groups("1,c:2,s:3")
+Styles["Signal,10.00mil,36.00mil,20.00mil,10.00mil:Power,25.00mil,60.00mil,35.00mil,10.00mil:Fat,40.00mil,60.00mil,35.00mil,10.00mil:Skinny,6.00mil,24.02mil,11.81mil,6.00mil"]
+
+Symbol[' ' 18.00mil]
+(
+)
+Symbol['!' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 0.0000 35.00mil 8.00mil]
+)
+Symbol['"' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 20.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 10.00mil 20.00mil 8.00mil]
+)
+Symbol['#' 12.00mil]
+(
+	SymbolLine[0.0000 35.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 20.00mil 25.00mil 8.00mil]
+	SymbolLine[15.00mil 20.00mil 15.00mil 40.00mil 8.00mil]
+	SymbolLine[5.00mil 20.00mil 5.00mil 40.00mil 8.00mil]
+)
+Symbol['$' 12.00mil]
+(
+	SymbolLine[15.00mil 15.00mil 20.00mil 20.00mil 8.00mil]
+	SymbolLine[5.00mil 15.00mil 15.00mil 15.00mil 8.00mil]
+	SymbolLine[0.0000 20.00mil 5.00mil 15.00mil 8.00mil]
+	SymbolLine[0.0000 20.00mil 0.0000 25.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[15.00mil 45.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[5.00mil 45.00mil 15.00mil 45.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 5.00mil 45.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['%' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 0.0000 20.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 10.00mil 10.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 15.00mil 15.00mil 8.00mil]
+	SymbolLine[15.00mil 15.00mil 15.00mil 20.00mil 8.00mil]
+	SymbolLine[10.00mil 25.00mil 15.00mil 20.00mil 8.00mil]
+	SymbolLine[5.00mil 25.00mil 10.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 20.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 40.00mil 10.00mil 8.00mil]
+	SymbolLine[35.00mil 50.00mil 40.00mil 45.00mil 8.00mil]
+	SymbolLine[40.00mil 40.00mil 40.00mil 45.00mil 8.00mil]
+	SymbolLine[35.00mil 35.00mil 40.00mil 40.00mil 8.00mil]
+	SymbolLine[30.00mil 35.00mil 35.00mil 35.00mil 8.00mil]
+	SymbolLine[25.00mil 40.00mil 30.00mil 35.00mil 8.00mil]
+	SymbolLine[25.00mil 40.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[25.00mil 45.00mil 30.00mil 50.00mil 8.00mil]
+	SymbolLine[30.00mil 50.00mil 35.00mil 50.00mil 8.00mil]
+)
+Symbol['&' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 25.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 15.00mil 20.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 10.00mil 10.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 15.00mil 15.00mil 8.00mil]
+	SymbolLine[15.00mil 15.00mil 15.00mil 20.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+)
+Symbol[''' 12.00mil]
+(
+	SymbolLine[0.0000 20.00mil 10.00mil 10.00mil 8.00mil]
+)
+Symbol['(' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+)
+Symbol[')' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 5.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 15.00mil 5.00mil 45.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 5.00mil 45.00mil 8.00mil]
+)
+Symbol['*' 12.00mil]
+(
+	SymbolLine[0.0000 20.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 20.00mil 20.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 20.00mil 10.00mil 40.00mil 8.00mil]
+)
+Symbol['+' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 20.00mil 10.00mil 40.00mil 8.00mil]
+)
+Symbol[',' 12.00mil]
+(
+	SymbolLine[0.0000 60.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['-' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 20.00mil 30.00mil 8.00mil]
+)
+Symbol['.' 12.00mil]
+(
+	SymbolLine[0.0000 50.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['/' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 30.00mil 15.00mil 8.00mil]
+)
+Symbol['0' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 20.00mil 20.00mil 8.00mil]
+)
+Symbol['1' 12.00mil]
+(
+	SymbolLine[0.0000 18.00mil 8.00mil 10.00mil 8.00mil]
+	SymbolLine[8.00mil 10.00mil 8.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 15.00mil 50.00mil 8.00mil]
+)
+Symbol['2' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[25.00mil 15.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 25.00mil 50.00mil 8.00mil]
+)
+Symbol['3' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 28.00mil 15.00mil 28.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 23.00mil 8.00mil]
+	SymbolLine[20.00mil 33.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 33.00mil 15.00mil 28.00mil 8.00mil]
+	SymbolLine[20.00mil 23.00mil 15.00mil 28.00mil 8.00mil]
+)
+Symbol['4' 12.00mil]
+(
+	SymbolLine[0.0000 35.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 25.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['5' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 0.0000 30.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[5.00mil 25.00mil 15.00mil 25.00mil 8.00mil]
+	SymbolLine[15.00mil 25.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['6' 12.00mil]
+(
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 28.00mil 20.00mil 33.00mil 8.00mil]
+	SymbolLine[0.0000 28.00mil 15.00mil 28.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 33.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['7' 12.00mil]
+(
+	SymbolLine[5.00mil 50.00mil 25.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 25.00mil 10.00mil 8.00mil]
+)
+Symbol['8' 12.00mil]
+(
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 37.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 37.00mil 7.00mil 30.00mil 8.00mil]
+	SymbolLine[7.00mil 30.00mil 13.00mil 30.00mil 8.00mil]
+	SymbolLine[13.00mil 30.00mil 20.00mil 37.00mil 8.00mil]
+	SymbolLine[20.00mil 37.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 23.00mil 7.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 23.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 23.00mil 8.00mil]
+	SymbolLine[13.00mil 30.00mil 20.00mil 23.00mil 8.00mil]
+)
+Symbol['9' 12.00mil]
+(
+	SymbolLine[5.00mil 50.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 25.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+)
+Symbol[':' 12.00mil]
+(
+	SymbolLine[0.0000 25.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 35.00mil 8.00mil]
+)
+Symbol[';' 12.00mil]
+(
+	SymbolLine[0.0000 50.00mil 10.00mil 40.00mil 8.00mil]
+	SymbolLine[10.00mil 25.00mil 10.00mil 30.00mil 8.00mil]
+)
+Symbol['<' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 10.00mil 20.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 10.00mil 40.00mil 8.00mil]
+)
+Symbol['=' 12.00mil]
+(
+	SymbolLine[0.0000 25.00mil 20.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 20.00mil 35.00mil 8.00mil]
+)
+Symbol['>' 12.00mil]
+(
+	SymbolLine[0.0000 20.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 10.00mil 30.00mil 8.00mil]
+)
+Symbol['?' 12.00mil]
+(
+	SymbolLine[10.00mil 30.00mil 10.00mil 35.00mil 8.00mil]
+	SymbolLine[10.00mil 45.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 20.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 20.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 20.00mil 20.00mil 8.00mil]
+)
+Symbol['@' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 40.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 40.00mil 50.00mil 8.00mil]
+	SymbolLine[50.00mil 35.00mil 50.00mil 10.00mil 8.00mil]
+	SymbolLine[50.00mil 10.00mil 40.00mil 0.0000 8.00mil]
+	SymbolLine[40.00mil 0.0000 10.00mil 0.0000 8.00mil]
+	SymbolLine[10.00mil 0.0000 0.0000 10.00mil 8.00mil]
+	SymbolLine[15.00mil 20.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 30.00mil 35.00mil 8.00mil]
+	SymbolLine[30.00mil 35.00mil 35.00mil 30.00mil 8.00mil]
+	SymbolLine[35.00mil 30.00mil 40.00mil 35.00mil 8.00mil]
+	SymbolLine[35.00mil 30.00mil 35.00mil 15.00mil 8.00mil]
+	SymbolLine[35.00mil 20.00mil 30.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 30.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 15.00mil 20.00mil 8.00mil]
+	SymbolLine[40.00mil 35.00mil 50.00mil 35.00mil 8.00mil]
+)
+Symbol['A' 12.00mil]
+(
+	SymbolLine[0.0000 20.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 20.00mil 7.00mil 10.00mil 8.00mil]
+	SymbolLine[7.00mil 10.00mil 18.00mil 10.00mil 8.00mil]
+	SymbolLine[18.00mil 10.00mil 25.00mil 20.00mil 8.00mil]
+	SymbolLine[25.00mil 20.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 25.00mil 30.00mil 8.00mil]
+)
+Symbol['B' 12.00mil]
+(
+	SymbolLine[0.0000 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[25.00mil 33.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 28.00mil 25.00mil 33.00mil 8.00mil]
+	SymbolLine[5.00mil 28.00mil 20.00mil 28.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[25.00mil 15.00mil 25.00mil 23.00mil 8.00mil]
+	SymbolLine[20.00mil 28.00mil 25.00mil 23.00mil 8.00mil]
+)
+Symbol['C' 12.00mil]
+(
+	SymbolLine[7.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 43.00mil 7.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 17.00mil 0.0000 43.00mil 8.00mil]
+	SymbolLine[0.0000 17.00mil 7.00mil 10.00mil 8.00mil]
+	SymbolLine[7.00mil 10.00mil 20.00mil 10.00mil 8.00mil]
+)
+Symbol['D' 12.00mil]
+(
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[18.00mil 10.00mil 25.00mil 17.00mil 8.00mil]
+	SymbolLine[25.00mil 17.00mil 25.00mil 43.00mil 8.00mil]
+	SymbolLine[18.00mil 50.00mil 25.00mil 43.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 18.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 18.00mil 10.00mil 8.00mil]
+)
+Symbol['E' 12.00mil]
+(
+	SymbolLine[0.0000 28.00mil 15.00mil 28.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+)
+Symbol['F' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 28.00mil 15.00mil 28.00mil 8.00mil]
+)
+Symbol['G' 12.00mil]
+(
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[25.00mil 35.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 35.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+)
+Symbol['H' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[25.00mil 10.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 25.00mil 30.00mil 8.00mil]
+)
+Symbol['I' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 10.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['J' 12.00mil]
+(
+	SymbolLine[7.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 15.00mil 45.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 15.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 0.0000 40.00mil 8.00mil]
+)
+Symbol['K' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['L' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['M' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 30.00mil 10.00mil 8.00mil]
+	SymbolLine[30.00mil 10.00mil 30.00mil 50.00mil 8.00mil]
+)
+Symbol['N' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[25.00mil 10.00mil 25.00mil 50.00mil 8.00mil]
+)
+Symbol['O' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['P' 12.00mil]
+(
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[25.00mil 15.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+)
+Symbol['Q' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[15.00mil 10.00mil 20.00mil 15.00mil 8.00mil]
+	SymbolLine[20.00mil 15.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[10.00mil 35.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['R' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[25.00mil 15.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 25.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[13.00mil 30.00mil 25.00mil 50.00mil 8.00mil]
+)
+Symbol['S' 12.00mil]
+(
+	SymbolLine[20.00mil 10.00mil 25.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 15.00mil 0.0000 25.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 35.00mil 8.00mil]
+	SymbolLine[25.00mil 35.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['T' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['U' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 10.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['V' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 20.00mil 10.00mil 8.00mil]
+)
+Symbol['W' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 30.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[25.00mil 50.00mil 30.00mil 30.00mil 8.00mil]
+	SymbolLine[30.00mil 30.00mil 30.00mil 10.00mil 8.00mil]
+)
+Symbol['X' 12.00mil]
+(
+	SymbolLine[0.0000 50.00mil 25.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 25.00mil 50.00mil 8.00mil]
+)
+Symbol['Y' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 20.00mil 10.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['Z' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 25.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 25.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 25.00mil 50.00mil 8.00mil]
+)
+Symbol['[' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['\' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 30.00mil 45.00mil 8.00mil]
+)
+Symbol[']' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['^' 12.00mil]
+(
+	SymbolLine[0.0000 15.00mil 5.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 10.00mil 10.00mil 15.00mil 8.00mil]
+)
+Symbol['_' 12.00mil]
+(
+	SymbolLine[0.0000 50.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['a' 12.00mil]
+(
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 45.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['b' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+)
+Symbol['c' 12.00mil]
+(
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['d' 12.00mil]
+(
+	SymbolLine[20.00mil 10.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+)
+Symbol['e' 12.00mil]
+(
+	SymbolLine[5.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[0.0000 40.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[20.00mil 40.00mil 20.00mil 35.00mil 8.00mil]
+)
+Symbol['f' 10.00mil]
+(
+	SymbolLine[5.00mil 15.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 15.00mil 10.00mil 10.00mil 8.00mil]
+	SymbolLine[10.00mil 10.00mil 15.00mil 10.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 10.00mil 30.00mil 8.00mil]
+)
+Symbol['g' 12.00mil]
+(
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[0.0000 60.00mil 5.00mil 65.00mil 8.00mil]
+	SymbolLine[5.00mil 65.00mil 15.00mil 65.00mil 8.00mil]
+	SymbolLine[15.00mil 65.00mil 20.00mil 60.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 20.00mil 60.00mil 8.00mil]
+)
+Symbol['h' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['i' 10.00mil]
+(
+	SymbolLine[0.0000 20.00mil 0.0000 21.00mil 10.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 50.00mil 8.00mil]
+)
+Symbol['j' 10.00mil]
+(
+	SymbolLine[5.00mil 20.00mil 5.00mil 21.00mil 10.00mil]
+	SymbolLine[5.00mil 35.00mil 5.00mil 60.00mil 8.00mil]
+	SymbolLine[0.0000 65.00mil 5.00mil 60.00mil 8.00mil]
+)
+Symbol['k' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 10.00mil 25.00mil 8.00mil]
+)
+Symbol['l' 10.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['m' 12.00mil]
+(
+	SymbolLine[5.00mil 35.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 25.00mil 30.00mil 8.00mil]
+	SymbolLine[25.00mil 30.00mil 30.00mil 30.00mil 8.00mil]
+	SymbolLine[30.00mil 30.00mil 35.00mil 35.00mil 8.00mil]
+	SymbolLine[35.00mil 35.00mil 35.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 35.00mil 8.00mil]
+)
+Symbol['n' 12.00mil]
+(
+	SymbolLine[5.00mil 35.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 35.00mil 8.00mil]
+)
+Symbol['o' 12.00mil]
+(
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['p' 12.00mil]
+(
+	SymbolLine[5.00mil 35.00mil 5.00mil 65.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 35.00mil 8.00mil]
+	SymbolLine[25.00mil 35.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 45.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['q' 12.00mil]
+(
+	SymbolLine[20.00mil 35.00mil 20.00mil 65.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 15.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['r' 12.00mil]
+(
+	SymbolLine[5.00mil 35.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 35.00mil 8.00mil]
+)
+Symbol['s' 12.00mil]
+(
+	SymbolLine[5.00mil 50.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 40.00mil 25.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 40.00mil 20.00mil 40.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 40.00mil 8.00mil]
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 25.00mil 35.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+)
+Symbol['t' 10.00mil]
+(
+	SymbolLine[5.00mil 10.00mil 5.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 45.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 25.00mil 10.00mil 25.00mil 8.00mil]
+)
+Symbol['u' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['v' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['w' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 10.00mil 50.00mil 8.00mil]
+	SymbolLine[10.00mil 50.00mil 15.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 30.00mil 15.00mil 45.00mil 8.00mil]
+	SymbolLine[15.00mil 45.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 50.00mil 25.00mil 50.00mil 8.00mil]
+	SymbolLine[25.00mil 50.00mil 30.00mil 45.00mil 8.00mil]
+	SymbolLine[30.00mil 30.00mil 30.00mil 45.00mil 8.00mil]
+)
+Symbol['x' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 20.00mil 50.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 20.00mil 30.00mil 8.00mil]
+)
+Symbol['y' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 0.0000 45.00mil 8.00mil]
+	SymbolLine[0.0000 45.00mil 5.00mil 50.00mil 8.00mil]
+	SymbolLine[20.00mil 30.00mil 20.00mil 60.00mil 8.00mil]
+	SymbolLine[15.00mil 65.00mil 20.00mil 60.00mil 8.00mil]
+	SymbolLine[5.00mil 65.00mil 15.00mil 65.00mil 8.00mil]
+	SymbolLine[0.0000 60.00mil 5.00mil 65.00mil 8.00mil]
+	SymbolLine[5.00mil 50.00mil 15.00mil 50.00mil 8.00mil]
+	SymbolLine[15.00mil 50.00mil 20.00mil 45.00mil 8.00mil]
+)
+Symbol['z' 12.00mil]
+(
+	SymbolLine[0.0000 30.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 20.00mil 30.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 20.00mil 50.00mil 8.00mil]
+)
+Symbol['{' 12.00mil]
+(
+	SymbolLine[5.00mil 15.00mil 10.00mil 10.00mil 8.00mil]
+	SymbolLine[5.00mil 15.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[0.0000 30.00mil 5.00mil 35.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 5.00mil 45.00mil 8.00mil]
+	SymbolLine[5.00mil 45.00mil 10.00mil 50.00mil 8.00mil]
+)
+Symbol['|' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 0.0000 50.00mil 8.00mil]
+)
+Symbol['}' 12.00mil]
+(
+	SymbolLine[0.0000 10.00mil 5.00mil 15.00mil 8.00mil]
+	SymbolLine[5.00mil 15.00mil 5.00mil 25.00mil 8.00mil]
+	SymbolLine[5.00mil 25.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 35.00mil 5.00mil 45.00mil 8.00mil]
+	SymbolLine[0.0000 50.00mil 5.00mil 45.00mil 8.00mil]
+)
+Symbol['~' 12.00mil]
+(
+	SymbolLine[0.0000 35.00mil 5.00mil 30.00mil 8.00mil]
+	SymbolLine[5.00mil 30.00mil 10.00mil 30.00mil 8.00mil]
+	SymbolLine[10.00mil 30.00mil 15.00mil 35.00mil 8.00mil]
+	SymbolLine[15.00mil 35.00mil 20.00mil 35.00mil 8.00mil]
+	SymbolLine[20.00mil 35.00mil 25.00mil 30.00mil 8.00mil]
+)
+Attribute("PCB::grid::unit" "mil")
+Attribute("PCB::grid::size" "25.00mil")
+Attribute("PCB::loader" "geda/pcb - nanometer")
+Attribute("PCB::conf::editor/draw_grid" "false")
+Attribute("PCB::conf::editor/buffer_number" "0")
+Attribute("PCB::conf::editor/show_solder_side" "0")
+Attribute("PCB::conf::editor/view/flip_x" "0")
+Attribute("PCB::conf::editor/view/flip_y" "0")
+Attribute("PCB::conf::editor/line_refraction" "2")
+Via[1350.00mil 1775.00mil 60.00mil 30.00mil 66.00mil 38.00mil "8" ""]
+Via[1350.00mil 1675.00mil 60.00mil 30.00mil 66.00mil 38.00mil "7" ""]
+Via[1350.00mil 1575.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
+Via[1350.00mil 1475.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" ""]
+Via[1350.00mil 1375.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
+Via[1350.00mil 1275.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
+Via[1350.00mil 1175.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
+Via[1350.00mil 1075.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
+Via[2100.00mil 1075.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
+Via[2100.00mil 1175.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
+Via[2100.00mil 1375.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
+Via[2100.00mil 1475.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" ""]
+Via[2100.00mil 1575.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
+Via[2100.00mil 1675.00mil 60.00mil 30.00mil 66.00mil 38.00mil "7" ""]
+Via[2100.00mil 1775.00mil 60.00mil 30.00mil 66.00mil 38.00mil "8" ""]
+Via[2100.00mil 1275.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
+Via[3275.00mil 1275.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
+Via[3275.00mil 1775.00mil 60.00mil 30.00mil 66.00mil 38.00mil "8" ""]
+Via[3275.00mil 1675.00mil 60.00mil 30.00mil 66.00mil 38.00mil "7" ""]
+Via[3275.00mil 1575.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
+Via[3275.00mil 1475.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" ""]
+Via[3275.00mil 1375.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
+Via[3275.00mil 1175.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
+Via[3275.00mil 1075.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
+Via[2525.00mil 1775.00mil 60.00mil 30.00mil 66.00mil 38.00mil "8" ""]
+Via[2525.00mil 1675.00mil 60.00mil 30.00mil 66.00mil 38.00mil "7" ""]
+Via[2525.00mil 1575.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
+Via[2525.00mil 1475.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" ""]
+Via[2525.00mil 1375.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
+Via[2525.00mil 1275.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
+Via[2525.00mil 1175.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
+Via[2525.00mil 1075.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
+Via[3400.00mil 175.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[3400.00mil 50.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[1400.00mil 950.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[1400.00mil 850.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[2925.00mil 1775.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[2925.00mil 1950.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[2650.00mil 1125.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[2650.00mil 1875.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[1450.00mil 900.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[42.2801mm 395.43mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
+Via[44.8201mm 460.43mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
+Via[1425.00mil 350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
+Via[675.00mil 300.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[875.00mil 300.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[575.00mil 325.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[950.00mil 350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[500.00mil 350.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[825.00mil 225.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+
+Element["" "LED3" "LED1" "unknown" 625.00mil 100.00mil -250.00mil -75.00mil 0 100 ""]
+(
+	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
+	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "warn,edge2,thermal(1X)"]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
+
+	)
+
+Element["" "HEADER36_1" "J1" "unknown" 100.00mil 100.00mil -50.00mil 1775.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "+5V" "1" "square,warn"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PA0-22" "2" "found,connected"]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PA2-24" "3" ""]
+	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PA4-26" "4" ""]
+	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PA6-28" "5" ""]
+	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PC7-30" "6" ""]
+	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PC5-32" "7" ""]
+	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PC3-34" "8" ""]
+	Pin[0.0000 800.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PC1-36" "9" ""]
+	Pin[0.0000 900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PD7-38" "10" ""]
+	Pin[0.0000 1000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PG1-40" "11" ""]
+	Pin[0.0000 1100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL7-42" "12" ""]
+	Pin[0.0000 1200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL5-44" "13" ""]
+	Pin[0.0000 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL3-46" "14" ""]
+	Pin[0.0000 1400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PL1-48" "15" ""]
+	Pin[0.0000 1500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PB3-50" "16" ""]
+	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "PB1-52" "17" ""]
+	Pin[0.0000 1700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "GND" "18" "thermal(0X,1X)"]
+	Pin[100.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "GND" "19" "thermal(0X,1X)"]
+	Pin[100.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "53-PB0" "20" ""]
+	Pin[100.00mil 1500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "51-PB2" "21" ""]
+	Pin[100.00mil 1400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "49-PL0" "22" ""]
+	Pin[100.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "47-PL2" "23" ""]
+	Pin[100.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "45-PL4" "24" ""]
+	Pin[100.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "43-PL6" "25" ""]
+	Pin[100.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "41-PG0" "26" ""]
+	Pin[100.00mil 900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "39-PG2" "27" ""]
+	Pin[100.00mil 800.00mil 60.00mil 30.00mil 66.00mil 38.00mil "37-PC0" "28" ""]
+	Pin[100.00mil 700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "35-PC2" "29" ""]
+	Pin[100.00mil 600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "33-PC4" "30" ""]
+	Pin[100.00mil 500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "31-PC6" "31" ""]
+	Pin[100.00mil 400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "29-PA7" "32" ""]
+	Pin[100.00mil 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "27-PA5" "33" ""]
+	Pin[100.00mil 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "25-PA3" "34" ""]
+	Pin[100.00mil 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "23-PA1" "35" ""]
+	Pin[100.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "+5V" "36" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 1750.00mil 10.00mil]
+	ElementLine [-50.00mil 1750.00mil 150.00mil 1750.00mil 10.00mil]
+	ElementLine [150.00mil 1750.00mil 150.00mil -50.00mil 10.00mil]
+	ElementLine [150.00mil -50.00mil -50.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil 50.00mil 50.00mil -50.00mil 10.00mil]
+
+	)
+
+Element["" "SO16" "U1" "unknown" 700.00mil 1775.00mil -20.00mil -260.00mil 0 100 ""]
+(
+	Pad[-135.00mil -175.00mil -70.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VCC" "1" "square"]
+	Pad[-135.00mil -125.00mil -70.00mil -125.00mil 20.00mil 10.00mil 30.00mil "A_out" "2" "square"]
+	Pad[-135.00mil -75.00mil -70.00mil -75.00mil 20.00mil 10.00mil 30.00mil "A_in" "3" "square"]
+	Pad[-135.00mil -25.00mil -70.00mil -25.00mil 20.00mil 10.00mil 30.00mil "B_out" "4" "square"]
+	Pad[-135.00mil 25.00mil -70.00mil 25.00mil 20.00mil 10.00mil 30.00mil "B_in" "5" "square"]
+	Pad[-135.00mil 75.00mil -70.00mil 75.00mil 20.00mil 10.00mil 30.00mil "C_out" "6" "square"]
+	Pad[-135.00mil 125.00mil -70.00mil 125.00mil 20.00mil 10.00mil 30.00mil "C_in" "7" "square"]
+	Pad[-135.00mil 175.00mil -70.00mil 175.00mil 20.00mil 10.00mil 30.00mil "VSS" "8" "square"]
+	Pad[70.00mil 175.00mil 135.00mil 175.00mil 20.00mil 10.00mil 30.00mil "D_in" "9" "square,edge2"]
+	Pad[70.00mil 125.00mil 135.00mil 125.00mil 20.00mil 10.00mil 30.00mil "D_out" "10" "square,edge2"]
+	Pad[70.00mil 75.00mil 135.00mil 75.00mil 20.00mil 10.00mil 30.00mil "E_in" "11" "square,edge2"]
+	Pad[70.00mil 25.00mil 135.00mil 25.00mil 20.00mil 10.00mil 30.00mil "E_out" "12" "square,edge2"]
+	Pad[70.00mil -25.00mil 135.00mil -25.00mil 20.00mil 10.00mil 30.00mil "TTL/_CMOS_" "13" "square,edge2"]
+	Pad[70.00mil -75.00mil 135.00mil -75.00mil 20.00mil 10.00mil 30.00mil "F_in" "14" "square,edge2"]
+	Pad[70.00mil -125.00mil 135.00mil -125.00mil 20.00mil 10.00mil 30.00mil "F_out" "15" "square,edge2"]
+	Pad[70.00mil -175.00mil 135.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VDD" "16" "square,edge2"]
+	ElementLine [-155.00mil -195.00mil -155.00mil 195.00mil 10.00mil]
+	ElementLine [-155.00mil 195.00mil 155.00mil 195.00mil 10.00mil]
+	ElementLine [155.00mil 195.00mil 155.00mil -195.00mil 10.00mil]
+	ElementLine [-155.00mil -195.00mil -25.00mil -195.00mil 10.00mil]
+	ElementLine [155.00mil -195.00mil 25.00mil -195.00mil 10.00mil]
+	ElementArc [0.0000 -195.00mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "JUMPER3" "J2" "unknown" 2225.00mil 1950.00mil 275.00mil -25.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square,edge2"]
+	Pin[100.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" "edge2"]
+	Pin[200.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "3" "3" "edge2"]
+	ElementLine [-50.00mil 50.00mil 250.00mil 50.00mil 10.00mil]
+	ElementLine [250.00mil -50.00mil 250.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 250.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil -50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil -50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 50.00mil -50.00mil 10.00mil]
+
+	)
+
+Element["" "DIP16" "U3" "unknown" 1575.00mil 1075.00mil 125.00mil 775.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "D0" "1" "square"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D1" "2" ""]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D2" "3" ""]
+	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D3" "4" ""]
+	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "5" ""]
+	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI1" "6" ""]
+	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI2" "7" ""]
+	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SYNC" "8" ""]
+	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET" "9" ""]
+	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "TEST" "10" ""]
+	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMROM" "11" ""]
+	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "12" ""]
+	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM3" "13" ""]
+	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM2" "14" ""]
+	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM1" "15" ""]
+	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM0" "16" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
+	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
+	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
+	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
+	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "DIP16" "U4" "unknown" 2750.00mil 1075.00mil 125.00mil 775.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "D0" "1" "square"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D1" "2" ""]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D2" "3" ""]
+	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D3" "4" ""]
+	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "5" ""]
+	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI1" "6" ""]
+	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI2" "7" ""]
+	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SYNC" "8" ""]
+	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET" "9" ""]
+	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0" "10" ""]
+	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CM" "11" ""]
+	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "12" ""]
+	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q3" "13" ""]
+	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q2" "14" ""]
+	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q1" "15" ""]
+	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "Q0" "16" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
+	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
+	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
+	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
+	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "LED3" "Q0" "unknown" 2575.00mil 100.00mil -25.00mil 100.00mil 0 100 ""]
+(
+	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
+	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2,thermal(1X)"]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
+
+	)
+
+Element["" "LED3" "Q1" "unknown" 2800.00mil 100.00mil -25.00mil 100.00mil 0 100 ""]
+(
+	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
+	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2,thermal(1X)"]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
+
+	)
+
+Element["" "LED3" "Q2" "unknown" 3025.00mil 100.00mil -25.00mil 100.00mil 0 100 ""]
+(
+	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
+	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2,thermal(1X)"]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
+
+	)
+
+Element["" "LED3" "Q3" "unknown" 3250.00mil 100.00mil -25.00mil 100.00mil 0 100 ""]
+(
+	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
+	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2,thermal(1X)"]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
+	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
+
+	)
+
+Element["" "SO16" "U6" "unknown" 2900.00mil 475.00mil -285.00mil 130.00mil 1 100 ""]
+(
+	Pad[-175.00mil 70.00mil -175.00mil 135.00mil 20.00mil 10.00mil 30.00mil "VCC" "1" "square,edge2"]
+	Pad[-125.00mil 70.00mil -125.00mil 135.00mil 20.00mil 10.00mil 30.00mil "En_A" "2" "square,edge2"]
+	Pad[-75.00mil 70.00mil -75.00mil 135.00mil 20.00mil 10.00mil 30.00mil "A" "3" "square,edge2"]
+	Pad[-25.00mil 70.00mil -25.00mil 135.00mil 20.00mil 10.00mil 30.00mil "E" "4" "square,edge2"]
+	Pad[25.00mil 70.00mil 25.00mil 135.00mil 20.00mil 10.00mil 30.00mil "F" "5" "square,edge2"]
+	Pad[75.00mil 70.00mil 75.00mil 135.00mil 20.00mil 10.00mil 30.00mil "B" "6" "square,edge2"]
+	Pad[125.00mil 70.00mil 125.00mil 135.00mil 20.00mil 10.00mil 30.00mil "En_B" "7" "square,edge2"]
+	Pad[175.00mil 70.00mil 175.00mil 135.00mil 20.00mil 10.00mil 30.00mil "VSS" "8" "square,edge2"]
+	Pad[175.00mil -135.00mil 175.00mil -70.00mil 20.00mil 10.00mil 30.00mil "En_C" "9" "square"]
+	Pad[125.00mil -135.00mil 125.00mil -70.00mil 20.00mil 10.00mil 30.00mil "C" "10" "square"]
+	Pad[75.00mil -135.00mil 75.00mil -70.00mil 20.00mil 10.00mil 30.00mil "G" "11" "square"]
+	Pad[25.00mil -135.00mil 25.00mil -70.00mil 20.00mil 10.00mil 30.00mil "NC" "12" "square"]
+	Pad[-25.00mil -135.00mil -25.00mil -70.00mil 20.00mil 10.00mil 30.00mil "H" "13" "square"]
+	Pad[-75.00mil -135.00mil -75.00mil -70.00mil 20.00mil 10.00mil 30.00mil "D" "14" "square"]
+	Pad[-125.00mil -135.00mil -125.00mil -70.00mil 20.00mil 10.00mil 30.00mil "En_D" "15" "square"]
+	Pad[-175.00mil -135.00mil -175.00mil -70.00mil 20.00mil 10.00mil 30.00mil "VDD" "16" "square"]
+	ElementLine [-195.00mil 155.00mil 195.00mil 155.00mil 10.00mil]
+	ElementLine [195.00mil -155.00mil 195.00mil 155.00mil 10.00mil]
+	ElementLine [-195.00mil -155.00mil 195.00mil -155.00mil 10.00mil]
+	ElementLine [-195.00mil 25.00mil -195.00mil 155.00mil 10.00mil]
+	ElementLine [-195.00mil -155.00mil -195.00mil -25.00mil 10.00mil]
+	ElementArc [-195.00mil 0.0000 25.00mil 25.00mil 90 180 10.00mil]
+
+	)
+
+Element["" "SO16" "U5" "unknown" 2330.00mil 700.00mil -20.00mil -285.00mil 0 100 ""]
+(
+	Pad[-135.00mil -175.00mil -70.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VCC" "1" "square"]
+	Pad[-135.00mil -125.00mil -70.00mil -125.00mil 20.00mil 10.00mil 30.00mil "A_out" "2" "square"]
+	Pad[-135.00mil -75.00mil -70.00mil -75.00mil 20.00mil 10.00mil 30.00mil "A_in" "3" "square"]
+	Pad[-135.00mil -25.00mil -70.00mil -25.00mil 20.00mil 10.00mil 30.00mil "B_out" "4" "square"]
+	Pad[-135.00mil 25.00mil -70.00mil 25.00mil 20.00mil 10.00mil 30.00mil "B_in" "5" "square"]
+	Pad[-135.00mil 75.00mil -70.00mil 75.00mil 20.00mil 10.00mil 30.00mil "C_out" "6" "square"]
+	Pad[-135.00mil 125.00mil -70.00mil 125.00mil 20.00mil 10.00mil 30.00mil "C_in" "7" "square"]
+	Pad[-135.00mil 175.00mil -70.00mil 175.00mil 20.00mil 10.00mil 30.00mil "VSS" "8" "square"]
+	Pad[70.00mil 175.00mil 135.00mil 175.00mil 20.00mil 10.00mil 30.00mil "D_in" "9" "square,edge2"]
+	Pad[70.00mil 125.00mil 135.00mil 125.00mil 20.00mil 10.00mil 30.00mil "D_out" "10" "found,square,edge2"]
+	Pad[70.00mil 75.00mil 135.00mil 75.00mil 20.00mil 10.00mil 30.00mil "E_in" "11" "square,edge2"]
+	Pad[70.00mil 25.00mil 135.00mil 25.00mil 20.00mil 10.00mil 30.00mil "E_out" "12" "square,edge2"]
+	Pad[70.00mil -25.00mil 135.00mil -25.00mil 20.00mil 10.00mil 30.00mil "TTL/_CMOS_" "13" "square,edge2"]
+	Pad[70.00mil -75.00mil 135.00mil -75.00mil 20.00mil 10.00mil 30.00mil "F_in" "14" "square,edge2"]
+	Pad[70.00mil -125.00mil 135.00mil -125.00mil 20.00mil 10.00mil 30.00mil "F_out" "15" "square,edge2"]
+	Pad[70.00mil -175.00mil 135.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VDD" "16" "square,edge2"]
+	ElementLine [-155.00mil -195.00mil -155.00mil 195.00mil 10.00mil]
+	ElementLine [-155.00mil 195.00mil 155.00mil 195.00mil 10.00mil]
+	ElementLine [155.00mil 195.00mil 155.00mil -195.00mil 10.00mil]
+	ElementLine [-155.00mil -195.00mil -25.00mil -195.00mil 10.00mil]
+	ElementLine [155.00mil -195.00mil 25.00mil -195.00mil 10.00mil]
+	ElementArc [0.0000 -195.00mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "JUMPER4" "U9" "unknown" 2375.00mil 100.00mil -175.00mil 225.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "-Vin" "1" "square,edge2"]
+	Pin[-100.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "+Vin" "2" "edge2"]
+	Pin[-200.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "-Vout" "3" "edge2"]
+	Pin[-300.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "+Vout" "4" "warn,edge2"]
+	ElementLine [-350.00mil -50.00mil 50.00mil -50.00mil 10.00mil]
+	ElementLine [-350.00mil -50.00mil -350.00mil 50.00mil 10.00mil]
+	ElementLine [-350.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil -50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil -50.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil 50.00mil 50.00mil 50.00mil 10.00mil]
+
+	)
+
+Element["" "JUMPER2" "J4" "unknown" 1000.00mil 1875.00mil 175.00mil -25.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square,edge2"]
+	Pin[100.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" "edge2"]
+	ElementLine [-50.00mil 50.00mil 150.00mil 50.00mil 10.00mil]
+	ElementLine [150.00mil -50.00mil 150.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 150.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil -50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil -50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 50.00mil -50.00mil 10.00mil]
+
+	)
+
+Element["" "JUMPER2" "J3" "unknown" 1000.00mil 2025.00mil 175.00mil -25.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "1" "1" "square,edge2"]
+	Pin[100.00mil 0.0000 60.00mil 30.00mil 66.00mil 38.00mil "2" "2" "edge2"]
+	ElementLine [-50.00mil 50.00mil 150.00mil 50.00mil 10.00mil]
+	ElementLine [150.00mil -50.00mil 150.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 150.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil -50.00mil 50.00mil 10.00mil]
+	ElementLine [50.00mil -50.00mil 50.00mil 50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 50.00mil -50.00mil 10.00mil]
+
+	)
+
+Element["" "SOT25" "U8" "unknown" 43.2707mm 273.43mil 33.00mil 51.00mil 0 100 ""]
+(
+	Pad[0.0000 -8.00mil 0.0000 8.00mil 24.00mil 30.00mil 30.00mil "EN" "4" "square"]
+	Pad[-78.00mil -8.00mil -78.00mil 8.00mil 24.00mil 30.00mil 30.00mil "VIN" "5" "square"]
+	Pad[-78.00mil 74.00mil -78.00mil 90.00mil 24.00mil 30.00mil 30.00mil "SW" "1" "square,edge2"]
+	Pad[-39.00mil 74.00mil -39.00mil 90.00mil 24.00mil 30.00mil 30.00mil "GND" "2" "square,edge2"]
+	Pad[0.0000 74.00mil 0.0000 90.00mil 24.00mil 30.00mil 30.00mil "VFB" "3" "square,edge2"]
+	ElementLine [20.00mil -29.00mil 20.00mil 110.00mil 10.00mil]
+	ElementLine [-98.00mil -29.00mil 20.00mil -29.00mil 10.00mil]
+	ElementLine [-98.00mil -29.00mil -98.00mil 110.00mil 10.00mil]
+	ElementLine [-98.00mil 110.00mil 20.00mil 110.00mil 10.00mil]
+
+	)
+
+Element["" "SOD123" "D1" "MBR0520LT1" 39.1051mm 415.43mil -29.14mil -170.00mil 0 100 ""]
+(
+	Pad[-6.00mil 55.00mil 6.00mil 55.00mil 69.00mil 20.00mil 75.00mil "cathode" "1" "square"]
+	Pad[-6.00mil -55.00mil 6.00mil -55.00mil 69.00mil 20.00mil 75.00mil "anode" "2" "square"]
+	ElementLine [-40.00mil 110.00mil 40.00mil 110.00mil 20.00mil]
+	ElementLine [40.00mil 110.00mil 51.00mil 76.00mil 10.00mil]
+	ElementLine [51.00mil -100.00mil 51.00mil 76.00mil 10.00mil]
+	ElementLine [-51.00mil -100.00mil 51.00mil -100.00mil 10.00mil]
+	ElementLine [-51.00mil -100.00mil -51.00mil 76.00mil 10.00mil]
+	ElementLine [-51.00mil 76.00mil -40.00mil 110.00mil 10.00mil]
+
+	)
+
+Element["" "SO16" "U7" "unknown" 802.50mil 1300.00mil -20.00mil -260.00mil 0 100 ""]
+(
+	Pad[-135.00mil -175.00mil -70.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VCC" "1" ""]
+	Pad[-135.00mil -125.00mil -70.00mil -125.00mil 20.00mil 10.00mil 30.00mil "A_out" "2" ""]
+	Pad[-135.00mil -75.00mil -70.00mil -75.00mil 20.00mil 10.00mil 30.00mil "A_in" "3" ""]
+	Pad[-135.00mil -25.00mil -70.00mil -25.00mil 20.00mil 10.00mil 30.00mil "B_out" "4" ""]
+	Pad[-135.00mil 25.00mil -70.00mil 25.00mil 20.00mil 10.00mil 30.00mil "B_in" "5" ""]
+	Pad[-135.00mil 75.00mil -70.00mil 75.00mil 20.00mil 10.00mil 30.00mil "C_out" "6" ""]
+	Pad[-135.00mil 125.00mil -70.00mil 125.00mil 20.00mil 10.00mil 30.00mil "C_in" "7" ""]
+	Pad[-135.00mil 175.00mil -70.00mil 175.00mil 20.00mil 10.00mil 30.00mil "VSS" "8" ""]
+	Pad[70.00mil 175.00mil 135.00mil 175.00mil 20.00mil 10.00mil 30.00mil "D_in" "9" "edge2"]
+	Pad[70.00mil 125.00mil 135.00mil 125.00mil 20.00mil 10.00mil 30.00mil "D_out" "10" "edge2"]
+	Pad[70.00mil 75.00mil 135.00mil 75.00mil 20.00mil 10.00mil 30.00mil "E_in" "11" "edge2"]
+	Pad[70.00mil 25.00mil 135.00mil 25.00mil 20.00mil 10.00mil 30.00mil "E_out" "12" "edge2"]
+	Pad[70.00mil -25.00mil 135.00mil -25.00mil 20.00mil 10.00mil 30.00mil "TTL/_CMOS_" "13" "edge2"]
+	Pad[70.00mil -75.00mil 135.00mil -75.00mil 20.00mil 10.00mil 30.00mil "F_in" "14" "edge2"]
+	Pad[70.00mil -125.00mil 135.00mil -125.00mil 20.00mil 10.00mil 30.00mil "F_out" "15" "edge2"]
+	Pad[70.00mil -175.00mil 135.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VDD" "16" "edge2"]
+	ElementLine [-155.00mil -195.00mil -155.00mil 195.00mil 10.00mil]
+	ElementLine [-155.00mil 195.00mil 155.00mil 195.00mil 10.00mil]
+	ElementLine [155.00mil 195.00mil 155.00mil -195.00mil 10.00mil]
+	ElementLine [-155.00mil -195.00mil -25.00mil -195.00mil 10.00mil]
+	ElementLine [155.00mil -195.00mil 25.00mil -195.00mil 10.00mil]
+	ElementArc [0.0000 -195.00mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "SO16" "U2" "unknown" 797.50mil 825.00mil -20.00mil -260.00mil 0 100 ""]
+(
+	Pad[-135.00mil -175.00mil -70.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VCC" "1" "square"]
+	Pad[-135.00mil -125.00mil -70.00mil -125.00mil 20.00mil 10.00mil 30.00mil "En_A" "2" "square"]
+	Pad[-135.00mil -75.00mil -70.00mil -75.00mil 20.00mil 10.00mil 30.00mil "A" "3" "square"]
+	Pad[-135.00mil -25.00mil -70.00mil -25.00mil 20.00mil 10.00mil 30.00mil "E" "4" "square"]
+	Pad[-135.00mil 25.00mil -70.00mil 25.00mil 20.00mil 10.00mil 30.00mil "F" "5" "square"]
+	Pad[-135.00mil 75.00mil -70.00mil 75.00mil 20.00mil 10.00mil 30.00mil "B" "6" "square"]
+	Pad[-135.00mil 125.00mil -70.00mil 125.00mil 20.00mil 10.00mil 30.00mil "En_B" "7" "square"]
+	Pad[-135.00mil 175.00mil -70.00mil 175.00mil 20.00mil 10.00mil 30.00mil "VSS" "8" "square"]
+	Pad[70.00mil 175.00mil 135.00mil 175.00mil 20.00mil 10.00mil 30.00mil "En_C" "9" "square,edge2"]
+	Pad[70.00mil 125.00mil 135.00mil 125.00mil 20.00mil 10.00mil 30.00mil "C" "10" "square,edge2"]
+	Pad[70.00mil 75.00mil 135.00mil 75.00mil 20.00mil 10.00mil 30.00mil "G" "11" "square,edge2"]
+	Pad[70.00mil 25.00mil 135.00mil 25.00mil 20.00mil 10.00mil 30.00mil "NC" "12" "square,edge2"]
+	Pad[70.00mil -25.00mil 135.00mil -25.00mil 20.00mil 10.00mil 30.00mil "H" "13" "square,edge2"]
+	Pad[70.00mil -75.00mil 135.00mil -75.00mil 20.00mil 10.00mil 30.00mil "D" "14" "square,edge2"]
+	Pad[70.00mil -125.00mil 135.00mil -125.00mil 20.00mil 10.00mil 30.00mil "En_D" "15" "square,edge2"]
+	Pad[70.00mil -175.00mil 135.00mil -175.00mil 20.00mil 10.00mil 30.00mil "VDD" "16" "square,edge2"]
+	ElementLine [-155.00mil -195.00mil -155.00mil 195.00mil 10.00mil]
+	ElementLine [-155.00mil 195.00mil 155.00mil 195.00mil 10.00mil]
+	ElementLine [155.00mil 195.00mil 155.00mil -195.00mil 10.00mil]
+	ElementLine [-155.00mil -195.00mil -25.00mil -195.00mil 10.00mil]
+	ElementLine [155.00mil -195.00mil 25.00mil -195.00mil 10.00mil]
+	ElementArc [0.0000 -195.00mil 25.00mil 25.00mil 0 180 10.00mil]
+
+	)
+
+Element["" "0805" "R6" "680" 1100.00mil 775.00mil 2.2534mm -0.8967mm 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R9" "680" 1100.00mil 850.00mil 88.93mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R8" "680" 1100.00mil 1000.00mil 88.07mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R7" "680" 1100.00mil 925.00mil 2.1741mm -0.8457mm 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R18" "1M" 48.6301mm 510.43mil 76.08mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R19" "20.5K" 48.6301mm 435.43mil 85.65mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C5" "4.7uF" 1425.00mil 425.00mil -95.68mil 0.9802mm 1 100 ""]
+(
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "R16" "100K" 1825.00mil 210.43mil -31.50mil -75.22mil 1 100 ""]
+(
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "R17" "100K" 47.3601mm 335.43mil 69.36mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C3" "4.7uF" 1900.00mil 210.43mil 31.50mil -3.1804mm 3 100 ""]
+(
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "1008" "L1" "4.7uH" 39.7401mm 185.43mil 89.36mil -31.50mil 0 100 ""]
+(
+	Pad[51.18mil -23.62mil 51.18mil 23.62mil 43.30mil 20.00mil 49.30mil "1" "1" "square"]
+	Pad[-51.18mil -23.62mil -51.18mil 23.62mil 43.30mil 20.00mil 49.30mil "2" "2" "square"]
+	ElementLine [-13.77mil 45.27mil 13.77mil 45.27mil 8.00mil]
+	ElementLine [-13.77mil -45.27mil 13.77mil -45.27mil 8.00mil]
+
+	)
+
+Element["" "0805" "C4" "4.7uF" 42.9151mm 460.43mil 2.0949mm -0.6340mm 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R2" "33" 400.00mil 1575.00mil 68.50mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C2" "22PF" 400.00mil 1725.00mil 73.93mil -27.36mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R1" "33" 400.00mil 1650.00mil 82.64mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C1" "22PF" 400.00mil 1500.00mil 73.93mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R5" "33" 1100.00mil 1675.00mil -131.50mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R4" "33" 1100.00mil 1575.00mil -131.50mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R15" "680" 3300.00mil 525.00mil 72.21mil -26.07mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R14" "680" 3300.00mil 450.00mil 1.8334mm -26.07mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R13" "680" 3300.00mil 375.00mil 1.8478mm -26.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R12" "680" 3300.00mil 300.00mil 73.07mil -26.93mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R11" "100K" 3300.00mil 625.00mil 1.9639mm -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R20" "3.1K" 93.7151mm 600.00mil 88.50mil -31.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "R10" "100K" 3275.00mil 1925.00mil 31.50mil 73.93mil 3 100 ""]
+(
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "R21" "100K" 3375.00mil 1925.00mil 31.50mil 73.07mil 3 100 ""]
+(
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square,warn"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "R3" "100K" 149.4899mm 800.00mil -85.21mil 1.5315mm 1 100 ""]
+(
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "0805" "C6" "100NF" 149.1198mm 1050.00mil -1.7325mm -2.2522mm 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C7" "100NF" 153.9349mm 1000.00mil -1.2451mm -76.40mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C10" "100NF" 113.9299mm 275.00mil -160.64mil -31.50mil 0 100 ""]
+(
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+
+	)
+
+Element["" "0805" "C9" "100NF" 148.8549mm 950.00mil -21.07mil -81.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["found" "0805" "C8" "100NF" 4725.00mil 950.00mil -1.1702mm 18.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+
+Element["found" "0805" "C11" "100NF" 157.1099mm 850.00mil -156.50mil -36.50mil 0 100 ""]
+(
+	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
+	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+
+	)
+Rat[48.1602mm 175.00mil 0 46.2552mm 175.00mil 0  ""]
+Rat[48.1602mm 175.00mil 0 2075.00mil 100.00mil 1  ""]
+Rat[2075.00mil 100.00mil 1 2275.00mil 100.00mil 1  ""]
+Rat[46.2552mm 175.00mil 0 41.0401mm 161.81mil 0  ""]
+Rat[41.0401mm 161.81mil 0 41.2895mm 265.43mil 0  ""]
+Rat[2275.00mil 100.00mil 1 2465.00mil 525.00mil 0  ""]
+Rat[2465.00mil 525.00mil 0 2725.00mil 340.00mil 0  ""]
+Rat[250.00mil 100.00mil 1 662.50mil 650.00mil 0  ""]
+Rat[662.50mil 650.00mil 0 937.50mil 1125.00mil 0  ""]
+Rat[937.50mil 1125.00mil 0 565.00mil 1600.00mil 0  ""]
+Rat[2725.00mil 340.00mil 0 4450.00mil 271.07mil 0  ""]
+Rat[4450.00mil 271.07mil 0 120.9149mm 946.07mil 0  ""]
+Rat[120.9149mm 946.07mil 0 149.7548mm 946.07mil 0  ""]
+Rat[149.7548mm 946.07mil 0 150.0197mm 26.5702mm 0  ""]
+Rat[150.0197mm 26.5702mm 0 154.8348mm 996.07mil 0  ""]
+Rat[154.8348mm 996.07mil 0 158.0098mm 846.07mil 0  ""]
+Rat[200.00mil 900.00mil 1 932.50mil 950.00mil 0  ""]
+Rat[150.00mil 850.00mil 0 662.50mil 900.00mil 0  ""]
+Rat[200.00mil 800.00mil 1 932.50mil 750.00mil 0  ""]
+Rat[150.00mil 750.00mil 0 662.50mil 750.00mil 0  ""]
+Rat[600.00mil 1450.00mil 0 905.00mil 1425.00mil 0  ""]
+Rat[575.00mil 1425.00mil 0 600.00mil 1375.00mil 0  ""]
+Rat[550.00mil 1400.00mil 0 600.00mil 1300.00mil 0  ""]
+Rat[550.00mil 1350.00mil 0 600.00mil 1275.00mil 0  ""]
+Rat[1200.00mil 1525.00mil 0 1050.00mil 1475.00mil 0  ""]
+Rat[1175.00mil 1425.00mil 0 1050.00mil 1450.00mil 0  ""]
+Rat[1200.00mil 1275.00mil 0 1050.00mil 1375.00mil 0  ""]
+Rat[1175.00mil 1375.00mil 0 1050.00mil 1400.00mil 0  ""]
+Rat[149.3901mm 764.57mil 0 932.50mil 700.00mil 0  ""]
+Rat[932.50mil 700.00mil 0 662.50mil 700.00mil 0  ""]
+Rat[662.50mil 700.00mil 0 662.50mil 950.00mil 0  ""]
+Rat[662.50mil 950.00mil 0 932.50mil 1000.00mil 0  ""]
+Rat[82.9201mm 621.07mil 0 3025.00mil 610.00mil 0  ""]
+Rat[3025.00mil 610.00mil 0 2775.00mil 610.00mil 0  ""]
+Rat[2775.00mil 610.00mil 0 2775.00mil 340.00mil 0  ""]
+Rat[3025.00mil 610.00mil 0 3075.00mil 340.00mil 0  ""]
+Rat[46.2552mm 245.86mil 0 46.4602mm 331.50mil 0  ""]
+Rat[46.2552mm 245.86mil 0 43.2707mm 265.43mil 0  ""]
+Rat[364.57mil 38.0002mm 0 0.0000 2100.00mil 1  "via"]
+Rat[2100.00mil 1475.00mil 1 0.0000 2100.00mil 1  "via"]
+Rat[3275.00mil 1475.00mil 1 0.0000 2100.00mil 1  "via"]
+Rat[662.50mil 1000.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[835.00mil 1750.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[565.00mil 1950.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[1950.00mil 431.50mil 0 0.0000 2100.00mil 1  "via"]
+Rat[1900.00mil 331.50mil 0 0.0000 2100.00mil 1  "via"]
+Rat[84.7199mm 621.07mil 0 0.0000 2100.00mil 1  "via"]
+Rat[83.0852mm 49.7949mm 0 0.0000 2100.00mil 1  "via"]
+Rat[2465.00mil 675.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[3075.00mil 610.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[667.50mil 1225.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[667.50mil 1475.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[937.50mil 1275.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[937.50mil 1225.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[2375.00mil 100.00mil 1 0.0000 2100.00mil 1  "via"]
+Rat[2175.00mil 100.00mil 1 0.0000 2100.00mil 1  "via"]
+Rat[2195.00mil 875.00mil 0 0.0000 2100.00mil 1  "via"]
+Rat[48.1602mm 245.86mil 0 0.0000 2100.00mil 1  "via"]
+Rat[364.57mil 43.7152mm 0 0.0000 2100.00mil 1  "via"]
+Rat[84.7199mm 621.07mil 0 114.8298mm 271.07mil 0  ""]
+Rat[114.8298mm 271.07mil 0 119.1151mm 946.07mil 0  ""]
+Rat[119.1151mm 946.07mil 0 5825.00mil 946.07mil 0  ""]
+Rat[5825.00mil 946.07mil 0 148.2199mm 26.5702mm 0  ""]
+Rat[5825.00mil 946.07mil 0 149.3901mm 835.43mil 0  ""]
+Rat[148.2199mm 26.5702mm 0 6025.00mil 996.07mil 0  ""]
+Rat[6025.00mil 996.07mil 0 6150.00mil 846.07mil 0  ""]
+Rat[100.00mil 1100.00mil 0 364.57mil 39.9052mm 0  ""]
+Rat[200.00mil 1100.00mil 1 364.57mil 41.8102mm 0  ""]
+Rat[1850.00mil 825.00mil 0 2875.00mil 610.00mil 0  ""]
+Rat[1875.00mil 800.00mil 0 2875.00mil 372.50mil 0  ""]
+Rat[1900.00mil 775.00mil 0 2925.00mil 610.00mil 0  ""]
+Rat[1925.00mil 750.00mil 0 2975.00mil 372.50mil 0  ""]
+Rat[675.00mil 100.00mil 1 92.8152mm 596.07mil 0  ""]
+Rat[27.0401mm 921.07mil 0 995.00mil 825.00mil 0  ""]
+Rat[27.0401mm 771.07mil 0 970.00mil 725.00mil 0  ""]
+Rat[27.0401mm 996.07mil 0 995.00mil 900.00mil 0  ""]
+Rat[27.0401mm 846.07mil 0 995.00mil 800.00mil 0  ""]
+Rat[38.9527mm 360.43mil 0 41.2895mm 363.43mil 0  ""]
+Rat[38.9527mm 360.43mil 0 38.4401mm 161.81mil 0  ""]
+Rat[47.7302mm 506.50mil 0 47.7302mm 431.50mil 0  ""]
+Rat[47.7302mm 431.50mil 0 43.2707mm 363.43mil 0  ""]
+Rat[42.0152mm 456.50mil 0 38.9527mm 470.43mil 0  ""]
+Rat[38.9527mm 470.43mil 0 36.0952mm 460.43mil 0  ""]
+Rat[42.0152mm 456.50mil 0 1950.00mil 506.50mil 0  ""]
+Rat[1950.00mil 506.50mil 0 3725.00mil 596.07mil 0  ""]
+Layer(1 "top" "copper")
+(
+	Line[100.00mil 700.00mil 150.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 750.00mil 100.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 900.00mil 150.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1000.00mil 150.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1100.00mil 150.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1150.00mil 100.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1250.00mil 100.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 100.00mil 200.00mil 100.00mil 25.00mil 20.00mil "clearline"]
+	Line[-5526841973216.4639mm 69231801909.9487mm 34.9704mm 69231801909.9487mm 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1675.00mil 28.8399mm 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1575.00mil 28.8399mm 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[1825.00mil 1825.00mil 1875.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1775.00mil 2200.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1825.00mil 3000.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1075.00mil 1750.00mil 1025.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1025.00mil 2250.00mil 1025.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1025.00mil 2300.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1175.00mil 1750.00mil 1125.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1125.00mil 2250.00mil 1125.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1125.00mil 2300.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1275.00mil 1750.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1225.00mil 2250.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1225.00mil 2300.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1375.00mil 1750.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1325.00mil 2250.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1325.00mil 2300.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1675.00mil 1750.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1625.00mil 2250.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1625.00mil 2300.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1575.00mil 2250.00mil 1525.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1525.00mil 1750.00mil 1525.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1525.00mil 1700.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[1725.00mil 1775.00mil 1775.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[1775.00mil 1725.00mil 2250.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1725.00mil 2300.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1725.00mil 1750.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2100.00mil 1675.00mil 1750.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1575.00mil 2250.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[3000.00mil 1825.00mil 3050.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1775.00mil 3275.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2525.00mil 1475.00mil 2750.00mil 1475.00mil 25.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1475.00mil 3275.00mil 1475.00mil 25.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1075.00mil 2750.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1175.00mil 2750.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1275.00mil 2750.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1375.00mil 2750.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1675.00mil 2750.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2750.00mil 1575.00mil 2300.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[2200.00mil 1775.00mil 2250.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1675.00mil 3350.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[3350.00mil 1675.00mil 3375.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
+	Line[3420.00mil 1505.00mil 3390.00mil 1475.00mil 10.00mil 20.00mil "clearline"]
+	Line[3390.00mil 1475.00mil 3275.00mil 1475.00mil 10.00mil 20.00mil "clearline"]
+	Line[3375.00mil 1700.00mil 3375.00mil 47.9951mm 10.00mil 20.00mil "clearline"]
+	Line[3375.00mil 47.9951mm 3275.00mil 47.9951mm 10.00mil 20.00mil "clearline"]
+	Line[3375.00mil 49.7949mm 86.7301mm 49.7949mm 10.00mil 20.00mil "clearline"]
+	Line[86.7301mm 49.7949mm 3450.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[3450.00mil 1925.00mil 3450.00mil 1535.00mil 10.00mil 20.00mil "clearline"]
+	Line[3450.00mil 1535.00mil 3407.50mil 1492.50mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1475.00mil 2100.00mil 1475.00mil 25.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1625.00mil 2250.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[597.50mil 1650.00mil 675.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 1650.00mil 700.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1625.00mil 925.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[925.00mil 1625.00mil 975.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[975.00mil 1575.00mil 27.0401mm 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[802.50mil 1650.00mil 950.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[950.00mil 1650.00mil 975.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[975.00mil 1675.00mil 27.0401mm 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[597.50mil 1750.00mil 675.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 1750.00mil 700.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1725.00mil 1700.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[597.50mil 1850.00mil 675.00mil 1850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1825.00mil 1825.00mil 1225.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1075.00mil 3050.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 950.00mil 2825.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 725.00mil 2825.00mil 577.50mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1175.00mil 3100.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[3100.00mil 1175.00mil 3125.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 1150.00mil 3125.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 975.00mil 2850.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 700.00mil 2850.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 475.00mil 2825.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 450.00mil 2825.00mil 372.50mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1275.00mil 3125.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 1275.00mil 3150.00mil 1250.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 1250.00mil 3150.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 950.00mil 2975.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 775.00mil 2975.00mil 577.50mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1375.00mil 3125.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 1375.00mil 3175.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 1325.00mil 3175.00mil 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 925.00mil 3000.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[3000.00mil 750.00mil 3000.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[3000.00mil 475.00mil 3025.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[3025.00mil 450.00mil 3025.00mil 372.50mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 372.50mil 2975.00mil 325.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 325.00mil 3000.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[3000.00mil 300.00mil 3100.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[3100.00mil 300.00mil 3125.00mil 325.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 325.00mil 3125.00mil 500.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 500.00mil 3150.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 525.00mil 82.9201mm 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 577.50mil 2925.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 475.00mil 2950.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[2950.00mil 450.00mil 2950.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2950.00mil 300.00mil 2975.00mil 275.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 275.00mil 3125.00mil 275.00mil 10.00mil 20.00mil "clearline"]
+	Line[3125.00mil 275.00mil 3150.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 300.00mil 3150.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 425.00mil 3175.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 450.00mil 82.9201mm 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 372.50mil 2875.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 300.00mil 2925.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 250.00mil 3140.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[3140.00mil 250.00mil 3175.00mil 285.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 285.00mil 3175.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[3175.00mil 350.00mil 3200.00mil 375.00mil 10.00mil 20.00mil "clearline"]
+	Line[3200.00mil 375.00mil 82.9201mm 375.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 577.50mil 2875.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 450.00mil 2850.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 425.00mil 2850.00mil 275.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 275.00mil 2900.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[2900.00mil 225.00mil 3150.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 225.00mil 3225.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 100.00mil 2925.00mil 175.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 175.00mil 3325.00mil 175.00mil 10.00mil 20.00mil "clearline"]
+	Line[84.7199mm 375.00mil 3375.00mil 375.00mil 10.00mil 20.00mil "clearline"]
+	Line[3375.00mil 375.00mil 3400.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 350.00mil 3400.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[3325.00mil 175.00mil 3400.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[2625.00mil 100.00mil 2725.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[2725.00mil 200.00mil 3300.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[3300.00mil 200.00mil 3325.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[3325.00mil 225.00mil 3325.00mil 289.57mil 10.00mil 20.00mil "clearline"]
+	Line[3325.00mil 289.57mil 84.7199mm 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[84.7199mm 450.00mil 3400.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 450.00mil 3425.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[3425.00mil 425.00mil 3425.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[3425.00mil 200.00mil 3400.00mil 175.00mil 10.00mil 20.00mil "clearline"]
+	Line[84.7199mm 525.00mil 3400.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 525.00mil 3450.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[3450.00mil 475.00mil 3450.00mil 150.00mil 10.00mil 20.00mil "clearline"]
+	Line[3450.00mil 150.00mil 3400.00mil 100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 100.00mil 3300.00mil 100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 50.00mil 3375.00mil 25.00mil 10.00mil 20.00mil "clearline"]
+	Line[3375.00mil 25.00mil 3150.00mil 25.00mil 10.00mil 20.00mil "clearline"]
+	Line[3150.00mil 25.00mil 3075.00mil 100.00mil 10.00mil 20.00mil "clearline"]
+	Line[3225.00mil 300.00mil 82.9201mm 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1075.00mil 2250.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1075.00mil 2300.00mil 1125.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1125.00mil 2800.00mil 1125.00mil 10.00mil 20.00mil "clearline"]
+	Line[2800.00mil 1125.00mil 2825.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 1100.00mil 2825.00mil 1025.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 1025.00mil 2800.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[2800.00mil 1000.00mil 2675.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[2675.00mil 1000.00mil 2550.00mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2550.00mil 875.00mil 2432.50mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1175.00mil 2250.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1175.00mil 2300.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1225.00mil 2825.00mil 1225.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 1225.00mil 2850.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1200.00mil 2850.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1000.00mil 2825.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[2825.00mil 975.00mil 2700.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[2700.00mil 975.00mil 2575.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[2575.00mil 850.00mil 2325.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 850.00mil 2300.00mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 825.00mil 2227.50mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1275.00mil 2250.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1275.00mil 2300.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1325.00mil 2850.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1325.00mil 2875.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 1300.00mil 2875.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 975.00mil 2850.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 950.00mil 2725.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[2725.00mil 950.00mil 2550.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2550.00mil 775.00mil 2432.50mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 1375.00mil 2250.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1375.00mil 2300.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1425.00mil 2850.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1425.00mil 2900.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[2900.00mil 1375.00mil 2900.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[2900.00mil 950.00mil 2875.00mil 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[2875.00mil 925.00mil 2750.00mil 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[2750.00mil 925.00mil 2575.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[2575.00mil 750.00mil 2325.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 750.00mil 2300.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 725.00mil 2227.50mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1625.00mil 2850.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1625.00mil 2925.00mil 1550.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 1550.00mil 2925.00mil 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 925.00mil 2900.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[2900.00mil 900.00mil 2775.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[2775.00mil 900.00mil 2500.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2500.00mil 625.00mil 2432.50mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1775.00mil 2850.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 1775.00mil 2950.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2950.00mil 1675.00mil 2950.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[2950.00mil 900.00mil 2925.00mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 875.00mil 2800.00mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2800.00mil 875.00mil 2525.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2525.00mil 600.00mil 2350.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2350.00mil 600.00mil 2325.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 625.00mil 2227.50mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2850.00mil 2025.00mil 2925.00mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[3275.00mil 1575.00mil 3000.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[3000.00mil 1575.00mil 2975.00mil 1600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 1600.00mil 2975.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2975.00mil 1725.00mil 2925.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2225.00mil 1950.00mil 2300.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 1875.00mil 2650.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 1950.00mil 2400.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[2400.00mil 2025.00mil 2850.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 1950.00mil 2250.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 2025.00mil 1100.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[802.50mil 1700.00mil 675.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 1700.00mil 650.00mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[802.50mil 1850.00mil 725.00mil 1850.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 1850.00mil 700.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1925.00mil 725.00mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 1950.00mil 802.50mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1600.00mil 150.00mil 1550.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1550.00mil 250.00mil 1550.00mil 10.00mil 20.00mil "clearline"]
+	Line[250.00mil 1550.00mil 275.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1575.00mil 275.00mil 1625.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1700.00mil 150.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1650.00mil 50.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[50.00mil 1650.00mil 25.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[25.00mil 1675.00mil 25.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[25.00mil 1875.00mil 75.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1925.00mil 75.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1700.00mil 150.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
+	Line[525.00mil 1700.00mil 597.50mil 1700.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1750.00mil 150.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1875.00mil 175.00mil 1900.00mil 10.00mil 20.00mil "clearline"]
+	Line[597.50mil 1900.00mil 175.00mil 1900.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1600.00mil 275.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1675.00mil 275.00mil 1850.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1850.00mil 300.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1875.00mil 300.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1625.00mil 300.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1650.00mil 300.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1775.00mil 325.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[597.50mil 1800.00mil 325.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[1550.00mil 1000.00mil 1575.00mil 1025.00mil 10.00mil 20.00mil "clearline"]
+	Line[1575.00mil 1025.00mil 1575.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1000.00mil 1325.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[1550.00mil 1000.00mil 1325.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 925.00mil 1225.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[1225.00mil 950.00mil 1400.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 900.00mil 1250.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 850.00mil 1250.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[1350.00mil 1375.00mil 1175.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1275.00mil 1350.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[1175.00mil 1425.00mil 1425.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 1425.00mil 1450.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 1400.00mil 1450.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 1200.00mil 1425.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 1175.00mil 1350.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1525.00mil 1450.00mil 1525.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 1525.00mil 1475.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
+	Line[1475.00mil 1500.00mil 1475.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[1475.00mil 1100.00mil 1450.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 1075.00mil 1350.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 1850.00mil 700.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1825.00mil 875.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 1825.00mil 900.00mil 1850.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 1850.00mil 900.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 1925.00mil 925.00mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[925.00mil 1950.00mil 1175.00mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[1175.00mil 1950.00mil 1200.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1925.00mil 1200.00mil 1850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1850.00mil 1225.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[802.50mil 1900.00mil 850.00mil 1900.00mil 10.00mil 20.00mil "clearline"]
+	Line[850.00mil 1900.00mil 875.00mil 1925.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 1925.00mil 875.00mil 2000.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 2000.00mil 900.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 2025.00mil 1000.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[1000.00mil 1875.00mil 1000.00mil 1825.00mil 10.00mil 20.00mil "clearline"]
+	Line[1000.00mil 1825.00mil 975.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[802.50mil 1800.00mil 975.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[1100.00mil 1875.00mil 1100.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[1100.00mil 1800.00mil 1125.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1725.00mil 1775.00mil 1125.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1075.00mil 1575.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1575.00mil 1175.00mil 1700.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1575.00mil 1275.00mil 1700.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[1575.00mil 1375.00mil 1700.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1400.00mil 150.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1350.00mil 550.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1400.00mil 550.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1500.00mil 150.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[650.00mil 1725.00mil 435.43mil 1725.00mil 10.00mil 20.00mil "clearline"]
+	Line[435.43mil 1725.00mil 435.43mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[435.43mil 1575.00mil 475.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[475.00mil 1575.00mil 500.00mil 1600.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 1600.00mil 500.00mil 1675.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 1675.00mil 525.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1450.00mil 275.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1450.00mil 300.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1425.00mil 575.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1500.00mil 275.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1500.00mil 325.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[325.00mil 1450.00mil 600.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[435.43mil 1575.00mil 435.43mil 1500.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 1000.00mil 28.8399mm 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 925.00mil 28.8399mm 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[1200.00mil 850.00mil 28.8399mm 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[44.8201mm 460.43mil 1725.00mil 460.43mil 25.00mil 20.00mil "clearline"]
+	Line[42.2801mm 395.43mil 42.2801mm 355.43mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 600.00mil 150.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 550.00mil 350.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 550.00mil 425.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 600.00mil 350.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 600.00mil 450.00mil 500.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 650.00mil 350.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 650.00mil 475.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 700.00mil 350.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 700.00mil 500.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 550.00mil 925.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[925.00mil 550.00mil 1100.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[1100.00mil 725.00mil 1225.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[1225.00mil 725.00mil 1275.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 775.00mil 1800.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1800.00mil 775.00mil 1850.00mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[475.00mil 525.00mil 950.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[950.00mil 525.00mil 1125.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[1125.00mil 700.00mil 1250.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[1250.00mil 700.00mil 1300.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[1300.00mil 750.00mil 1825.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[1825.00mil 750.00mil 1875.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[1850.00mil 725.00mil 1900.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 700.00mil 1925.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[2432.50mil 825.00mil 2350.00mil 825.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[2350.00mil 825.00mil 2325.00mil 800.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[2325.00mil 800.00mil 2025.00mil 800.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[2025.00mil 800.00mil 1900.00mil 675.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[2250.00mil 800.00mil 2075.00mil 800.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[2227.50mil 775.00mil 2050.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2432.50mil 725.00mil 2355.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[2355.00mil 725.00mil 2330.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[2330.00mil 700.00mil 2025.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 700.00mil 1950.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[2227.50mil 675.00mil 2050.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2050.00mil 675.00mil 1975.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2050.00mil 775.00mil 1925.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1425.00mil 775.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[775.00mil 1425.00mil 800.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 1325.00mil 775.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[1050.00mil 1400.00mil 850.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
+	Line[850.00mil 1400.00mil 775.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[905.00mil 1375.00mil 1050.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 1450.00mil 1050.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[600.00mil 1275.00mil 700.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[600.00mil 1300.00mil 800.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 1300.00mil 825.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[825.00mil 1325.00mil 905.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[600.00mil 1375.00mil 700.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[600.00mil 1400.00mil 800.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 1400.00mil 825.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[905.00mil 1425.00mil 1000.00mil 1425.00mil 10.00mil 20.00mil "clearline"]
+	Line[820.00mil 825.00mil 995.00mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[795.00mil 850.00mil 820.00mil 825.00mil 10.00mil 20.00mil "clearline"]
+	Line[695.00mil 850.00mil 795.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[795.00mil 750.00mil 820.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[795.00mil 775.00mil 795.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[770.00mil 800.00mil 795.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[695.00mil 800.00mil 770.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 800.00mil 995.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 900.00mil 995.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[820.00mil 725.00mil 970.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[1050.00mil 1475.00mil 825.00mil 1475.00mil 10.00mil 20.00mil "clearline"]
+	Line[28.8399mm 775.00mil 1175.00mil 775.00mil 10.00mil 20.00mil "clearline"]
+	Line[1175.00mil 775.00mil 1250.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1250.00mil 850.00mil 1400.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1850.00mil 725.00mil 1325.00mil 725.00mil 10.00mil 20.00mil "clearline"]
+	Line[1325.00mil 725.00mil 1275.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 675.00mil 1150.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[1150.00mil 675.00mil 975.00mil 500.00mil 10.00mil 20.00mil "clearline"]
+	Line[450.00mil 500.00mil 975.00mil 500.00mil 10.00mil 20.00mil "clearline"]
+	Line[425.00mil 475.00mil 1000.00mil 475.00mil 10.00mil 20.00mil "clearline"]
+	Line[1000.00mil 475.00mil 1175.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[1175.00mil 650.00mil 1300.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[1300.00mil 650.00mil 1350.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[1875.00mil 700.00mil 1350.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[1900.00mil 675.00mil 1375.00mil 675.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[1375.00mil 675.00mil 1325.00mil 625.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[1325.00mil 625.00mil 1200.00mil 625.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[1200.00mil 625.00mil 1000.00mil 425.00mil 10.00mil 20.00mil "found,clearline"]
+	Line[1925.00mil 650.00mil 1400.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[1400.00mil 650.00mil 1350.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[1350.00mil 600.00mil 1225.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[1225.00mil 600.00mil 1025.00mil 400.00mil 10.00mil 20.00mil "clearline"]
+	Line[1975.00mil 600.00mil 1450.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[1950.00mil 625.00mil 1425.00mil 625.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 625.00mil 1375.00mil 575.00mil 10.00mil 20.00mil "clearline"]
+	Line[1375.00mil 575.00mil 1250.00mil 575.00mil 10.00mil 20.00mil "clearline"]
+	Line[1250.00mil 575.00mil 1025.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 600.00mil 1400.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[1400.00mil 550.00mil 1275.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[1275.00mil 550.00mil 1025.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2432.50mil 575.00mil 2325.00mil 575.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 575.00mil 2300.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2300.00mil 600.00mil 2025.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 600.00mil 2000.00mil 575.00mil 10.00mil 20.00mil "clearline"]
+	Line[2000.00mil 575.00mil 1475.00mil 575.00mil 10.00mil 20.00mil "clearline"]
+	Line[1475.00mil 575.00mil 1425.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 525.00mil 1300.00mil 525.00mil 10.00mil 20.00mil "clearline"]
+	Line[1300.00mil 525.00mil 1000.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 350.00mil 1425.00mil 389.57mil 25.00mil 20.00mil "clearline"]
+	Line[100.00mil 200.00mil 150.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 250.00mil 700.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[700.00mil 250.00mil 875.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 425.00mil 1000.00mil 425.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 200.00mil 275.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 200.00mil 300.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 225.00mil 725.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[725.00mil 225.00mil 900.00mil 400.00mil 10.00mil 20.00mil "clearline"]
+	Line[900.00mil 400.00mil 1025.00mil 400.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 300.00mil 275.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 300.00mil 300.00mil 275.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 275.00mil 650.00mil 275.00mil 10.00mil 20.00mil "clearline"]
+	Line[650.00mil 275.00mil 675.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 300.00mil 150.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 350.00mil 275.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 350.00mil 325.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[325.00mil 300.00mil 550.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[550.00mil 300.00mil 575.00mil 325.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 400.00mil 150.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 450.00mil 350.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 450.00mil 450.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[450.00mil 350.00mil 500.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[825.00mil 225.00mil 1000.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[950.00mil 350.00mil 1025.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[875.00mil 300.00mil 1025.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+)
+Layer(2 "bottom" "copper")
+(
+	Line[250.00mil 100.00mil 100.00mil 100.00mil 40.00mil 20.00mil "clearline"]
+	Line[250.00mil 100.00mil 325.00mil 25.00mil 40.00mil 20.00mil "clearline"]
+	Line[325.00mil 25.00mil 2075.00mil 25.00mil 40.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1075.00mil 3275.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1175.00mil 3275.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1275.00mil 3275.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[3050.00mil 1375.00mil 3275.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[3400.00mil 50.00mil 3400.00mil 175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1625.00mil 1175.00mil 1650.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
+	Line[1650.00mil 1150.00mil 1650.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 925.00mil 1700.00mil 1250.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1250.00mil 1675.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1375.00mil 1750.00mil 1325.00mil 10.00mil 20.00mil "clearline"]
+	Line[1750.00mil 1325.00mil 1750.00mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2925.00mil 1775.00mil 2925.00mil 1950.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 1650.00mil 2250.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[2250.00mil 1575.00mil 2100.00mil 1575.00mil 10.00mil 20.00mil "clearline"]
+	Line[2650.00mil 1125.00mil 2650.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2325.00mil 1775.00mil 2325.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
+	Line[2425.00mil 1950.00mil 2425.00mil 1875.00mil 10.00mil 20.00mil "clearline"]
+	Line[2425.00mil 1875.00mil 2325.00mil 1775.00mil 10.00mil 20.00mil "clearline"]
+	Line[2075.00mil 100.00mil 2075.00mil 25.00mil 40.00mil 20.00mil "clearline"]
+	Line[1350.00mil 1075.00mil 1575.00mil 1075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1625.00mil 1175.00mil 1350.00mil 1175.00mil 10.00mil 20.00mil "clearline"]
+	Line[1675.00mil 1275.00mil 1350.00mil 1275.00mil 10.00mil 20.00mil "clearline"]
+	Line[1700.00mil 1375.00mil 1350.00mil 1375.00mil 10.00mil 20.00mil "clearline"]
+	Line[1400.00mil 950.00mil 1625.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[1625.00mil 950.00mil 1650.00mil 975.00mil 10.00mil 20.00mil "clearline"]
+	Line[1675.00mil 900.00mil 1700.00mil 925.00mil 10.00mil 20.00mil "clearline"]
+	Line[1400.00mil 850.00mil 1725.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[1725.00mil 850.00mil 1750.00mil 875.00mil 10.00mil 20.00mil "clearline"]
+	Line[1450.00mil 900.00mil 1675.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[1350.00mil 1475.00mil 1575.00mil 1475.00mil 25.00mil 20.00mil "clearline"]
+	Line[675.00mil 300.00mil 875.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[575.00mil 325.00mil 600.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[600.00mil 350.00mil 950.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 350.00mil 500.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 250.00mil 525.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Line[525.00mil 225.00mil 825.00mil 225.00mil 10.00mil 20.00mil "clearline"]
+	Polygon("clearpoly")
+	(
+		[0.0000 2100.00mil] [3475.00mil 2100.00mil] [3475.00mil 0.0000] [0.0000 0.0000] 
+	)
+)
+Layer(3 "outline" "outline")
+(
+	Line[0.0000 0.0000 0.0000 2100.00mil 10.00mil 20.00mil "clearline"]
+	Line[0.0000 2100.00mil 3475.00mil 2100.00mil 10.00mil 20.00mil "clearline"]
+	Line[0.0000 0.0000 3475.00mil 0.0000 10.00mil 20.00mil "clearline"]
+	Line[3475.00mil 2100.00mil 3475.00mil 0.0000 10.00mil 20.00mil "clearline"]
+)
+Layer(4 "bottom silk" "silk")
+(
+	Line[500.00mil 400.00mil 675.00mil 225.00mil 25.00mil 20.00mil "clearline"]
+	Line[675.00mil 575.00mil 675.00mil 225.00mil 25.00mil 20.00mil "clearline"]
+	Line[500.00mil 400.00mil 675.00mil 575.00mil 25.00mil 20.00mil "clearline"]
+	Line[725.00mil 500.00mil 775.00mil 500.00mil 25.00mil 20.00mil "clearline"]
+	Text[404.14mil 550.00mil 1 144 "Program Arduino Mega FIRST" "clearline,onsolder"]
+	Text[600.00mil 850.00mil 1 144 "Then Plug RetroShield" "clearline,onsolder"]
+)
+Layer(5 "top silk" "silk")
+(
+	Line[1400.00mil 1025.00mil 1300.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[1400.00mil 1825.00mil 1400.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[1300.00mil 1825.00mil 1400.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[1300.00mil 1025.00mil 1300.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[1425.00mil 2075.00mil 1425.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 2075.00mil 1425.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 675.00mil 2025.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[1425.00mil 675.00mil 2025.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2050.00mil 1025.00mil 2050.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[2050.00mil 1825.00mil 2150.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[2150.00mil 1825.00mil 2150.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2150.00mil 1025.00mil 2050.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2150.00mil 1125.00mil 2150.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2600.00mil 2075.00mil 2600.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[3200.00mil 2075.00mil 2600.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[3200.00mil 675.00mil 3200.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[3325.00mil 1125.00mil 3325.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[3325.00mil 1025.00mil 3225.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[3325.00mil 1825.00mil 3325.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[3225.00mil 1825.00mil 3325.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[3225.00mil 1025.00mil 3225.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[2575.00mil 1125.00mil 2575.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2575.00mil 1025.00mil 2475.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2575.00mil 1825.00mil 2575.00mil 1025.00mil 10.00mil 0.0000 ""]
+	Line[2475.00mil 1825.00mil 2575.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[2475.00mil 1025.00mil 2475.00mil 1825.00mil 10.00mil 0.0000 ""]
+	Line[2600.00mil 675.00mil 3200.00mil 675.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 300.00mil 2025.00mil 50.00mil 10.00mil 20.00mil "clearline"]
+	Line[2425.00mil 300.00mil 2025.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2425.00mil 50.00mil 2425.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2025.00mil 50.00mil 2425.00mil 50.00mil 10.00mil 20.00mil "clearline"]
+	Text[325.00mil 90.00mil 0 100 "POWER" "clearline"]
+	Text[3880.00mil 370.00mil 0 78 "VSS" "clearline"]
+	Text[3880.00mil 320.00mil 0 78 "IN" "clearline"]
+	Text[3880.00mil 270.00mil 0 78 "OUT" "clearline"]
+	Text[3880.00mil 220.00mil 0 78 "IN" "clearline"]
+	Text[3880.00mil 20.00mil 0 78 "VCC" "clearline"]
+	Text[3880.00mil 70.00mil 0 78 "OUT" "clearline"]
+	Text[3880.00mil 120.00mil 0 78 "IN" "clearline"]
+	Text[3880.00mil 170.00mil 0 78 "OUT" "clearline"]
+	Text[4030.00mil 370.00mil 0 78 "IN" "clearline"]
+	Text[4030.00mil 320.00mil 0 78 "OUT" "clearline"]
+	Text[4030.00mil 270.00mil 0 78 "IN" "clearline"]
+	Text[4030.00mil 220.00mil 0 78 "OUT" "clearline"]
+	Text[4030.00mil 20.00mil 0 78 "VDD" "clearline"]
+	Text[4030.00mil 70.00mil 0 78 "OUT" "clearline"]
+	Text[4030.00mil 120.00mil 0 78 "IN" "clearline"]
+	Text[4030.00mil 170.00mil 0 78 "SELECT" "clearline"]
+	Text[3580.00mil 2000.00mil 0 100 "CC BY-SA 4.0" "clearline"]
+	Text[3640.00mil 1920.00mil 0 100 "hardware" "clearline"]
+	Text[3590.00mil 1850.00mil 0 100 "open source" "clearline"]
+	Text[89.9807mm 39.6308mm 0 100 "www.8bitforce.com" "clearline"]
+	Text[3535.00mil 1470.00mil 0 100 "Designed by" "clearline"]
+	Text[3530.00mil 1395.00mil 0 100 "Rev A" "clearline"]
+	Text[3725.00mil 1025.00mil 0 100 "vs" "clearline"]
+	Text[3600.00mil 1100.00mil 0 100 "Small Brain" "clearline"]
+	Text[3635.00mil 945.00mil 0 100 "Big Brain" "clearline"]
+	Text[4810.00mil 375.00mil 0 78 "ENABLE" "clearline"]
+	Text[4810.00mil 25.00mil 0 78 "VDD" "clearline"]
+	Text[4810.00mil 325.00mil 0 78 "IN" "clearline"]
+	Text[4810.00mil 75.00mil 0 78 "ENABLE" "clearline"]
+	Text[4810.00mil 275.00mil 0 78 "OUT" "clearline"]
+	Text[4810.00mil 225.00mil 0 78 "NC" "clearline"]
+	Text[4810.00mil 175.00mil 0 78 "OUT" "clearline"]
+	Text[4810.00mil 125.00mil 0 78 "IN" "clearline"]
+	Text[4585.00mil 375.00mil 0 78 "VSS" "clearline"]
+	Text[4585.00mil 25.00mil 0 78 "VCC" "clearline"]
+	Text[4585.00mil 325.00mil 0 78 "ENABLE" "clearline"]
+	Text[4585.00mil 75.00mil 0 78 "ENABLE" "clearline"]
+	Text[4585.00mil 275.00mil 0 78 "IN" "clearline"]
+	Text[4585.00mil 225.00mil 0 78 "OUT" "clearline"]
+	Text[4585.00mil 175.00mil 0 78 "OUT" "clearline"]
+	Text[4585.00mil 125.00mil 0 78 "IN" "clearline"]
+	Text[1185.00mil 1650.00mil 0 78 "PHI2" "clearline"]
+	Text[1185.00mil 1550.00mil 0 78 "PHI1" "clearline"]
+	Text[1210.00mil 1450.00mil 0 78 "VSS" "clearline"]
+	Text[1235.00mil 1050.00mil 0 78 "D0" "clearline"]
+	Text[1235.00mil 1350.00mil 0 78 "D3" "clearline"]
+	Text[1235.00mil 1150.00mil 0 78 "D1" "clearline"]
+	Text[2175.00mil 2000.00mil 0 121 "RAM/ROM" "clearline"]
+	Text[1650.00mil 925.00mil 0 121 "4004" "clearline"]
+	Text[55.0521mm 26.8204mm 0 76 "CMRAM0" "clearline"]
+	Text[55.0521mm 29.3604mm 0 76 "CMRAM1" "clearline"]
+	Text[55.0521mm 31.9004mm 0 76 "CMRAM2" "clearline"]
+	Text[54.9251mm 44.4952mm 0 78 "RESET" "clearline"]
+	Text[55.0521mm 34.4404mm 0 76 "CMRAM3" "clearline"]
+	Text[54.9251mm 41.9552mm 0 78 "TEST" "clearline"]
+	Text[54.9251mm 39.4152mm 0 78 "CMROM" "clearline"]
+	Text[55.0521mm 36.8752mm 0 78 "VDD" "clearline"]
+	Text[84.8971mm 36.8752mm 0 78 "VDD" "clearline"]
+	Text[84.7701mm 39.4152mm 0 78 "CM" "clearline"]
+	Text[84.7701mm 41.9552mm 0 78 "P0" "clearline"]
+	Text[84.8971mm 34.4404mm 0 76 "OUT3" "clearline"]
+	Text[84.7701mm 44.4952mm 0 78 "RESET" "clearline"]
+	Text[84.8971mm 31.9004mm 0 76 "OUT2" "clearline"]
+	Text[84.8971mm 29.3604mm 0 76 "OUT1" "clearline"]
+	Text[84.8971mm 26.8204mm 0 76 "OUT0" "clearline"]
+	Text[2360.00mil 1750.00mil 0 78 "SYNC" "clearline"]
+	Text[2410.00mil 1150.00mil 0 78 "D1" "clearline"]
+	Text[2410.00mil 1250.00mil 0 78 "D2" "clearline"]
+	Text[2410.00mil 1350.00mil 0 78 "D3" "clearline"]
+	Text[2410.00mil 1050.00mil 0 78 "D0" "clearline"]
+	Text[2385.00mil 1450.00mil 0 78 "VSS" "clearline"]
+	Text[2360.00mil 1650.00mil 0 78 "PHI2" "clearline"]
+	Text[2360.00mil 1550.00mil 0 78 "PHI1" "clearline"]
+	Text[2825.00mil 925.00mil 0 121 "4002" "clearline"]
+	Text[1235.00mil 1250.00mil 0 78 "D2" "clearline"]
+	Text[1185.00mil 1750.00mil 0 78 "SYNC" "clearline"]
+	Text[960.00mil 240.00mil 0 140 "4004" "clearline"]
+	Text[20.3960mm 3.5426mm 0 142 "RETROSHIELD" "clearline"]
+	Polygon("pin,via")
+	(
+		[94.9742mm 1652.20mil] [94.9531mm 41.9740mm] [94.9411mm 41.9933mm] [94.9287mm 42.0540mm] [94.9193mm 42.1104mm] 
+		[3733.00mil 42.6519mm] [94.8068mm 42.6742mm] [94.7854mm 42.6890mm] [94.7593mm 42.6989mm] [94.5586mm 42.7687mm] 
+		[94.3691mm 42.8587mm] [94.3663mm 42.8600mm] [94.3445mm 42.8681mm] [94.3196mm 1687.90mil] [94.2947mm 42.8653mm] 
+		[93.8444mm 42.5556mm] [93.7974mm 42.5224mm] [93.7451mm 42.4878mm] [93.7230mm 42.4830mm] [93.7021mm 42.4921mm] 
+		[93.3232mm 42.8708mm] [93.2820mm 1689.40mil] [93.2393mm 42.9549mm] [93.2294mm 42.9765mm] [93.2350mm 42.9991mm] 
+		[93.2696mm 43.0502mm] [93.3028mm 43.0972mm] [93.6059mm 43.5394mm] [93.6130mm 43.5627mm] [93.6087mm 43.5874mm] 
+		[93.5987mm 43.6125mm] [3678.10mil 44.0205mm] [93.4143mm 44.0423mm] [3677.10mil 44.0634mm] [93.3757mm 44.0753mm] 
+		[92.8576mm 44.1721mm] [92.8012mm 44.1815mm] [3651.20mil 44.1939mm] [92.7204mm 44.2059mm] [92.7131mm 44.2270mm] 
+		[92.7131mm 44.8815mm] [92.7204mm 44.9034mm] [3651.20mil 44.9161mm] [92.8012mm 44.9270mm] [92.8576mm 44.9379mm] 
+		[93.3608mm 1772.90mil] [93.3826mm 45.0438mm] [93.3963mm 45.0649mm] [93.4047mm 45.0814mm] [93.5850mm 45.5320mm] 
+		[93.5906mm 1793.20mil] [93.5949mm 45.5729mm] [93.5878mm 45.5968mm] [93.3028mm 46.0113mm] [93.2696mm 46.0598mm] 
+		[93.2350mm 46.1109mm] [93.2294mm 46.1327mm] [93.2393mm 46.1535mm] [93.2820mm 46.1990mm] [93.3232mm 46.2389mm] 
+		[93.4502mm 46.3656mm] [93.4916mm 1827.00mil] [93.6181mm 46.5325mm] [93.6579mm 46.5737mm] [93.7021mm 46.6163mm] 
+		[93.7230mm 1835.70mil] [93.7451mm 46.6222mm] [93.7974mm 1834.10mil] [93.8444mm 46.5546mm] [3710.60mil 46.2760mm] 
+		[94.2739mm 1821.60mil] [94.2990mm 46.2734mm] [94.3831mm 46.3202mm] [94.4342mm 46.3479mm] [94.5210mm 1826.50mil] 
+		[94.5424mm 46.3946mm] [94.5579mm 46.3793mm] [94.5954mm 46.2887mm] [94.6173mm 46.2361mm] [94.9686mm 45.3832mm] 
+		[3739.80mil 45.3308mm] [95.0156mm 45.2717mm] [95.0168mm 1781.40mil] [95.0031mm 45.2290mm] [94.9467mm 45.1957mm] 
+		[3736.70mil 45.1683mm] [94.7753mm 45.0550mm] [94.6701mm 44.9117mm] [3724.50mil 44.7444mm] [94.5787mm 44.5589mm] 
+		[94.5937mm 44.4129mm] [94.6356mm 1743.20mil] [94.7021mm 44.1541mm] [94.7905mm 44.0469mm] [94.8977mm 43.9582mm] 
+		[95.0204mm 1728.00mil] [95.1563mm 43.8493mm] [95.3023mm 43.8345mm] [3757.80mil 43.8493mm] [95.5838mm 1728.00mil] 
+		[95.7067mm 43.9582mm] [95.8134mm 44.0469mm] [95.9020mm 44.1541mm] [3778.30mil 1743.20mil] [96.0107mm 44.4129mm] 
+		[96.0255mm 44.5589mm] [96.0016mm 44.7444mm] [95.9338mm 44.9117mm] [95.8284mm 45.0550mm] [95.6922mm 45.1683mm] 
+		[3766.00mil 45.1957mm] [95.5998mm 45.2290mm] [95.5863mm 1781.40mil] [95.5873mm 45.2717mm] [95.6120mm 45.3308mm] 
+		[95.6343mm 45.3832mm] [95.9856mm 46.2361mm] [96.0079mm 46.2887mm] [96.0450mm 46.3793mm] [96.0608mm 46.3946mm] 
+		[96.0824mm 1826.50mil] [96.1705mm 46.3479mm] [96.2198mm 46.3202mm] [96.3038mm 46.2734mm] [96.3285mm 1821.60mil] 
+		[96.3536mm 46.2760mm] [96.7585mm 46.5546mm] [96.8070mm 1834.10mil] [96.8581mm 46.6222mm] [96.8799mm 1835.70mil] 
+		[96.9007mm 46.6163mm] [96.9449mm 46.5737mm] [97.2797mm 46.2389mm] [97.3209mm 46.1990mm] [97.3635mm 46.1535mm] 
+		[97.3739mm 46.1327mm] [97.3691mm 46.1109mm] [97.3333mm 46.0598mm] [97.3018mm 46.0113mm] [97.0150mm 45.5968mm] 
+		[97.0079mm 45.5729mm] [97.0123mm 1793.20mil] [97.0166mm 45.5363mm] [3819.60mil 45.5333mm] [97.1995mm 45.0829mm] 
+		[97.1995mm 45.0801mm] [97.2066mm 45.0649mm] [97.2203mm 45.0438mm] [97.2426mm 1772.90mil] [97.7453mm 44.9379mm] 
+		[97.8022mm 44.9270mm] [97.8639mm 44.9161mm] [97.8830mm 44.9041mm] [97.8903mm 44.8815mm] [97.8903mm 44.2270mm] 
+		[97.8830mm 44.2059mm] [97.8639mm 44.1939mm] [97.8022mm 44.1830mm] [97.7453mm 44.1721mm] [97.2274mm 44.0753mm] 
+		[97.2045mm 44.0634mm] [97.1885mm 1734.00mil] [97.1791mm 44.0205mm] [97.0056mm 43.6125mm] [96.9942mm 43.5874mm] 
+		[96.9904mm 43.5627mm] [96.9985mm 43.5394mm] [97.3005mm 43.0984mm] [97.3333mm 43.0502mm] [97.3679mm 42.9991mm] 
+		[3833.60mil 42.9765mm] [97.3635mm 42.9549mm] [97.3209mm 1689.40mil] [97.2797mm 42.8708mm] [97.1530mm 42.7444mm] 
+		[97.1128mm 42.7030mm] [3818.30mil 42.5760mm] [96.9007mm 42.4921mm] [96.8799mm 42.4830mm] [96.8581mm 42.4893mm] 
+		[96.8070mm 42.5239mm] [96.7585mm 42.5556mm] [96.3082mm 42.8653mm] [96.2833mm 42.8731mm] [96.2586mm 42.8696mm] 
+		[96.2365mm 42.8600mm] [96.2350mm 42.8600mm] [96.0445mm 42.7690mm] [95.8439mm 42.7002mm] [95.8177mm 42.6890mm] 
+		[95.7966mm 42.6742mm] [95.7847mm 42.6519mm] [95.6854mm 42.1104mm] [3766.70mil 42.0540mm] [95.6617mm 41.9933mm] 
+		[95.6498mm 41.9740mm] [95.6287mm 1652.20mil] [94.9742mm 1652.20mil] 
+	)
+)
+NetList()
+(
+	Net("+5V" "(unknown)")
+	(
+		Connect("C3-2")
+		Connect("C6-2")
+		Connect("C7-2")
+		Connect("C8-2")
+		Connect("C9-2")
+		Connect("C10-2")
+		Connect("C11-2")
+		Connect("J1-1")
+		Connect("J1-36")
+		Connect("L1-1")
+		Connect("R16-2")
+		Connect("U1-1")
+		Connect("U2-1")
+		Connect("U5-16")
+		Connect("U6-16")
+		Connect("U7-16")
+		Connect("U8-5")
+		Connect("U9-2")
+	)
+	Net("ARDUINO_CMRAM0" "(unknown)")
+	(
+		Connect("J1-20")
+		Connect("U1-9")
+	)
+	Net("ARDUINO_CMRAM0_15V" "(unknown)")
+	(
+		Connect("J3-1")
+		Connect("U1-10")
+	)
+	Net("ARDUINO_D0" "(unknown)")
+	(
+		Connect("J1-28")
+		Connect("U2-10")
+	)
+	Net("ARDUINO_D1" "(unknown)")
+	(
+		Connect("J1-9")
+		Connect("U2-6")
+	)
+	Net("ARDUINO_D2" "(unknown)")
+	(
+		Connect("J1-29")
+		Connect("U2-14")
+	)
+	Net("ARDUINO_D3" "(unknown)")
+	(
+		Connect("J1-8")
+		Connect("U2-3")
+	)
+	Net("ARDUINO_SYNC" "(unknown)")
+	(
+		Connect("J1-21")
+		Connect("U1-11")
+	)
+	Net("ARDUINO_SYNC_15V" "(unknown)")
+	(
+		Connect("J4-1")
+		Connect("U1-12")
+	)
+	Net("CMRAM0_5V" "(unknown)")
+	(
+		Connect("J1-2")
+		Connect("U5-10")
+	)
+	Net("CMRAM0_4004" "(unknown)")
+	(
+		Connect("J2-1")
+		Connect("U3-16")
+		Connect("U5-9")
+	)
+	Net("CMRAM1_5V" "(unknown)")
+	(
+		Connect("J1-35")
+		Connect("U5-6")
+	)
+	Net("CMRAM1_4004" "(unknown)")
+	(
+		Connect("U3-15")
+		Connect("U5-7")
+	)
+	Net("CMRAM2_5V" "(unknown)")
+	(
+		Connect("J1-3")
+		Connect("U5-12")
+	)
+	Net("CMRAM2_4004" "(unknown)")
+	(
+		Connect("U3-14")
+		Connect("U5-11")
+	)
+	Net("CMRAM3_5V" "(unknown)")
+	(
+		Connect("J1-34")
+		Connect("U5-4")
+	)
+	Net("CMRAM3_4004" "(unknown)")
+	(
+		Connect("U3-13")
+		Connect("U5-5")
+	)
+	Net("CMROM_5V" "(unknown)")
+	(
+		Connect("J1-4")
+		Connect("U5-15")
+	)
+	Net("CMROM_4004" "(unknown)")
+	(
+		Connect("J2-3")
+		Connect("U3-11")
+		Connect("U5-14")
+	)
+	Net("CPU_D0_5V" "(unknown)")
+	(
+		Connect("J1-22")
+		Connect("U7-10")
+	)
+	Net("CPU_D1_5V" "(unknown)")
+	(
+		Connect("J1-15")
+		Connect("U7-6")
+	)
+	Net("CPU_D2_5V" "(unknown)")
+	(
+		Connect("J1-23")
+		Connect("U7-12")
+	)
+	Net("CPU_D3_5V" "(unknown)")
+	(
+		Connect("J1-14")
+		Connect("U7-4")
+	)
+	Net("D0_15V" "(unknown)")
+	(
+		Connect("R8-2")
+		Connect("U3-1")
+		Connect("U4-1")
+		Connect("U7-9")
+	)
+	Net("D1_15V" "(unknown)")
+	(
+		Connect("R7-2")
+		Connect("U3-2")
+		Connect("U4-2")
+		Connect("U7-7")
+	)
+	Net("D2_15V" "(unknown)")
+	(
+		Connect("R9-2")
+		Connect("U3-3")
+		Connect("U4-3")
+		Connect("U7-11")
+	)
+	Net("D3_15V" "(unknown)")
+	(
+		Connect("R6-2")
+		Connect("U3-4")
+		Connect("U4-4")
+		Connect("U7-5")
+	)
+	Net("DRIVE_DBUS" "(unknown)")
+	(
+		Connect("R3-2")
+		Connect("U2-2")
+		Connect("U2-7")
+		Connect("U2-9")
+		Connect("U2-15")
+	)
+	Net("DRIVE_RAM_P0" "(unknown)")
+	(
+		Connect("R10-1")
+		Connect("R21-2")
+		Connect("U4-10")
+	)
+	Net("DRIVE_RAMQ" "(unknown)")
+	(
+		Connect("R11-1")
+		Connect("U6-2")
+		Connect("U6-7")
+		Connect("U6-9")
+		Connect("U6-15")
+	)
+	Net("EN_BOOST_15V" "(unknown)")
+	(
+		Connect("R16-1")
+		Connect("R17-2")
+		Connect("U8-4")
+	)
+	Net("GND" "(unknown)")
+	(
+		Connect("C1-2")
+		Connect("C2-2")
+		Connect("C3-1")
+		Connect("C4-1")
+		Connect("C5-1")
+		Connect("C6-1")
+		Connect("C7-1")
+		Connect("C8-1")
+		Connect("C9-1")
+		Connect("C10-1")
+		Connect("C11-1")
+		Connect("J1-18")
+		Connect("J1-19")
+		Connect("LED1-2")
+		Connect("Q0-2")
+		Connect("Q1-2")
+		Connect("Q2-2")
+		Connect("Q3-2")
+		Connect("R3-1")
+		Connect("R10-2")
+		Connect("R11-2")
+		Connect("R17-1")
+		Connect("R19-1")
+		Connect("U1-8")
+		Connect("U1-13")
+		Connect("U2-8")
+		Connect("U3-12")
+		Connect("U4-12")
+		Connect("U5-8")
+		Connect("U5-13")
+		Connect("U6-8")
+		Connect("U7-3")
+		Connect("U7-8")
+		Connect("U7-13")
+		Connect("U7-14")
+		Connect("U8-2")
+		Connect("U9-1")
+		Connect("U9-3")
+	)
+	Net("PHI1" "(unknown)")
+	(
+		Connect("C1-1")
+		Connect("R2-1")
+		Connect("U1-3")
+	)
+	Net("PHI1_15V" "(unknown)")
+	(
+		Connect("R4-2")
+		Connect("U3-6")
+		Connect("U4-6")
+	)
+	Net("PHI1_R" "(unknown)")
+	(
+		Connect("J1-11")
+		Connect("R2-2")
+	)
+	Net("PHI2" "(unknown)")
+	(
+		Connect("C2-1")
+		Connect("R1-2")
+		Connect("U1-14")
+	)
+	Net("PHI2_15V" "(unknown)")
+	(
+		Connect("R5-2")
+		Connect("U3-7")
+		Connect("U4-7")
+	)
+	Net("PHI2_R" "(unknown)")
+	(
+		Connect("J1-26")
+		Connect("R1-1")
+	)
+	Net("Q0_15V" "(unknown)")
+	(
+		Connect("U4-16")
+		Connect("U6-3")
+	)
+	Net("Q1_15V" "(unknown)")
+	(
+		Connect("U4-15")
+		Connect("U6-14")
+	)
+	Net("Q2_15V" "(unknown)")
+	(
+		Connect("U4-14")
+		Connect("U6-6")
+	)
+	Net("Q3_15V" "(unknown)")
+	(
+		Connect("U4-13")
+		Connect("U6-10")
+	)
+	Net("RAM_Q0_5V" "(unknown)")
+	(
+		Connect("J1-30")
+		Connect("R12-1")
+		Connect("U6-4")
+	)
+	Net("RAM_Q1_5V" "(unknown)")
+	(
+		Connect("J1-7")
+		Connect("R13-1")
+		Connect("U6-13")
+	)
+	Net("RAM_Q2_5V" "(unknown)")
+	(
+		Connect("J1-31")
+		Connect("R14-1")
+		Connect("U6-5")
+	)
+	Net("RAM_Q3_5V" "(unknown)")
+	(
+		Connect("J1-6")
+		Connect("R15-1")
+		Connect("U6-11")
+	)
+	Net("RAM_SELECT" "(unknown)")
+	(
+		Connect("J2-2")
+		Connect("J3-2")
+		Connect("U4-11")
+	)
+	Net("RESET" "(unknown)")
+	(
+		Connect("J1-17")
+		Connect("U1-7")
+	)
+	Net("RESET_15V" "(unknown)")
+	(
+		Connect("U1-6")
+		Connect("U3-9")
+		Connect("U4-9")
+	)
+	Net("SYNC_5V" "(unknown)")
+	(
+		Connect("U5-2")
+	)
+	Net("SYNC_4004" "(unknown)")
+	(
+		Connect("J4-2")
+		Connect("U3-8")
+		Connect("U4-8")
+		Connect("U5-3")
+	)
+	Net("TEST" "(unknown)")
+	(
+		Connect("J1-16")
+		Connect("U1-5")
+	)
+	Net("TEST_15V" "(unknown)")
+	(
+		Connect("U1-4")
+		Connect("U3-10")
+	)
+	Net("unnamed_net1" "(unknown)")
+	(
+		Connect("LED1-1")
+		Connect("R20-1")
+	)
+	Net("unnamed_net2" "(unknown)")
+	(
+		Connect("R7-1")
+		Connect("U2-5")
+	)
+	Net("unnamed_net3" "(unknown)")
+	(
+		Connect("R6-1")
+		Connect("U2-4")
+	)
+	Net("unnamed_net4" "(unknown)")
+	(
+		Connect("R8-1")
+		Connect("U2-11")
+	)
+	Net("unnamed_net5" "(unknown)")
+	(
+		Connect("U2-16")
+	)
+	Net("unnamed_net6" "(unknown)")
+	(
+		Connect("R9-1")
+		Connect("U2-13")
+	)
+	Net("unnamed_net7" "(unknown)")
+	(
+		Connect("U3-5")
+	)
+	Net("unnamed_net8" "(unknown)")
+	(
+		Connect("U4-5")
+	)
+	Net("unnamed_net9" "(unknown)")
+	(
+		Connect("Q0-1")
+		Connect("R12-2")
+	)
+	Net("unnamed_net10" "(unknown)")
+	(
+		Connect("Q1-1")
+		Connect("R13-2")
+	)
+	Net("unnamed_net11" "(unknown)")
+	(
+		Connect("Q2-1")
+		Connect("R14-2")
+	)
+	Net("unnamed_net12" "(unknown)")
+	(
+		Connect("Q3-1")
+		Connect("R15-2")
+	)
+	Net("unnamed_net13" "(unknown)")
+	(
+		Connect("R5-1")
+		Connect("U1-15")
+	)
+	Net("unnamed_net14" "(unknown)")
+	(
+		Connect("U1-16")
+	)
+	Net("unnamed_net15" "(unknown)")
+	(
+		Connect("R4-1")
+		Connect("U1-2")
+	)
+	Net("unnamed_net16" "(unknown)")
+	(
+		Connect("U5-1")
+	)
+	Net("unnamed_net17" "(unknown)")
+	(
+		Connect("U6-1")
+	)
+	Net("unnamed_net18" "(unknown)")
+	(
+		Connect("U7-1")
+	)
+	Net("unnamed_net19" "(unknown)")
+	(
+		Connect("D1-2")
+		Connect("L1-2")
+		Connect("U8-1")
+	)
+	Net("unnamed_net20" "(unknown)")
+	(
+		Connect("R18-1")
+		Connect("R19-2")
+		Connect("U8-3")
+	)
+	Net("unnamed_net21" "(unknown)")
+	(
+		Connect("C4-2")
+		Connect("C5-2")
+		Connect("D1-1")
+		Connect("R18-2")
+		Connect("R20-2")
+	)
+	Net("unnamed_net22" "(unknown)")
+	(
+		Connect("U9-4")
+	)
+	Net("unnamed_net23" "(unknown)")
+	(
+		Connect("R21-1")
+	)
+)

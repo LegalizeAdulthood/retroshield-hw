@@ -1,12 +1,20 @@
 # Pin name action command file
 
-# Start of element R23
-ChangePinName(R23, 1, 1)
-ChangePinName(R23, 2, 2)
+# Start of element R2
+ChangePinName(R2, 1, 1)
+ChangePinName(R2, 2, 2)
 
-# Start of element R22
-ChangePinName(R22, 1, 1)
-ChangePinName(R22, 2, 2)
+# Start of element R1
+ChangePinName(R1, 1, 1)
+ChangePinName(R1, 2, 2)
+
+# Start of element R5
+ChangePinName(R5, 1, 1)
+ChangePinName(R5, 2, 2)
+
+# Start of element R4
+ChangePinName(R4, 1, 1)
+ChangePinName(R4, 2, 2)
 
 # Start of element R21
 ChangePinName(R21, 1, 1)
@@ -173,14 +181,6 @@ ChangePinName(U1, 15, F_out)
 ChangePinName(U1, 5, B_in)
 ChangePinName(U1, 1, VCC)
 
-# Start of element R1
-ChangePinName(R1, 1, 1)
-ChangePinName(R1, 2, 2)
-
-# Start of element R2
-ChangePinName(R2, 1, 1)
-ChangePinName(R2, 2, 2)
-
 # Start of element C10
 ChangePinName(C10, 2, 2)
 ChangePinName(C10, 1, 1)
@@ -250,10 +250,10 @@ ChangePinName(U4, 8, SYNC)
 ChangePinName(U4, 9, RESET)
 ChangePinName(U4, 10, P0)
 ChangePinName(U4, 11, CM)
-ChangePinName(U4, 12, VDD)
+ChangePinName(U4, 12, VDD_)
 ChangePinName(U4, 4, D3)
 ChangePinName(U4, 15, Q1)
-ChangePinName(U4, 5, VSS)
+ChangePinName(U4, 5, VSS_)
 ChangePinName(U4, 1, D0)
 
 # Start of element U3
@@ -268,10 +268,10 @@ ChangePinName(U3, 8, SYNC)
 ChangePinName(U3, 9, RESET)
 ChangePinName(U3, 10, TEST)
 ChangePinName(U3, 11, CMROM)
-ChangePinName(U3, 12, VDD)
+ChangePinName(U3, 12, VDD_)
 ChangePinName(U3, 4, D3)
 ChangePinName(U3, 15, CMRAM1)
-ChangePinName(U3, 5, VSS)
+ChangePinName(U3, 5, VSS_)
 ChangePinName(U3, 1, D0)
 
 # Start of element U2

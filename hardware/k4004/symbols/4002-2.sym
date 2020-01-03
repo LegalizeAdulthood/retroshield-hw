@@ -13,11 +13,11 @@ pinnumber=1
 P 1300 3700 1300 3400 1 0 0
 {
 T 1300 3700 5 10 0 0 90 0 1
-pintype=out
+pintype=pwr
 T 1300 3700 5 10 0 0 90 0 1
 pinseq=5
 T 1300 3345 5 10 1 1 90 6 1
-pinlabel=VSS
+pinlabel=VSS_
 T 1250 3495 5 10 1 1 90 0 1
 pinnumber=5
 }
@@ -47,11 +47,11 @@ pinnumber=4
 P 1300 100 1300 400 1 0 0
 {
 T 1300 100 5 10 0 0 270 0 1
-pintype=out
+pintype=pwr
 T 1300 100 5 10 0 0 270 0 1
 pinseq=12
 T 1300 455 5 10 1 1 90 0 1
-pinlabel=VDD
+pinlabel=VDD_
 T 1250 305 5 10 1 1 90 6 1
 pinnumber=12
 }
