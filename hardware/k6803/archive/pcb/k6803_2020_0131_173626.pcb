@@ -3,9 +3,9 @@
 # To read pcb files, the pcb version (or the git source date) must be >= the file version
 FileVersion[20091103]
 
-PCB["" 3200.00mil 2100.00mil]
+PCB["" 2200.00mil 2100.00mil]
 
-Grid[25.00mil 0.0000 0.0000 0]
+Grid[10.00mil 0.0000 0.0000 0]
 PolyArea[200000000.000000]
 Thermal[0.500000]
 DRC[8.00mil 10.00mil 8.00mil 10.00mil 10.00mil 10.00mil]
@@ -786,7 +786,7 @@ Symbol['~' 12.00mil]
 	SymbolLine[20.00mil 35.00mil 25.00mil 30.00mil 8.00mil]
 )
 Attribute("PCB::grid::unit" "mil")
-Attribute("PCB::grid::size" "25.00mil")
+Attribute("PCB::grid::size" "10.00mil")
 Attribute("PCB::loader" "geda/pcb - nanometer")
 Attribute("PCB::conf::editor/draw_grid" "false")
 Attribute("PCB::conf::editor/buffer_number" "0")
@@ -807,7 +807,7 @@ Via[2000.00mil 900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "9" ""]
 Via[2000.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "10" ""]
 Via[2000.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "11" ""]
 Via[2000.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "12" ""]
-Via[2000.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "13" "thermal(1X)"]
+Via[2000.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "13" ""]
 Via[2000.00mil 1400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "14" ""]
 Via[2000.00mil 1500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "15" ""]
 Via[2000.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "16" ""]
@@ -816,7 +816,7 @@ Via[2000.00mil 1800.00mil 60.00mil 30.00mil 66.00mil 38.00mil "18" ""]
 Via[2000.00mil 1900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "19" ""]
 Via[2000.00mil 2000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "20" ""]
 Via[1000.00mil 100.00mil 60.00mil 30.00mil 66.00mil 38.00mil "1" ""]
-Via[1000.00mil 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" ""]
+Via[1000.00mil 200.00mil 60.00mil 30.00mil 66.00mil 38.00mil "2" "thermal(1X)"]
 Via[1000.00mil 400.00mil 60.00mil 30.00mil 66.00mil 38.00mil "4" ""]
 Via[1000.00mil 500.00mil 60.00mil 30.00mil 66.00mil 38.00mil "5" ""]
 Via[1000.00mil 600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "6" ""]
@@ -833,9 +833,11 @@ Via[1000.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 38.00mil "16" ""]
 Via[1000.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 38.00mil "17" ""]
 Via[1000.00mil 1800.00mil 60.00mil 30.00mil 66.00mil 38.00mil "18" ""]
 Via[1000.00mil 1900.00mil 60.00mil 30.00mil 66.00mil 38.00mil "19" ""]
-Via[1000.00mil 2000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "20" "thermal(0X,1X)"]
+Via[1000.00mil 2000.00mil 60.00mil 30.00mil 66.00mil 38.00mil "20" ""]
 Via[1000.00mil 300.00mil 60.00mil 30.00mil 66.00mil 38.00mil "3" ""]
-Via[1900.00mil 50.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
+Via[1900.00mil 100.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
+Via[550.00mil 200.00mil 46.00mil 20.00mil 0.0000 20.00mil "" ""]
+Via[1900.00mil 400.00mil 46.00mil 20.00mil 0.0000 20.00mil "" "thermal(1X)"]
 
 Element["" "LED3" "LED1" "unknown" 625.00mil 100.00mil -50.00mil 100.00mil 0 100 ""]
 (
@@ -895,7 +897,7 @@ Element["" "HEADER36_1" "J1" "unknown" 100.00mil 100.00mil -50.00mil 1775.00mil 
 
 	)
 
-Element["found" "0805" "C1" "100NF" 1900.00mil 125.00mil 31.50mil 78.93mil 3 100 ""]
+Element["found" "0805" "C1" "100NF" 1900.00mil 175.00mil 31.50mil -121.07mil 3 100 ""]
 (
 	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
@@ -913,12 +915,72 @@ Element["found" "0805" "C2" "100NF" 385.43mil 100.00mil -37.79mil 43.50mil 0 100
 
 	)
 
-Element["found" "0805" "C3" "22PF" 389.57mil 1075.00mil 18.93mil -81.50mil 0 77 ""]
+Element["found" "0805" "C3" "22PF" 1900.00mil 325.00mil -31.50mil 136.07mil 1 100 ""]
 (
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["found" "0805" "R1" "33" 300.00mil 49.7949mm -96.07mil 8.07mil 0 77 ""]
+(
+	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
+	Pad[-3.93mil -35.43mil 3.93mil -35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
+	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
+	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
+
+	)
+
+Element["" "DIP40" "U1" "unknown" 1200.00mil 100.00mil 275.00mil -75.00mil 0 100 ""]
+(
+	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "1" "square,thermal(0X,1X)"]
+	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "XTAL1" "2" ""]
+	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "EXTAL2" "3" ""]
+	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_NMI_" "4" ""]
+	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_IRQ1_" "5" ""]
+	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "_RESET_" "6" ""]
+	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "7" ""]
+	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P20_TIN" "8" ""]
+	Pin[0.0000 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P21_TOUT" "9" ""]
+	Pin[0.0000 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P22_SCLK" "10" ""]
+	Pin[0.0000 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P23_RX" "11" ""]
+	Pin[0.0000 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P24_TX" "12" ""]
+	Pin[0.0000 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P10" "13" ""]
+	Pin[0.0000 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P11" "14" ""]
+	Pin[0.0000 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P12" "15" ""]
+	Pin[0.0000 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P13" "16" ""]
+	Pin[0.0000 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P14" "17" ""]
+	Pin[0.0000 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P15" "18" ""]
+	Pin[0.0000 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P16" "19" ""]
+	Pin[0.0000 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P17" "20" ""]
+	Pin[600.00mil 1900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VCC_STBY" "21" ""]
+	Pin[600.00mil 1800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P47_A15" "22" ""]
+	Pin[600.00mil 1700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P46_A14" "23" ""]
+	Pin[600.00mil 1600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P45_A13" "24" ""]
+	Pin[600.00mil 1500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P44_A12" "25" ""]
+	Pin[600.00mil 1400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P43_A11" "26" ""]
+	Pin[600.00mil 1300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P42_A10" "27" ""]
+	Pin[600.00mil 1200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P41_A9" "28" ""]
+	Pin[600.00mil 1100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P40_A8" "29" ""]
+	Pin[600.00mil 1000.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P37_AD7" "30" ""]
+	Pin[600.00mil 900.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P36_AD6" "31" ""]
+	Pin[600.00mil 800.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P35_AD5" "32" ""]
+	Pin[600.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P34_AD4" "33" ""]
+	Pin[600.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P33_AD3" "34" ""]
+	Pin[600.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P32_AD2" "35" ""]
+	Pin[600.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P31_AD1" "36" ""]
+	Pin[600.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P30_AD0" "37" ""]
+	Pin[600.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SC2_R/_W_" "38" ""]
+	Pin[600.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SC1_AS" "39" ""]
+	Pin[600.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "E" "40" ""]
+	ElementLine [-50.00mil -50.00mil -50.00mil 1950.00mil 10.00mil]
+	ElementLine [-50.00mil 1950.00mil 650.00mil 1950.00mil 10.00mil]
+	ElementLine [650.00mil 1950.00mil 650.00mil -50.00mil 10.00mil]
+	ElementLine [-50.00mil -50.00mil 250.00mil -50.00mil 10.00mil]
+	ElementLine [350.00mil -50.00mil 650.00mil -50.00mil 10.00mil]
+	ElementArc [300.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
 
 	)
 
@@ -928,320 +990,6 @@ Element["found" "0805" "R2" "680" 1100.00mil 125.00mil 31.50mil 78.93mil 3 100 "
 	Pad[-3.93mil 35.43mil 3.93mil 35.43mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
 	ElementLine [27.55mil -3.93mil 27.55mil 3.93mil 8.00mil]
 	ElementLine [-27.55mil -3.93mil -27.55mil 3.93mil 8.00mil]
-
-	)
-
-Element["" "0805" "C7" "100NF" 33.9199mm 1125.00mil -1.8801mm -101.40mil 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "C6" "100NF" 29.4749mm 975.00mil -1.7325mm -2.2522mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "C5" "100NF" 29.4749mm 850.00mil -1.5100mm -95.68mil 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "0805" "R7" "3.1K" 33.2849mm 600.00mil -1.6359mm -2.1157mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "LED3" "LED5" "unknown" 400.00mil 1700.00mil 0.0000 0.0000 0 100 ""]
-(
-	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
-	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2"]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
-
-	)
-
-Element["" "0805" "R6" "3.1K" 1300.00mil 725.00mil -1.3026mm -2.1667mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "LED3" "LED4" "unknown" 400.00mil 1900.00mil 0.0000 0.0000 0 100 ""]
-(
-	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
-	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2"]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
-
-	)
-
-Element["" "0805" "R5" "3.1K" 1150.00mil 725.00mil -1.3546mm -2.0472mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "LED3" "LED3" "unknown" 650.00mil 1700.00mil 0.0000 0.0000 0 100 ""]
-(
-	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
-	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2"]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
-
-	)
-
-Element["" "0805" "R4" "3.1K" 1175.00mil 1125.00mil -1.6512mm -2.3453mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "LED3" "LED2" "unknown" 650.00mil 1900.00mil 0.0000 0.0000 0 100 ""]
-(
-	Pin[-50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "A" "1" "square,edge2"]
-	Pin[50.00mil 0.0000 65.00mil 30.00mil 71.00mil 43.00mil "K" "2" "edge2"]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 59.00mil 59.00mil 225 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 45 90 10.00mil]
-	ElementArc [0.0000 0.0000 79.00mil 79.00mil 225 90 10.00mil]
-
-	)
-
-Element["" "0805" "R3" "100K" 33.9199mm 850.00mil -1.5315mm -85.21mil 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "DIP16" "U2" "unknown" 58.2576mm 33.0659mm -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "D0" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D1" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D2" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D3" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI1" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI2" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SYNC" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "P0" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CM" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q3" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q2" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "Q1" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "Q0" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "DIP16" "U1" "unknown" 70.2700mm 33.2141mm -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "D0" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D1" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D2" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D3" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI1" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "PHI2" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "SYNC" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "RESET" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "TEST" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMROM" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM3" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM2" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM1" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "CMRAM0" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "DIP16" "U6" "unknown" 70.1959mm 11.6671mm -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_A" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "E" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "F" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "B" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_B" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_C" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "C" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "G" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "NC" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "H" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_D" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "DIP16" "U5" "unknown" 1175.00mil 1275.00mil -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_A" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "E" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "F" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "B" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_B" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_C" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "C" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "G" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "NC" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "H" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_D" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "DIP16" "U4" "unknown" 57.8071mm 1.7561mm -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_A" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "E" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "F" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "B" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_B" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_C" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "C" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "G" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "NC" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "H" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_D" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "DIP16" "U3" "unknown" 38.7735mm 31.9396mm -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_A" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "E" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "F" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "B" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_B" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_C" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "C" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "G" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "NC" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "H" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_D" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
-
-	)
-
-Element["" "0805" "C4" "22PF" 34.0251mm 975.00mil -1.7369mm -2.1580mm 0 100 ""]
-(
-	Pad[-35.43mil -3.93mil -35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "1" "1" "square"]
-	Pad[35.43mil -3.93mil 35.43mil 3.93mil 51.18mil 20.00mil 57.18mil "2" "2" "square"]
-	ElementLine [-3.93mil -27.55mil 3.93mil -27.55mil 8.00mil]
-	ElementLine [-3.93mil 27.55mil 3.93mil 27.55mil 8.00mil]
-
-	)
-
-Element["" "DIP16" "U7" "unknown" 1500.00mil 375.00mil -50.00mil -50.00mil 3 100 ""]
-(
-	Pin[0.0000 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VCC" "1" "square"]
-	Pin[0.0000 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_A" "2" ""]
-	Pin[0.0000 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "A" "3" ""]
-	Pin[0.0000 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "E" "4" ""]
-	Pin[0.0000 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "F" "5" ""]
-	Pin[0.0000 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "B" "6" ""]
-	Pin[0.0000 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_B" "7" ""]
-	Pin[0.0000 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "VSS" "8" ""]
-	Pin[300.00mil 700.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_C" "9" ""]
-	Pin[300.00mil 600.00mil 60.00mil 30.00mil 66.00mil 28.00mil "C" "10" ""]
-	Pin[300.00mil 500.00mil 60.00mil 30.00mil 66.00mil 28.00mil "G" "11" ""]
-	Pin[300.00mil 400.00mil 60.00mil 30.00mil 66.00mil 28.00mil "NC" "12" ""]
-	Pin[300.00mil 300.00mil 60.00mil 30.00mil 66.00mil 28.00mil "H" "13" ""]
-	Pin[300.00mil 200.00mil 60.00mil 30.00mil 66.00mil 28.00mil "D" "14" ""]
-	Pin[300.00mil 100.00mil 60.00mil 30.00mil 66.00mil 28.00mil "En_D" "15" ""]
-	Pin[300.00mil 0.0000 60.00mil 30.00mil 66.00mil 28.00mil "VDD" "16" ""]
-	ElementLine [-50.00mil -50.00mil -50.00mil 750.00mil 10.00mil]
-	ElementLine [-50.00mil 750.00mil 350.00mil 750.00mil 10.00mil]
-	ElementLine [350.00mil 750.00mil 350.00mil -50.00mil 10.00mil]
-	ElementLine [-50.00mil -50.00mil 100.00mil -50.00mil 10.00mil]
-	ElementLine [200.00mil -50.00mil 350.00mil -50.00mil 10.00mil]
-	ElementArc [150.00mil -50.00mil 50.00mil 50.00mil 0 180 10.00mil]
 
 	)
 Layer(1 "top" "copper")
@@ -1254,37 +1002,88 @@ Layer(1 "top" "copper")
 	Line[100.00mil 700.00mil 150.00mil 650.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 750.00mil 100.00mil 800.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 900.00mil 150.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[100.00mil 1700.00mil 150.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1750.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 1000.00mil 150.00mil 950.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 1100.00mil 150.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1150.00mil 100.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1250.00mil 100.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 1400.00mil 150.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1450.00mil 100.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
+	Line[275.00mil 1550.00mil 150.00mil 1550.00mil 10.00mil 20.00mil "clearline"]
 	Line[150.00mil 1550.00mil 100.00mil 1600.00mil 10.00mil 20.00mil "clearline"]
 	Line[350.00mil 100.00mil 200.00mil 100.00mil 40.00mil 20.00mil "clearline"]
+	Line[300.00mil 50.6948mm 300.00mil 2025.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 2025.00mil 350.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1925.00mil 300.00mil 1800.00mil 10.00mil 20.00mil "clearline"]
+	Line[300.00mil 1800.00mil 250.00mil 1750.00mil 10.00mil 20.00mil "clearline"]
 	Line[475.00mil 100.00mil 420.86mil 100.00mil 40.00mil 20.00mil "clearline"]
+	Line[150.00mil 350.00mil 425.00mil 350.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 400.00mil 575.00mil 400.00mil 10.00mil 20.00mil "clearline"]
+	Line[350.00mil 2075.00mil 2125.00mil 2075.00mil 10.00mil 20.00mil "clearline"]
+	Line[2125.00mil 2075.00mil 2150.00mil 2050.00mil 10.00mil 20.00mil "clearline"]
+	Line[2150.00mil 2050.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1700.00mil 300.00mil 1700.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1100.00mil 350.00mil 1100.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1050.00mil 275.00mil 1050.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1000.00mil 350.00mil 1000.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 950.00mil 275.00mil 950.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 800.00mil 475.00mil 800.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 750.00mil 525.00mil 750.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 700.00mil 575.00mil 700.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 650.00mil 575.00mil 650.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 600.00mil 575.00mil 600.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 550.00mil 575.00mil 550.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 300.00mil 450.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 500.00mil 575.00mil 500.00mil 10.00mil 20.00mil "clearline"]
 	Line[100.00mil 100.00mil 200.00mil 100.00mil 25.00mil 20.00mil "clearline"]
-	Line[100.00mil 1700.00mil 150.00mil 1650.00mil 10.00mil 20.00mil "clearline"]
-	Line[-5526841973216.4639mm 69231801909.9487mm 34.9704mm 69231801909.9487mm 10.00mil 20.00mil "clearline"]
+	Line[1800.00mil 300.00mil 47.9951mm 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[47.9951mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "clearline"]
+	Line[48.5249mm 300.00mil 1900.00mil 289.57mil 10.00mil 20.00mil "clearline"]
+	Line[48.5249mm 300.00mil 2125.00mil 300.00mil 10.00mil 20.00mil "clearline"]
+	Line[2125.00mil 300.00mil 2150.00mil 325.00mil 10.00mil 20.00mil "clearline"]
+	Line[675.00mil 100.00mil 750.00mil 25.00mil 10.00mil 20.00mil "clearline"]
+	Line[750.00mil 25.00mil 26.9349mm 25.00mil 10.00mil 20.00mil "clearline"]
+	Line[26.9349mm 25.00mil 1100.00mil 64.57mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 900.00mil 375.00mil 900.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 850.00mil 425.00mil 850.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1600.00mil 250.00mil 1600.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1500.00mil 300.00mil 1500.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1450.00mil 325.00mil 1450.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1400.00mil 350.00mil 1400.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1350.00mil 400.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1300.00mil 425.00mil 1300.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1250.00mil 650.00mil 1250.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 1200.00mil 500.00mil 1200.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 1150.00mil 425.00mil 1150.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 450.00mil 575.00mil 450.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 250.00mil 450.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[200.00mil 200.00mil 450.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[450.00mil 200.00mil 500.00mil 250.00mil 10.00mil 20.00mil "clearline"]
+	Line[150.00mil 150.00mil 500.00mil 150.00mil 10.00mil 20.00mil "clearline"]
+	Line[500.00mil 150.00mil 550.00mil 200.00mil 10.00mil 20.00mil "clearline"]
+	Line[1000.00mil 200.00mil 1200.00mil 200.00mil 10.00mil 20.00mil "clearline"]
 )
 Layer(2 "bottom" "copper")
 (
 	Line[250.00mil 100.00mil 100.00mil 100.00mil 40.00mil 20.00mil "clearline"]
 	Line[250.00mil 100.00mil 325.00mil 25.00mil 40.00mil 20.00mil "clearline"]
 	Line[325.00mil 25.00mil 1500.00mil 25.00mil 40.00mil 20.00mil "clearline"]
-	Line[1800.00mil 100.00mil 1575.00mil 100.00mil 40.00mil 20.00mil "clearline"]
-	Line[1575.00mil 100.00mil 1500.00mil 25.00mil 40.00mil 20.00mil "clearline"]
 	Polygon("clearpoly")
 	(
-		[0.0000 2100.00mil] [3200.00mil 2100.00mil] [3200.00mil 0.0000] [0.0000 0.0000] 
+		[2125.00mil 2050.00mil] [1725.00mil 2050.00mil] [1725.00mil 1850.00mil] [2125.00mil 1850.00mil] 
+	)
+	Polygon("clearpoly")
+	(
+		[0.0000 2100.00mil] [2200.00mil 2100.00mil] [2200.00mil 0.0000] [0.0000 0.0000] 
 	)
 )
 Layer(3 "outline" "outline")
 (
 	Line[0.0000 0.0000 0.0000 2100.00mil 10.00mil 20.00mil "clearline"]
-	Line[0.0000 2100.00mil 3200.00mil 2100.00mil 10.00mil 20.00mil "clearline"]
-	Line[0.0000 0.0000 3200.00mil 0.0000 10.00mil 20.00mil "clearline"]
-	Line[3200.00mil 2100.00mil 3200.00mil 0.0000 10.00mil 20.00mil "clearline"]
+	Line[0.0000 2100.00mil 2200.00mil 2100.00mil 10.00mil 20.00mil "clearline"]
+	Line[2200.00mil 2100.00mil 2200.00mil 0.0000 10.00mil 20.00mil "clearline"]
+	Line[0.0000 0.0000 2200.00mil 0.0000 10.00mil 20.00mil "clearline"]
 )
 Layer(4 "bottom silk" "silk")
 (
@@ -1309,81 +1108,63 @@ Layer(5 "top silk" "silk")
 	Line[1050.00mil 150.00mil 1050.00mil 50.00mil 10.00mil 0.0000 ""]
 	Line[1750.00mil 1350.00mil 1720.00mil 1350.00mil 10.00mil 20.00mil "clearline"]
 	Line[1750.00mil 700.00mil 1720.00mil 700.00mil 10.00mil 20.00mil "clearline"]
-	Line[2070.00mil 470.00mil 2150.00mil 470.00mil 10.00mil 20.00mil "clearline"]
-	Line[2095.00mil 470.00mil 2180.00mil 470.00mil 10.00mil 20.00mil "clearline"]
-	Line[2070.00mil 570.00mil 2180.00mil 570.00mil 10.00mil 20.00mil "clearline"]
-	Line[840.00mil 570.00mil 915.00mil 570.00mil 10.00mil 20.00mil "clearline"]
-	Line[760.00mil 270.00mil 925.00mil 270.00mil 10.00mil 20.00mil "clearline"]
-	Line[850.00mil 70.00mil 915.00mil 70.00mil 10.00mil 20.00mil "clearline"]
-	Line[755.00mil 170.00mil 925.00mil 170.00mil 10.00mil 20.00mil "clearline"]
-	Line[825.00mil 365.00mil 920.00mil 365.00mil 10.00mil 20.00mil "clearline"]
-	Line[845.00mil 470.00mil 920.00mil 470.00mil 10.00mil 20.00mil "clearline"]
-	Line[800.00mil 670.00mil 925.00mil 670.00mil 10.00mil 20.00mil "clearline"]
-	Line[775.00mil 1070.00mil 910.00mil 1070.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 1570.00mil 2110.00mil 1570.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 1470.00mil 2110.00mil 1470.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 1170.00mil 2190.00mil 1170.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 1070.00mil 2190.00mil 1070.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 970.00mil 2190.00mil 970.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 870.00mil 2190.00mil 870.00mil 10.00mil 20.00mil "clearline"]
-	Line[2070.00mil 670.00mil 2180.00mil 670.00mil 10.00mil 20.00mil "clearline"]
-	Line[2070.00mil 770.00mil 2180.00mil 770.00mil 10.00mil 20.00mil "clearline"]
-	Line[2075.00mil 375.00mil 2175.00mil 375.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 270.00mil 2185.00mil 270.00mil 10.00mil 20.00mil "clearline"]
-	Line[2065.00mil 170.00mil 2170.00mil 170.00mil 10.00mil 20.00mil "clearline"]
-	Text[845.00mil 775.00mil 0 78 "ACK" "clearline"]
-	Text[2065.00mil 75.00mil 0 78 "VCC" "clearline"]
-	Text[2065.00mil 175.00mil 0 78 "READ" "clearline"]
-	Text[2065.00mil 275.00mil 0 78 "WRITE" "clearline"]
-	Text[2075.00mil 475.00mil 0 78 "IOCLR" "clearline"]
-	Text[2070.00mil 575.00mil 0 78 "lxDAR" "clearline"]
-	Text[2070.00mil 675.00mil 0 78 "lxMAR" "clearline"]
-	Text[2060.00mil 875.00mil 0 78 "DATAF" "clearline"]
-	Text[2070.00mil 975.00mil 0 78 "INTGT" "clearline"]
-	Text[2065.00mil 1075.00mil 0 78 "INTRQ" "clearline"]
-	Text[2065.00mil 1175.00mil 0 78 "CPREQ" "clearline"]
-	Text[2065.00mil 1375.00mil 0 78 "EMA2" "clearline"]
-	Text[2065.00mil 1575.00mil 0 78 "C0/E0" "clearline"]
-	Text[2075.00mil 1675.00mil 0 78 "DX11" "clearline"]
-	Text[2075.00mil 1775.00mil 0 78 "DX10" "clearline"]
-	Text[2075.00mil 1875.00mil 0 78 "DX9" "clearline"]
-	Text[2075.00mil 1975.00mil 0 78 "DX8" "clearline"]
-	Text[800.00mil 875.00mil 0 78 "OSCIN" "clearline"]
-	Text[775.00mil 975.00mil 0 78 "OSCOUT" "clearline"]
-	Text[840.00mil 575.00mil 0 78 "RUN" "clearline"]
-	Text[765.00mil 275.00mil 0 78 "DMAREQ" "clearline"]
-	Text[1425.00mil 375.00mil 0 121 "6120" "clearline"]
-	Text[849.57mil 75.00mil 0 78 "OUT" "clearline"]
+	Line[2130.00mil 270.00mil 2170.00mil 270.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 570.00mil 930.00mil 570.00mil 10.00mil 20.00mil "clearline"]
+	Line[800.00mil 370.00mil 880.00mil 370.00mil 10.00mil 20.00mil "clearline"]
+	Line[825.00mil 470.00mil 900.00mil 470.00mil 10.00mil 20.00mil "clearline"]
+	Text[750.00mil 775.00mil 0 78 "TIN_P20" "clearline"]
+	Text[825.00mil 675.00mil 0 78 "VCC" "clearline"]
+	Text[2075.00mil 75.00mil 0 78 "E" "clearline"]
+	Text[2075.00mil 175.00mil 0 78 "AS" "clearline"]
+	Text[2075.00mil 275.00mil 0 78 "R/W" "clearline"]
+	Text[2075.00mil 379.14mil 0 76 "AD0" "clearline"]
+	Text[2075.00mil 475.00mil 0 78 "AD1" "clearline"]
+	Text[2075.00mil 575.00mil 0 78 "AD2" "clearline"]
+	Text[2075.00mil 675.00mil 0 78 "AD3" "clearline"]
+	Text[2075.00mil 775.00mil 0 78 "AD4" "clearline"]
+	Text[2075.00mil 875.00mil 0 78 "AD5" "clearline"]
+	Text[2075.00mil 975.00mil 0 78 "AD6" "clearline"]
+	Text[2075.00mil 1075.00mil 0 78 "AD7" "clearline"]
+	Text[2075.00mil 1175.00mil 0 78 "A8" "clearline"]
+	Text[2075.00mil 1275.00mil 0 78 "A9" "clearline"]
+	Text[2075.00mil 1375.00mil 0 78 "A10" "clearline"]
+	Text[2075.00mil 1575.00mil 0 78 "A12" "clearline"]
+	Text[2075.00mil 1675.00mil 0 78 "A13" "clearline"]
+	Text[2075.00mil 1775.00mil 0 78 "A14" "clearline"]
+	Text[2075.00mil 1875.00mil 0 78 "A15" "clearline"]
+	Text[2075.00mil 1975.00mil 0 78 "VSTBY" "clearline"]
+	Text[725.00mil 875.00mil 0 78 "TOUT_P21" "clearline"]
+	Text[700.00mil 975.00mil 0 78 "SCLK_P22" "clearline"]
+	Text[750.00mil 1075.00mil 0 78 "RX_P23" "clearline"]
+	Text[750.00mil 1175.00mil 0 78 "TX_P24" "clearline"]
+	Text[825.00mil 1275.00mil 0 78 "P10" "clearline"]
+	Text[825.00mil 1375.00mil 0 78 "P11" "clearline"]
+	Text[825.00mil 1475.00mil 0 78 "P12" "clearline"]
+	Text[825.00mil 1575.00mil 0 78 "P13" "clearline"]
+	Text[825.00mil 1675.00mil 0 78 "P14" "clearline"]
+	Text[825.00mil 1775.00mil 0 78 "P15" "clearline"]
+	Text[825.00mil 1875.00mil 0 78 "P16" "clearline"]
+	Text[825.00mil 1975.00mil 0 78 "P17" "clearline"]
+	Text[800.00mil 575.00mil 0 78 "RESET" "clearline"]
+	Text[825.00mil 475.00mil 0 78 "IRQ1" "clearline"]
+	Text[760.00mil 275.00mil 0 78 "EXTAL2" "clearline"]
+	Text[1425.00mil 375.00mil 0 121 "6803" "clearline"]
+	Text[800.00mil 175.00mil 0 78 "XTAL1" "clearline"]
+	Text[7.6960mm 11.1626mm 0 142 "RETROSHIELD" "clearline"]
+	Text[839.57mil 75.00mil 0 78 "VSS" "clearline"]
+	Text[305.00mil 645.00mil 0 100 "Rev A" "clearline"]
 	Text[8.0657mm 23.1208mm 0 100 "www.8bitforce.com" "clearline"]
 	Text[1475.00mil 1675.00mil 0 100 "vs" "clearline"]
 	Text[1350.00mil 1750.00mil 0 100 "Small Brain" "clearline"]
 	Text[1385.00mil 1595.00mil 0 100 "Big Brain" "clearline"]
+	Text[310.00mil 540.00mil 0 140 "6803" "clearline"]
 	Text[550.00mil 265.00mil 0 100 "SENSE" "clearline"]
 	Text[310.00mil 820.00mil 0 100 "Designed by" "clearline"]
 	Text[385.00mil 1550.00mil 0 100 "CC BY-SA 4.0" "clearline"]
 	Text[440.00mil 1420.00mil 0 100 "hardware" "clearline"]
 	Text[390.00mil 1350.00mil 0 100 "open source" "clearline"]
-	Text[2065.00mil 1475.00mil 0 78 "C1/E1" "clearline"]
-	Text[2075.00mil 379.14mil 0 76 "MSEL" "clearline"]
-	Text[2060.00mil 1275.00mil 0 78 "SRTUP" "clearline"]
-	Text[7.6960mm 13.7026mm 0 142 "RETROSHIELD" "clearline"]
-	Text[305.00mil 745.00mil 0 100 "Rev A" "clearline"]
-	Text[310.00mil 640.00mil 0 140 "6120" "clearline"]
-	Text[760.00mil 175.00mil 0 78 "DMAGNT" "clearline"]
-	Text[830.00mil 370.00mil 0 78 "SKIP" "clearline"]
-	Text[735.00mil 475.00mil 0 78 "RUN/HLT" "clearline"]
-	Text[800.00mil 675.00mil 0 78 "RESET" "clearline"]
-	Text[775.00mil 1075.00mil 0 78 "IFETCH" "clearline"]
-	Text[835.00mil 1175.00mil 0 78 "DX0" "clearline"]
-	Text[835.00mil 1275.00mil 0 78 "DX1" "clearline"]
-	Text[835.00mil 1375.00mil 0 78 "DX2" "clearline"]
-	Text[840.00mil 1475.00mil 0 78 "DX3" "clearline"]
-	Text[840.00mil 1575.00mil 0 78 "DX4" "clearline"]
-	Text[845.00mil 1675.00mil 0 78 "DX5" "clearline"]
-	Text[845.00mil 1775.00mil 0 78 "DX6" "clearline"]
-	Text[850.00mil 1875.00mil 0 78 "DX7" "clearline"]
-	Text[850.00mil 1975.00mil 0 78 "VSS" "clearline"]
-	Text[2070.00mil 775.00mil 0 78 "lxPAR" "clearline"]
+	Text[2075.00mil 1475.00mil 0 78 "A11" "clearline"]
+	Text[805.00mil 375.00mil 0 78 "NMI" "clearline"]
 	Polygon("pin,via")
 	(
 		[13.6942mm 1152.20mil] [13.6731mm 29.2740mm] [13.6611mm 29.2933mm] [537.35mil 29.3540mm] [536.98mil 29.4104mm] 
@@ -1434,407 +1215,194 @@ NetList()
 	(
 		Connect("C1-2")
 		Connect("C2-2")
-		Connect("C5-2")
-		Connect("C6-2")
-		Connect("C7-2")
 		Connect("J1-1")
 		Connect("J1-36")
-		Connect("LED1-2")
-		Connect("U3-1")
-		Connect("U3-2")
-		Connect("U3-7")
-		Connect("U3-9")
-		Connect("U3-15")
-		Connect("U4-1")
-		Connect("U5-16")
-		Connect("U6-16")
-		Connect("U7-16")
+		Connect("U1-7")
+		Connect("U1-21")
 	)
-	Net("ARD_drives_DATA" "(unknown)")
+	Net("\\_IRQ1\\_" "(unknown)")
 	(
-		Connect("R3-2")
-		Connect("U4-2")
-		Connect("U4-7")
-		Connect("U4-9")
-		Connect("U4-15")
+		Connect("J1-10")
+		Connect("U1-5")
 	)
-	Net("ARDUINO_D0" "(unknown)")
+	Net("\\_NMI\\_" "(unknown)")
 	(
-		Connect("J1-22")
-		Connect("U4-3")
+		Connect("J1-11")
+		Connect("U1-4")
 	)
-	Net("ARDUINO_D1" "(unknown)")
-	(
-		Connect("J1-15")
-		Connect("U4-6")
-	)
-	Net("ARDUINO_D2" "(unknown)")
-	(
-		Connect("J1-23")
-		Connect("U4-10")
-	)
-	Net("ARDUINO_D3" "(unknown)")
-	(
-		Connect("J1-14")
-		Connect("U4-14")
-	)
-	Net("CMRAM0_5V" "(unknown)")
-	(
-		Connect("U6-4")
-	)
-	Net("CMRAM1_5V" "(unknown)")
-	(
-		Connect("U6-5")
-	)
-	Net("CMRAM2_5V" "(unknown)")
-	(
-		Connect("U6-11")
-	)
-	Net("CMRAM3_5V" "(unknown)")
-	(
-		Connect("U6-13")
-	)
-	Net("CMROM_5V" "(unknown)")
-	(
-		Connect("U5-5")
-	)
-	Net("CPU_D0_5V" "(unknown)")
-	(
-		Connect("J1-20")
-		Connect("U7-4")
-	)
-	Net("CPU_D1_5V" "(unknown)")
-	(
-		Connect("J1-17")
-		Connect("U7-5")
-	)
-	Net("CPU_D2_5V" "(unknown)")
-	(
-		Connect("J1-21")
-		Connect("U7-11")
-	)
-	Net("CPU_D3_5V" "(unknown)")
+	Net("\\_RESET\\_" "(unknown)")
 	(
 		Connect("J1-16")
-		Connect("U7-13")
+		Connect("U1-6")
 	)
-	Net("D0_15V" "(unknown)")
+	Net("A8" "(unknown)")
 	(
-		Connect("U1-1")
-		Connect("U2-1")
-		Connect("U4-4")
-		Connect("U7-3")
+		Connect("J1-28")
+		Connect("U1-29")
 	)
-	Net("D1_15V" "(unknown)")
+	Net("A9" "(unknown)")
 	(
-		Connect("U1-2")
-		Connect("U2-2")
-		Connect("U4-5")
-		Connect("U7-6")
+		Connect("J1-9")
+		Connect("U1-28")
 	)
-	Net("D2_15V" "(unknown)")
+	Net("A10" "(unknown)")
 	(
+		Connect("J1-29")
+		Connect("U1-27")
+	)
+	Net("A11" "(unknown)")
+	(
+		Connect("J1-8")
+		Connect("U1-26")
+	)
+	Net("A12" "(unknown)")
+	(
+		Connect("J1-30")
+		Connect("U1-25")
+	)
+	Net("A13" "(unknown)")
+	(
+		Connect("J1-7")
+		Connect("U1-24")
+	)
+	Net("A14" "(unknown)")
+	(
+		Connect("J1-31")
+		Connect("U1-23")
+	)
+	Net("A15" "(unknown)")
+	(
+		Connect("J1-6")
+		Connect("U1-22")
+	)
+	Net("AD0" "(unknown)")
+	(
+		Connect("J1-22")
+		Connect("U1-37")
+	)
+	Net("AD1" "(unknown)")
+	(
+		Connect("J1-15")
+		Connect("U1-36")
+	)
+	Net("AD2" "(unknown)")
+	(
+		Connect("J1-23")
+		Connect("U1-35")
+	)
+	Net("AD3" "(unknown)")
+	(
+		Connect("J1-14")
+		Connect("U1-34")
+	)
+	Net("AD4" "(unknown)")
+	(
+		Connect("J1-24")
+		Connect("U1-33")
+	)
+	Net("AD5" "(unknown)")
+	(
+		Connect("J1-13")
+		Connect("U1-32")
+	)
+	Net("AD6" "(unknown)")
+	(
+		Connect("J1-25")
+		Connect("U1-31")
+	)
+	Net("AD7" "(unknown)")
+	(
+		Connect("J1-12")
+		Connect("U1-30")
+	)
+	Net("AS" "(unknown)")
+	(
+		Connect("J1-3")
+		Connect("U1-39")
+	)
+	Net("CLK" "(unknown)")
+	(
+		Connect("C3-1")
+		Connect("R1-1")
 		Connect("U1-3")
-		Connect("U2-3")
-		Connect("U4-11")
-		Connect("U7-10")
 	)
-	Net("D3_15V" "(unknown)")
+	Net("CLK_R" "(unknown)")
 	(
-		Connect("U1-4")
-		Connect("U2-4")
-		Connect("U4-13")
-		Connect("U7-14")
+		Connect("J1-17")
+		Connect("R1-2")
+	)
+	Net("E" "(unknown)")
+	(
+		Connect("J1-2")
 	)
 	Net("GND" "(unknown)")
 	(
 		Connect("C1-1")
 		Connect("C2-1")
 		Connect("C3-2")
-		Connect("C4-2")
-		Connect("C5-1")
-		Connect("C6-1")
-		Connect("C7-1")
 		Connect("J1-18")
 		Connect("J1-19")
-		Connect("LED2-2")
-		Connect("LED3-2")
-		Connect("LED4-2")
-		Connect("LED5-2")
-		Connect("R3-1")
-		Connect("U1-12")
-		Connect("U2-10")
-		Connect("U2-12")
-		Connect("U3-8")
-		Connect("U4-8")
-		Connect("U5-8")
-		Connect("U6-8")
-		Connect("U7-8")
+		Connect("LED1-2")
+		Connect("U1-1")
+		Connect("U1-2")
 	)
-	Net("PA0" "(unknown)")
+	Net("R/\\_W\\" "(unknown)")
 	(
-		Connect("J1-2")
+		Connect("U1-38")
 	)
-	Net("PA1" "(unknown)")
-	(
-		Connect("J1-35")
-	)
-	Net("PA2" "(unknown)")
-	(
-		Connect("J1-3")
-	)
-	Net("PA3" "(unknown)")
-	(
-		Connect("J1-34")
-	)
-	Net("PA4" "(unknown)")
+	Net("R/\\_W\\_" "(unknown)")
 	(
 		Connect("J1-4")
 	)
-	Net("PA5" "(unknown)")
-	(
-		Connect("J1-33")
-	)
-	Net("PA6" "(unknown)")
-	(
-		Connect("J1-5")
-	)
-	Net("PA7" "(unknown)")
-	(
-		Connect("J1-32")
-	)
-	Net("PC0" "(unknown)")
-	(
-		Connect("J1-28")
-	)
-	Net("PC1" "(unknown)")
-	(
-		Connect("J1-9")
-	)
-	Net("PC2" "(unknown)")
-	(
-		Connect("J1-29")
-	)
-	Net("PC3" "(unknown)")
-	(
-		Connect("J1-8")
-	)
-	Net("PC4" "(unknown)")
-	(
-		Connect("J1-30")
-	)
-	Net("PC5" "(unknown)")
-	(
-		Connect("J1-7")
-	)
-	Net("PC6" "(unknown)")
-	(
-		Connect("J1-31")
-	)
-	Net("PC7" "(unknown)")
-	(
-		Connect("J1-6")
-	)
-	Net("PG_P15V_TO_ARDUINO" "(unknown)")
-	(
-		Connect("R2-2")
-	)
-	Net("PHI1" "(unknown)")
-	(
-		Connect("C3-1")
-		Connect("J1-26")
-		Connect("U3-3")
-	)
-	Net("PHI1_15V" "(unknown)")
-	(
-		Connect("U1-6")
-		Connect("U2-6")
-		Connect("U3-4")
-	)
-	Net("PHI2" "(unknown)")
-	(
-		Connect("C4-1")
-		Connect("J1-11")
-		Connect("U3-6")
-	)
-	Net("PHI2_15V" "(unknown)")
-	(
-		Connect("U1-7")
-		Connect("U2-7")
-		Connect("U3-5")
-	)
-	Net("PL4" "(unknown)")
-	(
-		Connect("J1-24")
-	)
-	Net("PL5" "(unknown)")
-	(
-		Connect("J1-13")
-	)
-	Net("PL6" "(unknown)")
-	(
-		Connect("J1-25")
-	)
-	Net("PL7" "(unknown)")
-	(
-		Connect("J1-12")
-	)
-	Net("Q0_15V" "(unknown)")
-	(
-		Connect("R4-1")
-		Connect("U2-16")
-		Connect("U5-10")
-	)
-	Net("Q1_15V" "(unknown)")
-	(
-		Connect("R5-1")
-		Connect("U2-15")
-		Connect("U5-14")
-	)
-	Net("Q2_15V" "(unknown)")
-	(
-		Connect("R6-1")
-		Connect("U2-14")
-	)
-	Net("Q3_15V" "(unknown)")
-	(
-		Connect("R7-1")
-		Connect("U2-13")
-	)
-	Net("RAM_Q0_5V" "(unknown)")
-	(
-		Connect("U5-11")
-	)
-	Net("RAM_Q1_5V" "(unknown)")
-	(
-		Connect("U5-13")
-	)
-	Net("RESET" "(unknown)")
+	Net("RX" "(unknown)")
 	(
 		Connect("J1-27")
-		Connect("U3-10")
+		Connect("U1-11")
 	)
-	Net("RESET_15V" "(unknown)")
+	Net("SCLK" "(unknown)")
 	(
-		Connect("U1-9")
-		Connect("U2-9")
-		Connect("U3-11")
-	)
-	Net("ROM_RAM_SELECT" "(unknown)")
-	(
-		Connect("J2-2")
-		Connect("U2-11")
-	)
-	Net("SYNC_5V" "(unknown)")
-	(
-		Connect("U5-4")
-	)
-	Net("TEST" "(unknown)")
-	(
-		Connect("J1-10")
-		Connect("U3-14")
-	)
-	Net("TEST_15V" "(unknown)")
-	(
+		Connect("J1-33")
 		Connect("U1-10")
-		Connect("U3-13")
+	)
+	Net("TIN" "(unknown)")
+	(
+		Connect("J1-35")
+		Connect("U1-8")
+	)
+	Net("TOUT" "(unknown)")
+	(
+		Connect("J1-34")
+		Connect("U1-9")
+	)
+	Net("TX" "(unknown)")
+	(
+		Connect("J1-32")
+		Connect("U1-12")
 	)
 	Net("unnamed_net1" "(unknown)")
 	(
 		Connect("LED1-1")
-		Connect("R2-1")
+		Connect("R2-2")
 	)
 	Net("unnamed_net2" "(unknown)")
 	(
-		Connect("U4-16")
+		Connect("R2-1")
+		Connect("U1-40")
 	)
-	Net("unnamed_net3" "(unknown)")
+	Net("X1" "(unknown)")
 	(
-		Connect("U5-1")
-		Connect("U5-2")
-		Connect("U5-7")
-		Connect("U5-9")
-		Connect("U5-15")
+		Connect("J1-20")
 	)
-	Net("unnamed_net4" "(unknown)")
+	Net("X2" "(unknown)")
 	(
-		Connect("J2-1")
-		Connect("U1-11")
-		Connect("U5-6")
+		Connect("J1-26")
 	)
-	Net("unnamed_net5" "(unknown)")
+	Net("X3" "(unknown)")
 	(
-		Connect("U1-8")
-		Connect("U2-8")
-		Connect("U5-3")
+		Connect("J1-21")
 	)
-	Net("unnamed_net6" "(unknown)")
+	Net("X4" "(unknown)")
 	(
-		Connect("U6-1")
-		Connect("U6-2")
-		Connect("U6-7")
-		Connect("U6-9")
-		Connect("U6-15")
-	)
-	Net("unnamed_net7" "(unknown)")
-	(
-		Connect("U1-14")
-		Connect("U6-10")
-	)
-	Net("unnamed_net8" "(unknown)")
-	(
-		Connect("U1-15")
-		Connect("U6-6")
-	)
-	Net("unnamed_net9" "(unknown)")
-	(
-		Connect("J2-3")
-		Connect("U1-16")
-		Connect("U6-3")
-	)
-	Net("unnamed_net10" "(unknown)")
-	(
-		Connect("U1-13")
-		Connect("U6-14")
-	)
-	Net("unnamed_net11" "(unknown)")
-	(
-		Connect("U7-1")
-		Connect("U7-2")
-		Connect("U7-7")
-		Connect("U7-9")
-		Connect("U7-15")
-	)
-	Net("unnamed_net12" "(unknown)")
-	(
-		Connect("U3-16")
-	)
-	Net("unnamed_net13" "(unknown)")
-	(
-		Connect("U1-5")
-	)
-	Net("unnamed_net14" "(unknown)")
-	(
-		Connect("U2-5")
-	)
-	Net("unnamed_net15" "(unknown)")
-	(
-		Connect("LED2-1")
-		Connect("R4-2")
-	)
-	Net("unnamed_net16" "(unknown)")
-	(
-		Connect("LED3-1")
-		Connect("R5-2")
-	)
-	Net("unnamed_net17" "(unknown)")
-	(
-		Connect("LED4-1")
-		Connect("R6-2")
-	)
-	Net("unnamed_net18" "(unknown)")
-	(
-		Connect("LED5-1")
-		Connect("R7-2")
+		Connect("J1-5")
 	)
 )
