@@ -55,6 +55,7 @@ All hardware and software is open source.
 * [RetroShield Hardware](https://gitlab.com/8bitforce/retroshield-hw)
 * [RetroShield Arduino Code](https://gitlab.com/8bitforce/retroshield-arduino)
 * [RetroShield Teensy Code](https://gitlab.com/8bitforce/retroshield-teensy)
+* [Wiki Page](https://gitlab.com/8bitforce/retroshield-hw/-/wikis/home)
 
 ---
 
