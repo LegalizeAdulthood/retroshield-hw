@@ -1,5 +1,5 @@
 
-<img src="./docs/images/RetroShield6502_in_action.jpg" alt="Retroshield in action" width="800"/>
+![picture](https://gitlab.com/8bitforce/retroshield-hw/raw/master/docs/images/software_breadboarding2.png)
 
 ## RetroShield for Arduino Mega
 
