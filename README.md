@@ -6,18 +6,19 @@
 * You can use RetroShield to design your 8-bit microprocessor project as simple as writing Arduino Code.
 * RetroShield daughtercard contains the real microprocessor so you code runs on the real thing.
 * You can make system hardware changes as quickly as recompiling and downloading a new Arduino code.
-* My goal is to build a daughtercard for every microprocessor out there.
 * You can use Arduino Mega (cheap, easy) or Teensy 3.5/3.6 (faster, more memory) as host system.
 * Open source hardware and software (see below for links).
 * PCB/Kits are available for [sale](https://www.tindie.com/stores/8bitforce/) (your purchase helps support more microprocessors)
-* Microprocessor donations are welcome!
 
 ---
 
 ### Supported Microprocessors:
 
+My goal is to build a daughtercard for every microprocessor out there.
+  
 | Microprocessor | Emulated Hardware | Software |
 |----------------|-------------------|----------|
+| Intel 4004            | printer + kbd       | Busicom 141-PF Calculator ([www.4004.com](http://www.4004.com)) |
 | Intel 8031            | 8031 + UART         | PAULMON2 (Paul Stoffregen) |
 | Intel 8085            | 8085A + 8251        | MON85 (David Dunfield) |
 | MOS 6502              | Apple-1 (6502+6521)<br>KIM-1 (6502 + 6530) | MON,BASIC,Cassette (Steve W)<br>KIM-1 (MOS Technology, Inc) |
@@ -61,7 +62,7 @@ All hardware and software is open source.
 ### Upcoming microprocessors:
 
   * Fairchild: F8
-  * Intel: 4004, 4040, 8008, 8080, 8088, MCS-48 (the whole line-up :))
+  * Intel: 4040, 8008, 8080, 8088, MCS-48 (the whole line-up :))
   * Motorola: 6800, 6801/6803, 68008
   * National: SC/MP, SC/MP II
   * Signetics: 2650, 8X300
@@ -100,3 +101,5 @@ Let me know if you want anything else to be added to the list.
 <img src="./docs/images/k2650_kit.jpg" alt="RetroShield2650" width="300"/>
 
 <img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="300"/>
+
+<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield6803" width="300"/>
