@@ -8,7 +8,6 @@
 * You can make system hardware changes as quickly as recompiling and downloading a new Arduino code.
 * You can use Arduino Mega (cheap, easy) or Teensy 3.5/3.6 (faster, more memory) as host system.
 * Open source hardware and software (see below for links).
-* PCB/Kits are available for [sale](https://www.tindie.com/stores/8bitforce/) (your purchase helps support more microprocessors)
 
 ---
 
@@ -73,6 +72,10 @@ All hardware and software is open source.
 Let me know if you want anything else to be added to the list. 
 
 ---
+
+### Kit Sales
+
+* Kits are available on [8BitForce's Store on Tindie.com](https://www.tindie.com/stores/8bitforce/)
 
 ### License Information
 
