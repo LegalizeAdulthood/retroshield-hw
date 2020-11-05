@@ -11,7 +11,7 @@
 
 ---
 
-### Supported Microprocessors:
+### Completed RetroShields:
 
 My goal is to build a daughtercard for every microprocessor out there.
   
@@ -30,14 +30,14 @@ My goal is to build a daughtercard for every microprocessor out there.
 ---
 
 ## Arduino Mega 2560 Features:
-  *  <img src="./docs/images/RetroShield6502_in_action.jpg" alt="Retroshield in action" width="400"/>
+  *  <img src="./docs/images/RetroShield6502_in_action.jpg" alt="Retroshield in action" width="500"/>
   * ROM : >200 KB
   * RAM : ~6 KB (2KB left over for Arduino system sw)
   * Microprocessor runs at about 100~200kHz.
   * Peripherals: UART, PIA, Timers, etc. (emulated by Arduino)
   * Arduino Shields can be used to add new features.
 ## Teensy 3.5/3.6 Features:
-  * <img src="./docs/images/teensy2retroshield.png" alt="Retroshield in action" width="400"/>
+  * <img src="./docs/images/teensy2retroshield.png" alt="Retroshield in action" width="500"/>
   * Microprocessor runs at 1.00+ Mhz.
   * RAM : 256 KB
   * ROM : >512 KB
