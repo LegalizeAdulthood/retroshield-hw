@@ -13,7 +13,7 @@
 
 ### Completed RetroShields:
 
-My goal is to build a daughtercard for every microprocessor out there.
+My goal is to build a daughtercard for every microprocessor out there. This is what I have completed so far.
   
 | Microprocessor | Emulated Hardware | Software |
 |----------------|-------------------|----------|
@@ -76,6 +76,8 @@ Let me know if you want anything else to be added to the list.
 ### Kit Sales
 
 * Kits are available on [8BitForce's Store on Tindie.com](https://www.tindie.com/stores/8bitforce/)
+
+---
 
 ### License Information
 
