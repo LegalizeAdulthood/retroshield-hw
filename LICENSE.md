@@ -1,7 +1,5 @@
 # RetroShield for Arduino Mega
 
-I like how Sparkfun releases their design files so I will follow their steps:
-
 8BitForce.com uses two different licenses for design files — one for hardware and one for software.
 
 Hardware:
