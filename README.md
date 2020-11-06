@@ -1,5 +1,5 @@
 
-![picture](https://gitlab.com/8bitforce/retroshield-hw/raw/master/docs/images/software_breadboarding2.png)
+![picture](https://gitlab.com/8bitforce/retroshield-hw/raw/master/docs/images/software_breadboarding2.jpg)
 
 ## RetroShield for Arduino Mega
 
@@ -37,7 +37,7 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
   * Peripherals: UART, PIA, Timers, etc. (emulated by Arduino)
   * Arduino Shields can be used to add new features.
 ## Teensy 3.5/3.6 Features:
-  * <img src="./docs/images/teensy2retroshield.png" alt="Retroshield in action" width="500"/>
+  * <img src="./docs/images/teensy2retroshield.jpg" alt="Retroshield in action" width="500"/>
   * Microprocessor runs at 1.00+ Mhz.
   * RAM : 256 KB
   * ROM : >512 KB
