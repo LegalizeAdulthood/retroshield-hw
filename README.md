@@ -15,7 +15,7 @@
 
 **2020/11/02:** RetroShield 4004 is released. We can now play with the very first microprocessor. It emulates Busicom 141-PF calculator running original ROM images.
 
-<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield6803" width="480"/>
+<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield6803" width="320"/>
 
 ---
 
