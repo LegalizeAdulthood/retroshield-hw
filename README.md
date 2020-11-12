@@ -3,19 +3,14 @@
 
 ## RetroShield for Arduino Mega
 
-* You can use RetroShield to design your 8-bit microprocessor project as simple as writing Arduino Code.
-* RetroShield daughtercard contains the real microprocessor so you code runs on the real thing.
-* You can make system hardware changes as quickly as recompiling and downloading a new Arduino code.
-* You can use Arduino Mega (cheap, easy) or Teensy 3.5/3.6 (faster, more memory) as host system.
-* Open source hardware and software (see below for links).
+I'm excited to announce a very cool project for retromaniacs:
 
----
-
-### Latest News:
-
-**2020/11/02:** RetroShield 4004 is released. We can now play with the very first microprocessor. It emulates Busicom 141-PF calculator running original ROM images.
-
-<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield6803" width="320"/>
+* A real 8 bit microprocessor connected to Arduino or Teensy
+* Build your 8-bit microprocessor project as simple as writing Arduino Code.
+* Make system hardware changes quickly by modifying Arduino code.
+* Works with Arduino Mega (cheap, easy) or Teensy 3.5/3.6 (faster, more memory).
+* Open source hardware and software.
+* Easy to build kits available for sale.
 
 ---
 
@@ -24,12 +19,12 @@
 My goal is to build a daughtercard for every microprocessor out there. This is what I have completed so far.
   
 | Microprocessor | Emulated Hardware | Software |
-|----------------|-------------------|----------|
+|:--------------:|:-----------------:|----------|
 | **Intel 4004**            | printer + kbd       | Busicom 141-PF Calculator ([www.4004.com](http://www.4004.com)) |
 | **Intel 8031**            | 8031 + UART         | PAULMON2 (Paul Stoffregen) |
 | **Intel 8085**            | 8085A + 8251        | MON85 (David Dunfield) |
 | **MOS 6502**              | Apple-1 (6502+6521)<br>KIM-1 (6502 + 6530) | MON,BASIC,Cassette (Steve W)<br>KIM-1 (MOS Technology, Inc) |
-| **Motorola 6801 / 6803**  | 6803 + 6850         | Bill Beech's 6800 Monitor Code |
+| **Motorola 6803**         | 6803 + 6850         | Bill Beech's 6800 Monitor Code |
 | **Motorola 6809**         | 6809E + FTDI        | Simon6809 (Lennart Benschop's monitor modifed by Erturk)|
 | **RCA 1802**              | 1802 + UART         | MCSMP (Charles J, Yakym)<br>Tiny BASIC (Tom Pittman)<br>RCA BASIC3 (Ron Cenker) |
 | **Signetics 2650**        | 2650 + UART         | Signetics PipBug M20 Monitor Code |
@@ -68,22 +63,23 @@ All hardware and software is open source.
 
 ### Upcoming microprocessors:
 
+I'm currently working on the bold highlighted processors.
+
+  * Intel: 8008, 4040, 8080, 8088
+  * Motorola: 14500B (1-bit ICU), 6800, 68008
+  * National: **SC/MP (INS8060)**
+  * Signetics: 8X300
+  * Harris **HD6120** (PDP-8)
   * Fairchild: F8
-  * Intel: 4040, 8008, 8080, 8088, MCS-48 (the whole line-up :))
-  * Motorola: 6800, 6801/6803, 68008
-  * National: SC/MP, SC/MP II
-  * Signetics: 2650, 8X300
   * Texas Instruments TMS9900
   * Commodore SID
   * EEPROM Read/Write
-
-Let me know if you want anything else to be added to the list. 
 
 ---
 
 ### Kit Sales
 
-* Kits are available on [8BitForce's Store on Tindie.com](https://www.tindie.com/stores/8bitforce/)
+* Kits are available on [8BitForce's Store](https://www.tindie.com/stores/8bitforce/)
 
 ---
 
@@ -99,17 +95,18 @@ Let me know if you want anything else to be added to the list.
 
 ### Pictures
 
-Latest release.
+**2020/11/02:**<br>
+RetroShield 4004 is released with Arduino code that emulates Busicom 141-PF calculator running the original ROM images.
 
-<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield6803" width="640"/>
-<img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="640"/>
-<img src="./docs/images/k2650_kit.jpg" alt="RetroShield2650" width="640"/>
-<img src="./docs/images/k6502_kit.jpg" alt="RetroShield6502" width="640"/>
-<img src="./docs/images/k6809_kit.jpg" alt="RetroShield6809e" width="640"/>
-<img src="./docs/images/kZ80_kit2.jpg" alt="RetroShieldZ80" width="640"/>
-<img src="./docs/images/k1802_kit.jpg" alt="RetroShield1802" width="640"/>
-<img src="./docs/images/k8031_kit.jpg" alt="RetroShield8031" width="640"/>
-<img src="./docs/images/k8085_kit.jpg" alt="RetroShield8085" width="640"/>
+<img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield4004" width="400"/>
+<img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="400"/>
+<img src="./docs/images/k2650_kit.jpg" alt="RetroShield2650" width="400"/>
+<img src="./docs/images/k6502_kit.jpg" alt="RetroShield6502" width="400"/>
+<img src="./docs/images/k6809_kit.jpg" alt="RetroShield6809e" width="400"/>
+<img src="./docs/images/kZ80_kit2.jpg" alt="RetroShieldZ80" width="400"/>
+<img src="./docs/images/k1802_kit.jpg" alt="RetroShield1802" width="400"/>
+<img src="./docs/images/k8031_kit.jpg" alt="RetroShield8031" width="400"/>
+<img src="./docs/images/k8085_kit.jpg" alt="RetroShield8085" width="400"/>
 
 
 

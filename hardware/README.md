@@ -2,12 +2,24 @@
 
 ### Boards
 
+Completed boards:
+
 * `k65c02`: RetroShield for 6502 microprocessor
 * `k6809e`: RetroShield for 6809E microprocessor
 * `kz80`: RetroShield for Z80 microprocessor
 * `k1802`: RetroShield for 1802 microprocessor
 * `k8031`: RetroShield for 8031 microprocessor
 * `k8085`: RetroShield for 8085 microprocessor
+* `k2650`: RetroShield for 2650 microprocessor
+* `k6803`:RetroShield for 6803 microprocessor
+* `k4004s`: RetroShield for 4004 microprocessor
+
+These are in progress:
+
+* `k8060`: RetroShield for SC/MP (INS8060) microprocessor
+* `k6120`: RetroShield for HD6120 microprocessor
+
+Rest is very early stage.
 
 ### Tools
 
