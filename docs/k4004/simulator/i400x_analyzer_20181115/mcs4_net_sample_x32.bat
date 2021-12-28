@@ -1,7 +1,0 @@
-myproc_x32 i400x_analyzer_x32 SERVER no_nw_inform
-mysleep_x32
-myproc_x32 i400x_analyzer_x32 CPU  use_network hide_code hide_layout no_nw_inform
-mysleep_x32
-myproc_x32 i400x_analyzer_x32 ROM0 use_network hide_code hide_layout no_nw_inform
-mysleep_x32
-myproc_x32 i400x_analyzer_x32 RAM0 use_network hide_code hide_layout no_nw_inform
