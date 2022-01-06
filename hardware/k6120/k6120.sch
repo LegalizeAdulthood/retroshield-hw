@@ -244,8 +244,10 @@ value=680
 T 48000 50100 5 10 1 1 0 0 1
 footprint=0805
 }
-T 40400 40400 9 18 1 0 0 0 1
+T 40200 40200 9 16 1 0 0 0 3
 WORK IN PROGRESS
+2021-12-27: Bring-up in progress.
+Need hw changes (not shown yet).
 N 55800 43000 54600 43000 4
 {
 T 55000 43000 5 10 1 1 0 0 1
