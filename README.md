@@ -29,6 +29,7 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
 | **RCA 1802**              | 1802 + UART         | MCSMP (Charles J, Yakym)<br>Tiny BASIC (Tom Pittman)<br>RCA BASIC3 (Ron Cenker) |
 | **Signetics 2650**        | 2650 + UART         | Signetics PipBug M20 Monitor Code |
 | **Zilog Z80**             | Z80 + 8251          | Microsoft Basic (MSFT, Grant Searle)<br>EFEX (Mustafa Peker) |
+| **SC/MP II**              | INS8060 + UART      | Kitbug and NIBL|
 
 ---
 
@@ -67,7 +68,6 @@ I'm currently working on the bold highlighted processors.
 
   * Intel: 8008, 4040, 8080, 8088
   * Motorola: 14500B (1-bit ICU), 6800, 68008
-  * National: **SC/MP (INS8060)**
   * Signetics: 8X300
   * Harris **HD6120** (PDP-8)
   * Fairchild: F8
@@ -95,8 +95,8 @@ I'm currently working on the bold highlighted processors.
 
 ### Pictures
 
-**2020/11/02:**<br>
-RetroShield 4004 is released with Arduino code that emulates Busicom 141-PF calculator running the original ROM images.
+**2023/09/29:**<br>
+RetroShield SC/MP II is released with Arduino code that emulates kitbug and NIBL.
 
 <img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield4004" width="400"/>
 <img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="400"/>
@@ -107,6 +107,7 @@ RetroShield 4004 is released with Arduino code that emulates Busicom 141-PF calc
 <img src="./docs/images/k1802_kit.jpg" alt="RetroShield1802" width="400"/>
 <img src="./docs/images/k8031_kit.jpg" alt="RetroShield8031" width="400"/>
 <img src="./docs/images/k8085_kit.jpg" alt="RetroShield8085" width="400"/>
+<img src="./docs/images/k8080_kit_CPU.jpg" alt="RetroShield SC/MP II" width="400"/>
 
 
 
