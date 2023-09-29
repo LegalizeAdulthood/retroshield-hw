@@ -107,7 +107,7 @@ RetroShield SC/MP II is released with Arduino code that emulates kitbug and NIBL
 <img src="./docs/images/k1802_kit.jpg" alt="RetroShield1802" width="400"/>
 <img src="./docs/images/k8031_kit.jpg" alt="RetroShield8031" width="400"/>
 <img src="./docs/images/k8085_kit.jpg" alt="RetroShield8085" width="400"/>
-<img src="./docs/images/k8080_kit_CPU.jpg" alt="RetroShield SC/MP II" width="400"/>
+<img src="./docs/images/k8060_kit_CPU.jpg" alt="RetroShield SC/MP II" width="400"/>
 
 
 
