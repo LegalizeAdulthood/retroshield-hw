@@ -1,0 +1,1 @@
+.IF you do a 6800, add some jumpers so that a 6802  can be used

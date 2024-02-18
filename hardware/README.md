@@ -13,18 +13,23 @@ Completed boards:
 * `k2650`: RetroShield for 2650 microprocessor
 * `k6803`:RetroShield for 6803 microprocessor
 * `k4004s`: RetroShield for 4004 microprocessor
+* `k8060`: RetroShield for SC/MP (INS8060) microprocessor
+* `k6120`: RetroShield for HD-6120 (PDP-8) microprocessor
 
 These are in progress:
 
-* `k8060`: RetroShield for SC/MP (INS8060) microprocessor
-* `k6120`: RetroShield for HD6120 microprocessor
+* `k68008`: RetroShield for 68008 microprocessor
+* `k80c88`: RetroShield for 80c88 microprocessor
 
-Rest is very early stage.
 
 ### Tools
 
 * Hardware Design File Format is gEDA:
 http://www.geda-project.org/
+
+* DipTrace
+https://diptrace.com/
+
 
 ### Scripts
 
