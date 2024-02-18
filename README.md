@@ -30,6 +30,7 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
 | **Signetics 2650**        | 2650 + UART         | Signetics PipBug M20 Monitor Code |
 | **Zilog Z80**             | Z80 + 8251          | Microsoft Basic (MSFT, Grant Searle)<br>EFEX (Mustafa Peker) |
 | **SC/MP II**              | INS8060 + UART      | Kitbug and NIBL|
+| **HD6120 PDP-8**          | HD-6120 + UART + OS8 | HD-6120 running Robert Armstrong's [SBC6120 HW](http://www.sparetimegizmos.com/Hardware/SBC6120-2.htm)|
 
 ---
 
@@ -69,7 +70,6 @@ I'm currently working on the bold highlighted processors.
   * Intel: 8008, 4040, 8080, 8088
   * Motorola: 14500B (1-bit ICU), 6800, 68008
   * Signetics: 8X300
-  * Harris **HD6120** (PDP-8)
   * Fairchild: F8
   * Texas Instruments TMS9900
   * Commodore SID
@@ -95,8 +95,8 @@ I'm currently working on the bold highlighted processors.
 
 ### Pictures
 
-**2023/09/29:**<br>
-RetroShield SC/MP II is released with Arduino code that emulates kitbug and NIBL.
+**2024/02/28:**<br>
+RetroShield 6120 (PDP-8) is released with Teensy code that emulates SBC6120 HW.
 
 <img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield4004" width="400"/>
 <img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="400"/>
