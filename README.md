@@ -46,10 +46,10 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
   * Microprocessor runs at about 100~200kHz.
   * Peripherals: UART, PIA, Timers, etc. (emulated by Arduino)
   * Arduino Shields can be used to add new features.
-## Teensy 3.5/3.6 Features:
+## Teensy 4.1/3.5/3.6 Features:
   * <img src="./docs/images/teensy2retroshield.jpg" alt="Retroshield in action" width="500"/>
   * Microprocessor runs at 1.00+ Mhz.
-  * RAM : 256 KB
+  * RAM : 1024KB (Teensy 4.1), 256 KB (Teensy 3.5/3.6)
   * ROM : >512 KB
   * Provides 3.3V<->5V level shifting
   * microSD slot (can be used to emulate disk drives)
