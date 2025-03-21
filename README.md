@@ -5,10 +5,10 @@
 
 I'm excited to announce a very cool project for retromaniacs:
 
-* A real 8 bit microprocessor connected to Arduino or Teensy
+* A real 1/4/8/16 bit microprocessor connected to Arduino or Teensy
 * Build your 8-bit microprocessor project as simple as writing Arduino Code.
 * Make system hardware changes quickly by modifying Arduino code.
-* Works with Arduino Mega (cheap, easy) or Teensy 3.5/3.6 (faster, more memory).
+* Works with Arduino Mega (cheap, easy) or Teensy 4.1/3.5/3.6 (faster, more memory).
 * Open source hardware and software.
 * Easy to build kits available for sale.
 
@@ -21,11 +21,16 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
 | Microprocessor | Emulated Hardware | Software |
 |:--------------:|:-----------------:|----------|
 | **Intel 4004**            | printer + kbd       | Busicom 141-PF Calculator ([www.4004.com](http://www.4004.com)) |
+| **Intel 8008**            | UART soft/hard      | Intellec 8/Mod 8<br>SCELBAL BASIC |
 | **Intel 8031**            | 8031 + UART         | PAULMON2 (Paul Stoffregen) |
+| **Intel 8080**            | UART                | Intellec 8/Mod 80 |
 | **Intel 8085**            | 8085A + 8251        | MON85 (David Dunfield) |
-| **MOS 6502**              | Apple-1 (6502+6521)<br>KIM-1 (6502 + 6530) | MON,BASIC,Cassette (Steve W)<br>KIM-1 (MOS Technology, Inc) |
+| **Intel 8088**            | 8251                | Seattle Computer Products 8086 Monitor version 1.5 by Tim Paterson |
+| **MOS 6502**              | Apple-1 (6502+6521)<br>KIM-1 (6502 + 6530) | MON,BASIC,Cassette (Steve W)<br>KIM-1 (MOS Technology, Inc)<br>RSC-Forth (65CF11) |
+| **Motorola 14500b**"      | Keyboard/LED/UART   | Killbit<br>UART demo<br>Arduino Relay Shield |
 | **Motorola 6803**         | 6803 + 6850         | Bill Beech's 6800 Monitor Code |
 | **Motorola 6809**         | 6809E + FTDI        | Simon6809 (Lennart Benschop's monitor modifed by Erturk)|
+| **Motorola 68008**        | FT245               | 68Katy<br>Motorola TUTOR<br>uCLinux |
 | **RCA 1802**              | 1802 + UART         | MCSMP (Charles J, Yakym)<br>Tiny BASIC (Tom Pittman)<br>RCA BASIC3 (Ron Cenker) |
 | **Signetics 2650**        | 2650 + UART         | Signetics PipBug M20 Monitor Code |
 | **Zilog Z80**             | Z80 + 8251          | Microsoft Basic (MSFT, Grant Searle)<br>EFEX (Mustafa Peker) |
@@ -67,13 +72,14 @@ All hardware and software is open source.
 
 I'm currently working on the bold highlighted processors.
 
-  * Intel: 8008, 4040, 8080, 8088
-  * Motorola: 14500B (1-bit ICU), 6800, 68008
-  * Signetics: 8X300
+  * Intel: 8080 (clean-up wip), 4040
+  * INMOS Transputer: T225, T425, T805
+  * Texas Instruments TMS9995
+  * National: NS32016
+  * Signetics: 8X305
+  * DEC: T-11
+  * Motorola: 6800
   * Fairchild: F8
-  * Texas Instruments TMS9900
-  * Commodore SID
-  * EEPROM Read/Write
 
 ---
 
@@ -95,9 +101,12 @@ I'm currently working on the bold highlighted processors.
 
 ### Pictures
 
-**2024/02/28:**<br>
-RetroShield 6120 (PDP-8) is released with Teensy code that emulates SBC6120 HW.
+**2025/02/04:**<br>
+RetroShield 14500b, 8008 and 68008 are released!
 
+<img src="./docs/images/k8008_kit.jpg" alt="RetroShield8008" width="400"/>
+<img src="./docs/images/k68008_kit.jpg" alt="RetroShield68008" width="400"/>
+<img src="./docs/images/k14500_kit.jpg" alt="RetroShield14500b" width="400"/>
 <img src="./docs/images/RetroShield4004_withcpu.jpg" alt="RetroShield4004" width="400"/>
 <img src="./docs/images/k6803_kit.jpg" alt="RetroShield6803" width="400"/>
 <img src="./docs/images/k2650_kit.jpg" alt="RetroShield2650" width="400"/>
