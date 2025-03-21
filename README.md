@@ -27,10 +27,10 @@ My goal is to build a daughtercard for every microprocessor out there. This is w
 | **Intel 8085**            | 8085A + 8251        | MON85 (David Dunfield) |
 | **Intel 8088**            | 8251                | Seattle Computer Products 8086 Monitor version 1.5 by Tim Paterson |
 | **MOS 6502**              | Apple-1 (6502+6521)<br>KIM-1 (6502 + 6530) | MON,BASIC,Cassette (Steve W)<br>KIM-1 (MOS Technology, Inc)<br>RSC-Forth (65CF11) |
-| **Motorola 14500b**"      | Keyboard/LED/UART   | Killbit<br>UART demo<br>Arduino Relay Shield |
+| **Motorola 14500b**       | Keyboard/LED/UART   | Killbit<br>UART demo<br>Arduino Relay Shield |
 | **Motorola 6803**         | 6803 + 6850         | Bill Beech's 6800 Monitor Code |
 | **Motorola 6809**         | 6809E + FTDI        | Simon6809 (Lennart Benschop's monitor modifed by Erturk)|
-| **Motorola 68008**        | FT245               | 68Katy<br>Motorola TUTOR<br>uCLinux |
+| **Motorola 68008**        | FT245               | 68Katy by bigmessowires.com<br>Motorola TUTOR<br>uCLinux |
 | **RCA 1802**              | 1802 + UART         | MCSMP (Charles J, Yakym)<br>Tiny BASIC (Tom Pittman)<br>RCA BASIC3 (Ron Cenker) |
 | **Signetics 2650**        | 2650 + UART         | Signetics PipBug M20 Monitor Code |
 | **Zilog Z80**             | Z80 + 8251          | Microsoft Basic (MSFT, Grant Searle)<br>EFEX (Mustafa Peker) |
@@ -72,7 +72,7 @@ All hardware and software is open source.
 
 I'm currently working on the bold highlighted processors.
 
-  * Intel: 8080 (clean-up wip), 4040
+  * Intel: 8080 (clean-up), 4040
   * INMOS Transputer: T225, T425, T805
   * Texas Instruments TMS9995
   * National: NS32016
