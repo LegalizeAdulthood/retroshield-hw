@@ -70,7 +70,7 @@ All hardware and software is open source.
 
 ### Presentations
 
- * Retroshield 8008 2025-0329 <a href="./wiki/presentations/k8008/RetroShieldSummary_20250329a.pdf" target="_blank">(pdf)</a>
+ * Retroshield 8008 2025-0329 (<a href="https://8bitforce.com/img/k8008presentation/index.html#0" target="_blank">html</a>, <a href="https://8bitforce.com/img/k8008presentation/RetroShieldSummary_20250329a.pdf" target="_blank">html</a>)
 
 ---
 
