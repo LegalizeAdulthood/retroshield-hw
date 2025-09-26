@@ -107,8 +107,11 @@ I'm currently working on the bold highlighted processors.
 
 ### Pictures
 
-**2025/02/04:**<br>
-RetroShield 14500b, 8008 and 68008 are released!
+**2025/09/26:**<br>
+RetroShield Transputer is in progress. HW seems complete. iServer & SW clean-up in progress.
+
+<img src="./docs/images/ktransputer_assembled_revA.png" alt="RetroShieldTransputer" width="400"/>
+<img src="./docs/images/ktransputer_plcc84-to-pga84_adapter.png" alt="RetroShieldTransputer-PLCC84-PGA84-Adapter" width="400"/>
 
 <img src="./docs/images/k8008_kit.jpg" alt="RetroShield8008" width="400"/>
 <img src="./docs/images/k68008_kit.jpg" alt="RetroShield68008" width="400"/>
